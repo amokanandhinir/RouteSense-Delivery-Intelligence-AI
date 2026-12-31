@@ -1,0 +1,11 @@
+Metric,Value
+Completed Deliveries,390.0
+Average Estimated Time,36.215384615384615
+Average Actual Time,37.9974358974359
+Average Time Difference,1.7820512820512822
+MAE,4.751282051282051
+MSE,44.92564102564103
+RMSE,6.702659250300662
+Underestimated Deliveries,222.0
+Overestimated Deliveries,132.0
+Accurate Deliveries,36.0

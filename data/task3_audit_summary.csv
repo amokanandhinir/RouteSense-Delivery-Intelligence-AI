@@ -1,0 +1,12 @@
+Audit_Metric,Result
+Total_Records,500.0
+Missing_Values_All_Columns,110.0
+Missing_Actual_Delivery_Times,110.0
+Duplicate_Rows,0.0
+Duplicate_Delivery_IDs,0.0
+Completed_Deliveries_Delayed_Over_10_Min,25.0
+Unusually_Long_Deliveries_IQR,14.0
+Unusual_Delivery_Time_Upper_Limit_Min,83.38
+Long_Distance_Records_IQR,0.0
+Long_Distance_Upper_Limit_KM,16.7
+Unique_Records_Needing_Investigation,33.0

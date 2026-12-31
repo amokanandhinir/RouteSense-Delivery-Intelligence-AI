@@ -1,0 +1,2 @@
+Original_Row_ID,Delivery_ID,City,Product_Type,Pickup_Date,Pickup_Time,Delivery_Method,Distance_KM,Traffic_Level,Delivery_Status,Initial_Estimated_Time_Min,Actual_Delivery_Time_Min
+OR0001,RS001,Madurai,Books & Stationery,2026-10-29,10:22,Scooter,9.1,Low,Completed,30.0,34.0

@@ -1,0 +1,10 @@
+Recommendation
+Use historical completed delivery records when preparing new estimates.
+"Consider traffic level, delivery distance and delivery method."
+Review bicycle delivery estimates because their MAE was higher than scooter delivery MAE in this dataset.
+Monitor underestimation because actual delivery times exceeded estimates in more completed trips.
+Investigate unusually long trips using rider records and GPS information.
+Keep unfinished and cancelled deliveries separate from completed-trip ETA accuracy calculations.
+Check duplicate records and missing values before future analysis.
+Update the estimation process as more reliable delivery records become available.
+The overall signed error is positive (1.78 minutes). Review how estimates allow for additional delivery time.

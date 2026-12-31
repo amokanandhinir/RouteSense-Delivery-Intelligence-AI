@@ -1,0 +1,3 @@
+Estimate_ID,Original_Row_ID,Delivery_ID,Estimate_Type,Estimated_Time,Unit,Message_Sent_At,Information_Received_At,Message_Source,Customer_Message,Record_Type
+E001,OR0001,RS001,Original Estimate,30.0,Minutes from pickup,2026-10-29 10:17:00,2026-10-29 10:17:00,Asha,Your estimated delivery time is 30.0 minutes from pickup.,Original estimate
+E002,OR0001,RS001,Updated Estimate,40.0,Minutes from pickup,2026-10-29 10:40:00,2026-10-29 10:39:00,Rider update,Updated delivery estimate: 40.0 minutes from pickup.,Simulated rider update

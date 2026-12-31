@@ -1,0 +1,3 @@
+Delivery_Status,Analysis_Status,Exclusion_Reason,Number_of_Trips
+Cancelled,Excluded,Not completed - reported separately,28
+Unfinished,Excluded,Not completed - reported separately,82

@@ -1,0 +1,13 @@
+Check,Count
+Total original records,500
+Missing actual delivery times,110
+Exact duplicate rows,0
+Similar-looking entries,0
+Delayed by more than 10 minutes,25
+Unusually long delivery times,14
+Unusually long distances,0
+Negative actual delivery times,0
+Negative distances,0
+Repeated Delivery IDs,0
+Unique records requiring investigation,143
+Total concern entries,149

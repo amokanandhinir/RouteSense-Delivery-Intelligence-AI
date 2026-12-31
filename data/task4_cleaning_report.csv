@@ -1,0 +1,13 @@
+Cleaning_Metric,Count
+Original records,500
+Cleaned master records,500
+Verified records,376
+Unfinished deliveries,82
+Cancelled deliveries,28
+Unresolved records,14
+Possible duplicate rows,0
+Invalid distance records,0
+Invalid estimated time records,0
+Invalid actual time records,0
+Unusually long deliveries,14
+Missing actual delivery times,110

@@ -1,0 +1,8 @@
+Project_Stage,Source_File,Records_or_Rows,Purpose
+Original dataset,deliverydata.csv,500,Original records preserved
+Cleaned dataset,cleaned_delivery_data.csv,500,Cleaning decisions recorded
+Accuracy analysis,delivery_accuracy_report.csv,390,Completed trips with valid times
+Excluded records,Task 5 excluded cases,110,"Unfinished, cancelled or invalid-time records"
+Task 5 city comparison,task5_city_comparison.csv,2,City-wise ETA comparison
+Task 5 method comparison,task5_method_comparison.csv,2,Delivery-method ETA comparison
+Task 6 experiments,task6_experiment_comparison.csv,6,Controlled changes tested

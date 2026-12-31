@@ -1,0 +1,501 @@
+Delivery_ID,City,Product_Type,Delivery_Method,Distance_KM,Delivery_Status,Quantity,Unit_Price,Product_Sales,Delivery_Charge,Order_Value,Recognized_Revenue
+RS001,Madurai,Books & Stationery,Scooter,9.1,Completed,1,250,250,65.5,315.5,315.5
+RS002,Dindigul,Food,Scooter,7.6,Completed,1,180,180,58.0,238.0,238.0
+RS003,Dindigul,Grocery,Scooter,9.9,Completed,1,350,350,69.5,419.5,419.5
+RS004,Dindigul,Food,Scooter,7.6,Unfinished,1,180,180,58.0,238.0,0.0
+RS005,Dindigul,Clothing,Scooter,7.1,Unfinished,1,650,650,55.5,705.5,0.0
+RS006,Dindigul,Books & Stationery,Scooter,3.5,Completed,1,250,250,37.5,287.5,287.5
+RS007,Madurai,Electronics,Bicycle,6.0,Unfinished,1,1800,1800,50.0,1850.0,0.0
+RS008,Madurai,Food,Scooter,11.3,Completed,1,180,180,76.5,256.5,256.5
+RS009,Madurai,Grocery,Scooter,8.5,Unfinished,1,350,350,62.5,412.5,0.0
+RS010,Madurai,Food,Scooter,3.9,Completed,1,180,180,39.5,219.5,219.5
+RS011,Dindigul,Food,Scooter,3.9,Completed,1,180,180,39.5,219.5,219.5
+RS012,Dindigul,Medicine,Bicycle,6.6,Completed,1,200,200,53.0,253.0,253.0
+RS013,Madurai,Food,Bicycle,5.6,Completed,1,180,180,48.0,228.0,228.0
+RS014,Dindigul,Food,Bicycle,8.9,Completed,1,180,180,64.5,244.5,244.5
+RS015,Dindigul,Books & Stationery,Bicycle,2.7,Completed,1,250,250,33.5,283.5,283.5
+RS016,Madurai,Medicine,Scooter,6.6,Completed,1,200,200,53.0,253.0,253.0
+RS017,Dindigul,Food,Bicycle,7.6,Completed,1,180,180,58.0,238.0,238.0
+RS018,Dindigul,Books & Stationery,Scooter,1.9,Completed,1,250,250,29.5,279.5,279.5
+RS019,Madurai,Clothing,Bicycle,8.3,Cancelled,1,650,650,61.5,711.5,0.0
+RS020,Madurai,Food,Scooter,11.2,Completed,1,180,180,76.0,256.0,256.0
+RS021,Dindigul,Clothing,Bicycle,6.0,Completed,1,650,650,50.0,700.0,700.0
+RS022,Madurai,Books & Stationery,Scooter,3.4,Completed,1,250,250,37.0,287.0,287.0
+RS023,Madurai,Grocery,Bicycle,8.4,Completed,1,350,350,62.0,412.0,412.0
+RS024,Madurai,Food,Bicycle,3.7,Completed,1,180,180,38.5,218.5,218.5
+RS025,Dindigul,Personal Care,Scooter,8.2,Completed,1,275,275,61.0,336.0,336.0
+RS026,Madurai,Grocery,Scooter,3.1,Completed,1,350,350,35.5,385.5,385.5
+RS027,Dindigul,Food,Scooter,2.1,Completed,1,180,180,30.5,210.5,210.5
+RS028,Madurai,Food,Bicycle,5.5,Completed,1,180,180,47.5,227.5,227.5
+RS029,Madurai,Electronics,Scooter,9.6,Completed,1,1800,1800,68.0,1868.0,1868.0
+RS030,Dindigul,Books & Stationery,Scooter,9.1,Completed,1,250,250,65.5,315.5,315.5
+RS031,Dindigul,Clothing,Scooter,11.6,Completed,1,650,650,78.0,728.0,728.0
+RS032,Madurai,Clothing,Scooter,2.3,Unfinished,1,650,650,31.5,681.5,0.0
+RS033,Madurai,Medicine,Scooter,8.2,Completed,1,200,200,61.0,261.0,261.0
+RS034,Dindigul,Personal Care,Scooter,4.5,Completed,1,275,275,42.5,317.5,317.5
+RS035,Madurai,Grocery,Scooter,1.8,Completed,1,350,350,29.0,379.0,379.0
+RS036,Madurai,Medicine,Bicycle,10.2,Completed,1,200,200,71.0,271.0,271.0
+RS037,Madurai,Electronics,Scooter,3.9,Unfinished,1,1800,1800,39.5,1839.5,0.0
+RS038,Madurai,Books & Stationery,Scooter,8.6,Unfinished,1,250,250,63.0,313.0,0.0
+RS039,Dindigul,Electronics,Scooter,8.0,Unfinished,1,1800,1800,60.0,1860.0,0.0
+RS040,Madurai,Books & Stationery,Scooter,9.2,Completed,1,250,250,66.0,316.0,316.0
+RS041,Madurai,Books & Stationery,Bicycle,1.4,Completed,1,250,250,27.0,277.0,277.0
+RS042,Madurai,Food,Scooter,10.9,Completed,1,180,180,74.5,254.5,254.5
+RS043,Dindigul,Food,Bicycle,11.7,Unfinished,1,180,180,78.5,258.5,0.0
+RS044,Dindigul,Grocery,Scooter,11.2,Unfinished,1,350,350,76.0,426.0,0.0
+RS045,Madurai,Food,Scooter,10.6,Unfinished,1,180,180,73.0,253.0,0.0
+RS046,Madurai,Food,Scooter,10.0,Unfinished,1,180,180,70.0,250.0,0.0
+RS047,Madurai,Food,Scooter,10.5,Cancelled,1,180,180,72.5,252.5,0.0
+RS048,Dindigul,Grocery,Scooter,11.3,Completed,1,350,350,76.5,426.5,426.5
+RS049,Dindigul,Books & Stationery,Scooter,2.2,Completed,1,250,250,31.0,281.0,281.0
+RS050,Madurai,Grocery,Scooter,8.8,Completed,1,350,350,64.0,414.0,414.0
+RS051,Madurai,Grocery,Scooter,4.5,Unfinished,1,350,350,42.5,392.5,0.0
+RS052,Dindigul,Food,Scooter,8.7,Completed,1,180,180,63.5,243.5,243.5
+RS053,Dindigul,Grocery,Scooter,5.5,Unfinished,1,350,350,47.5,397.5,0.0
+RS054,Dindigul,Personal Care,Scooter,8.2,Completed,1,275,275,61.0,336.0,336.0
+RS055,Dindigul,Books & Stationery,Scooter,1.9,Completed,1,250,250,29.5,279.5,279.5
+RS056,Madurai,Books & Stationery,Scooter,1.3,Completed,1,250,250,26.5,276.5,276.5
+RS057,Dindigul,Food,Scooter,10.7,Completed,1,180,180,73.5,253.5,253.5
+RS058,Dindigul,Clothing,Scooter,10.5,Unfinished,1,650,650,72.5,722.5,0.0
+RS059,Dindigul,Food,Scooter,1.6,Completed,1,180,180,28.0,208.0,208.0
+RS060,Madurai,Grocery,Scooter,7.5,Cancelled,1,350,350,57.5,407.5,0.0
+RS061,Dindigul,Personal Care,Scooter,10.1,Completed,1,275,275,70.5,345.5,345.5
+RS062,Dindigul,Books & Stationery,Scooter,9.6,Completed,1,250,250,68.0,318.0,318.0
+RS063,Madurai,Medicine,Scooter,4.0,Completed,1,200,200,40.0,240.0,240.0
+RS064,Madurai,Books & Stationery,Scooter,5.6,Completed,1,250,250,48.0,298.0,298.0
+RS065,Dindigul,Electronics,Scooter,11.0,Completed,1,1800,1800,75.0,1875.0,1875.0
+RS066,Dindigul,Clothing,Scooter,5.3,Unfinished,1,650,650,46.5,696.5,0.0
+RS067,Dindigul,Food,Scooter,3.4,Completed,1,180,180,37.0,217.0,217.0
+RS068,Madurai,Food,Scooter,2.8,Completed,1,180,180,34.0,214.0,214.0
+RS069,Madurai,Grocery,Bicycle,8.1,Completed,1,350,350,60.5,410.5,410.5
+RS070,Dindigul,Grocery,Scooter,6.0,Completed,1,350,350,50.0,400.0,400.0
+RS071,Dindigul,Food,Scooter,6.9,Cancelled,1,180,180,54.5,234.5,0.0
+RS072,Dindigul,Personal Care,Scooter,1.3,Completed,1,275,275,26.5,301.5,301.5
+RS073,Madurai,Electronics,Scooter,2.3,Cancelled,1,1800,1800,31.5,1831.5,0.0
+RS074,Dindigul,Grocery,Scooter,7.7,Completed,1,350,350,58.5,408.5,408.5
+RS075,Dindigul,Books & Stationery,Scooter,8.5,Cancelled,1,250,250,62.5,312.5,0.0
+RS076,Dindigul,Grocery,Bicycle,10.1,Completed,1,350,350,70.5,420.5,420.5
+RS077,Dindigul,Personal Care,Bicycle,9.6,Completed,1,275,275,68.0,343.0,343.0
+RS078,Dindigul,Medicine,Scooter,5.8,Completed,1,200,200,49.0,249.0,249.0
+RS079,Dindigul,Grocery,Scooter,4.0,Unfinished,1,350,350,40.0,390.0,0.0
+RS080,Dindigul,Food,Scooter,4.5,Completed,1,180,180,42.5,222.5,222.5
+RS081,Dindigul,Medicine,Scooter,1.3,Unfinished,1,200,200,26.5,226.5,0.0
+RS082,Madurai,Grocery,Scooter,4.1,Completed,1,350,350,40.5,390.5,390.5
+RS083,Dindigul,Books & Stationery,Scooter,3.7,Completed,1,250,250,38.5,288.5,288.5
+RS084,Dindigul,Electronics,Scooter,4.2,Completed,1,1800,1800,41.0,1841.0,1841.0
+RS085,Madurai,Grocery,Scooter,6.8,Completed,1,350,350,54.0,404.0,404.0
+RS086,Dindigul,Food,Scooter,3.1,Completed,1,180,180,35.5,215.5,215.5
+RS087,Madurai,Personal Care,Scooter,7.5,Completed,1,275,275,57.5,332.5,332.5
+RS088,Madurai,Medicine,Scooter,8.8,Completed,1,200,200,64.0,264.0,264.0
+RS089,Madurai,Food,Bicycle,10.6,Completed,1,180,180,73.0,253.0,253.0
+RS090,Dindigul,Food,Scooter,11.4,Completed,1,180,180,77.0,257.0,257.0
+RS091,Madurai,Food,Scooter,2.6,Completed,1,180,180,33.0,213.0,213.0
+RS092,Madurai,Books & Stationery,Scooter,6.7,Completed,1,250,250,53.5,303.5,303.5
+RS093,Dindigul,Clothing,Scooter,7.3,Completed,1,650,650,56.5,706.5,706.5
+RS094,Madurai,Grocery,Scooter,3.6,Completed,1,350,350,38.0,388.0,388.0
+RS095,Madurai,Food,Scooter,1.4,Completed,1,180,180,27.0,207.0,207.0
+RS096,Madurai,Grocery,Scooter,9.8,Completed,1,350,350,69.0,419.0,419.0
+RS097,Madurai,Personal Care,Scooter,1.8,Completed,1,275,275,29.0,304.0,304.0
+RS098,Dindigul,Medicine,Scooter,5.4,Completed,1,200,200,47.0,247.0,247.0
+RS099,Dindigul,Personal Care,Scooter,4.5,Completed,1,275,275,42.5,317.5,317.5
+RS100,Madurai,Electronics,Bicycle,1.4,Completed,1,1800,1800,27.0,1827.0,1827.0
+RS101,Dindigul,Food,Scooter,12.0,Completed,1,180,180,80.0,260.0,260.0
+RS102,Dindigul,Clothing,Scooter,4.6,Completed,1,650,650,43.0,693.0,693.0
+RS103,Dindigul,Books & Stationery,Scooter,6.0,Completed,1,250,250,50.0,300.0,300.0
+RS104,Dindigul,Medicine,Bicycle,10.6,Completed,1,200,200,73.0,273.0,273.0
+RS105,Madurai,Grocery,Scooter,5.9,Completed,1,350,350,49.5,399.5,399.5
+RS106,Dindigul,Books & Stationery,Scooter,11.7,Completed,1,250,250,78.5,328.5,328.5
+RS107,Madurai,Food,Scooter,5.5,Completed,1,180,180,47.5,227.5,227.5
+RS108,Madurai,Grocery,Scooter,8.8,Completed,1,350,350,64.0,414.0,414.0
+RS109,Dindigul,Medicine,Bicycle,5.2,Cancelled,1,200,200,46.0,246.0,0.0
+RS110,Madurai,Personal Care,Bicycle,11.3,Completed,1,275,275,76.5,351.5,351.5
+RS111,Dindigul,Electronics,Bicycle,5.9,Completed,1,1800,1800,49.5,1849.5,1849.5
+RS112,Dindigul,Grocery,Scooter,10.6,Cancelled,1,350,350,73.0,423.0,0.0
+RS113,Madurai,Medicine,Scooter,4.5,Completed,1,200,200,42.5,242.5,242.5
+RS114,Madurai,Food,Scooter,4.7,Completed,1,180,180,43.5,223.5,223.5
+RS115,Dindigul,Personal Care,Scooter,2.6,Unfinished,1,275,275,33.0,308.0,0.0
+RS116,Madurai,Electronics,Scooter,7.9,Completed,1,1800,1800,59.5,1859.5,1859.5
+RS117,Dindigul,Grocery,Bicycle,1.4,Completed,1,350,350,27.0,377.0,377.0
+RS118,Dindigul,Books & Stationery,Bicycle,9.4,Completed,1,250,250,67.0,317.0,317.0
+RS119,Dindigul,Books & Stationery,Bicycle,4.9,Completed,1,250,250,44.5,294.5,294.5
+RS120,Madurai,Food,Scooter,2.9,Completed,1,180,180,34.5,214.5,214.5
+RS121,Dindigul,Clothing,Bicycle,3.8,Completed,1,650,650,39.0,689.0,689.0
+RS122,Madurai,Medicine,Bicycle,7.0,Completed,1,200,200,55.0,255.0,255.0
+RS123,Dindigul,Clothing,Scooter,10.3,Completed,1,650,650,71.5,721.5,721.5
+RS124,Dindigul,Medicine,Bicycle,4.9,Completed,1,200,200,44.5,244.5,244.5
+RS125,Dindigul,Food,Scooter,9.2,Unfinished,1,180,180,66.0,246.0,0.0
+RS126,Dindigul,Grocery,Bicycle,8.0,Completed,1,350,350,60.0,410.0,410.0
+RS127,Madurai,Food,Scooter,9.7,Completed,1,180,180,68.5,248.5,248.5
+RS128,Dindigul,Personal Care,Scooter,9.7,Unfinished,1,275,275,68.5,343.5,0.0
+RS129,Dindigul,Electronics,Scooter,11.1,Cancelled,1,1800,1800,75.5,1875.5,0.0
+RS130,Dindigul,Electronics,Bicycle,11.6,Completed,1,1800,1800,78.0,1878.0,1878.0
+RS131,Madurai,Grocery,Bicycle,5.0,Unfinished,1,350,350,45.0,395.0,0.0
+RS132,Madurai,Food,Scooter,9.2,Completed,1,180,180,66.0,246.0,246.0
+RS133,Dindigul,Electronics,Scooter,10.7,Completed,1,1800,1800,73.5,1873.5,1873.5
+RS134,Madurai,Personal Care,Scooter,4.3,Completed,1,275,275,41.5,316.5,316.5
+RS135,Dindigul,Food,Bicycle,2.5,Completed,1,180,180,32.5,212.5,212.5
+RS136,Dindigul,Medicine,Scooter,2.1,Completed,1,200,200,30.5,230.5,230.5
+RS137,Madurai,Food,Scooter,10.4,Completed,1,180,180,72.0,252.0,252.0
+RS138,Dindigul,Clothing,Scooter,5.4,Completed,1,650,650,47.0,697.0,697.0
+RS139,Dindigul,Clothing,Scooter,9.7,Completed,1,650,650,68.5,718.5,718.5
+RS140,Madurai,Food,Bicycle,7.5,Unfinished,1,180,180,57.5,237.5,0.0
+RS141,Madurai,Medicine,Scooter,10.4,Completed,1,200,200,72.0,272.0,272.0
+RS142,Madurai,Medicine,Scooter,4.9,Unfinished,1,200,200,44.5,244.5,0.0
+RS143,Dindigul,Grocery,Scooter,5.6,Completed,1,350,350,48.0,398.0,398.0
+RS144,Madurai,Electronics,Scooter,2.2,Completed,1,1800,1800,31.0,1831.0,1831.0
+RS145,Dindigul,Grocery,Scooter,10.3,Completed,1,350,350,71.5,421.5,421.5
+RS146,Madurai,Food,Scooter,4.5,Completed,1,180,180,42.5,222.5,222.5
+RS147,Dindigul,Medicine,Scooter,6.6,Completed,1,200,200,53.0,253.0,253.0
+RS148,Madurai,Clothing,Bicycle,10.5,Completed,1,650,650,72.5,722.5,722.5
+RS149,Dindigul,Food,Scooter,4.4,Completed,1,180,180,42.0,222.0,222.0
+RS150,Madurai,Grocery,Scooter,2.0,Completed,1,350,350,30.0,380.0,380.0
+RS151,Madurai,Personal Care,Scooter,2.3,Completed,1,275,275,31.5,306.5,306.5
+RS152,Dindigul,Books & Stationery,Bicycle,4.4,Completed,1,250,250,42.0,292.0,292.0
+RS153,Dindigul,Grocery,Scooter,2.3,Completed,1,350,350,31.5,381.5,381.5
+RS154,Madurai,Medicine,Bicycle,7.7,Completed,1,200,200,58.5,258.5,258.5
+RS155,Dindigul,Food,Scooter,1.1,Unfinished,1,180,180,25.5,205.5,0.0
+RS156,Dindigul,Food,Scooter,9.2,Completed,1,180,180,66.0,246.0,246.0
+RS157,Dindigul,Grocery,Scooter,4.6,Cancelled,1,350,350,43.0,393.0,0.0
+RS158,Madurai,Books & Stationery,Bicycle,1.9,Completed,1,250,250,29.5,279.5,279.5
+RS159,Dindigul,Food,Scooter,5.7,Completed,1,180,180,48.5,228.5,228.5
+RS160,Dindigul,Food,Scooter,11.8,Completed,1,180,180,79.0,259.0,259.0
+RS161,Madurai,Food,Bicycle,6.5,Completed,1,180,180,52.5,232.5,232.5
+RS162,Madurai,Books & Stationery,Scooter,10.2,Unfinished,1,250,250,71.0,321.0,0.0
+RS163,Madurai,Food,Scooter,6.1,Completed,1,180,180,50.5,230.5,230.5
+RS164,Dindigul,Personal Care,Scooter,1.2,Completed,1,275,275,26.0,301.0,301.0
+RS165,Dindigul,Electronics,Bicycle,10.3,Completed,1,1800,1800,71.5,1871.5,1871.5
+RS166,Dindigul,Food,Bicycle,9.6,Completed,1,180,180,68.0,248.0,248.0
+RS167,Madurai,Food,Scooter,9.0,Unfinished,1,180,180,65.0,245.0,0.0
+RS168,Madurai,Books & Stationery,Scooter,7.6,Completed,1,250,250,58.0,308.0,308.0
+RS169,Dindigul,Food,Scooter,8.5,Unfinished,1,180,180,62.5,242.5,0.0
+RS170,Dindigul,Food,Bicycle,1.8,Completed,1,180,180,29.0,209.0,209.0
+RS171,Dindigul,Personal Care,Bicycle,1.8,Completed,1,275,275,29.0,304.0,304.0
+RS172,Dindigul,Books & Stationery,Scooter,7.5,Completed,1,250,250,57.5,307.5,307.5
+RS173,Madurai,Medicine,Scooter,7.7,Completed,1,200,200,58.5,258.5,258.5
+RS174,Dindigul,Clothing,Bicycle,3.7,Completed,1,650,650,38.5,688.5,688.5
+RS175,Dindigul,Clothing,Scooter,11.1,Completed,1,650,650,75.5,725.5,725.5
+RS176,Madurai,Food,Bicycle,2.0,Completed,1,180,180,30.0,210.0,210.0
+RS177,Dindigul,Food,Scooter,1.9,Completed,1,180,180,29.5,209.5,209.5
+RS178,Dindigul,Grocery,Scooter,7.1,Completed,1,350,350,55.5,405.5,405.5
+RS179,Dindigul,Grocery,Bicycle,8.1,Completed,1,350,350,60.5,410.5,410.5
+RS180,Madurai,Medicine,Bicycle,3.5,Completed,1,200,200,37.5,237.5,237.5
+RS181,Madurai,Clothing,Scooter,6.9,Completed,1,650,650,54.5,704.5,704.5
+RS182,Madurai,Books & Stationery,Scooter,9.5,Unfinished,1,250,250,67.5,317.5,0.0
+RS183,Madurai,Personal Care,Bicycle,8.9,Cancelled,1,275,275,64.5,339.5,0.0
+RS184,Dindigul,Food,Bicycle,3.6,Cancelled,1,180,180,38.0,218.0,0.0
+RS185,Dindigul,Grocery,Bicycle,6.1,Completed,1,350,350,50.5,400.5,400.5
+RS186,Dindigul,Grocery,Scooter,9.8,Completed,1,350,350,69.0,419.0,419.0
+RS187,Dindigul,Electronics,Scooter,4.1,Completed,1,1800,1800,40.5,1840.5,1840.5
+RS188,Dindigul,Food,Scooter,11.4,Completed,1,180,180,77.0,257.0,257.0
+RS189,Madurai,Food,Scooter,5.2,Completed,1,180,180,46.0,226.0,226.0
+RS190,Madurai,Grocery,Scooter,2.6,Completed,1,350,350,33.0,383.0,383.0
+RS191,Madurai,Grocery,Bicycle,1.2,Completed,1,350,350,26.0,376.0,376.0
+RS192,Madurai,Grocery,Scooter,2.2,Completed,1,350,350,31.0,381.0,381.0
+RS193,Dindigul,Food,Scooter,10.2,Completed,1,180,180,71.0,251.0,251.0
+RS194,Madurai,Personal Care,Scooter,5.7,Completed,1,275,275,48.5,323.5,323.5
+RS195,Madurai,Grocery,Scooter,6.6,Cancelled,1,350,350,53.0,403.0,0.0
+RS196,Madurai,Electronics,Scooter,3.8,Completed,1,1800,1800,39.0,1839.0,1839.0
+RS197,Madurai,Medicine,Scooter,7.4,Completed,1,200,200,57.0,257.0,257.0
+RS198,Dindigul,Food,Bicycle,6.3,Completed,1,180,180,51.5,231.5,231.5
+RS199,Madurai,Personal Care,Scooter,4.2,Completed,1,275,275,41.0,316.0,316.0
+RS200,Dindigul,Electronics,Scooter,3.8,Completed,1,1800,1800,39.0,1839.0,1839.0
+RS201,Dindigul,Electronics,Bicycle,12.3,Completed,1,1800,1800,81.5,1881.5,1881.5
+RS202,Dindigul,Grocery,Bicycle,11.0,Completed,1,350,350,75.0,425.0,425.0
+RS203,Madurai,Medicine,Scooter,6.5,Completed,1,200,200,52.5,252.5,252.5
+RS204,Madurai,Food,Scooter,8.2,Unfinished,1,180,180,61.0,241.0,0.0
+RS205,Dindigul,Personal Care,Bicycle,9.2,Completed,1,275,275,66.0,341.0,341.0
+RS206,Madurai,Grocery,Scooter,4.6,Completed,1,350,350,43.0,393.0,393.0
+RS207,Madurai,Food,Scooter,3.4,Completed,1,180,180,37.0,217.0,217.0
+RS208,Madurai,Electronics,Scooter,6.3,Completed,1,1800,1800,51.5,1851.5,1851.5
+RS209,Madurai,Food,Scooter,7.7,Unfinished,1,180,180,58.5,238.5,0.0
+RS210,Dindigul,Medicine,Scooter,3.1,Cancelled,1,200,200,35.5,235.5,0.0
+RS211,Dindigul,Food,Scooter,12.9,Completed,1,180,180,84.5,264.5,264.5
+RS212,Madurai,Food,Scooter,4.7,Completed,1,180,180,43.5,223.5,223.5
+RS213,Dindigul,Medicine,Scooter,7.1,Completed,1,200,200,55.5,255.5,255.5
+RS214,Madurai,Personal Care,Scooter,2.9,Completed,1,275,275,34.5,309.5,309.5
+RS215,Madurai,Grocery,Scooter,5.8,Completed,1,350,350,49.0,399.0,399.0
+RS216,Madurai,Books & Stationery,Scooter,12.4,Completed,1,250,250,82.0,332.0,332.0
+RS217,Dindigul,Grocery,Scooter,7.0,Completed,1,350,350,55.0,405.0,405.0
+RS218,Dindigul,Food,Scooter,8.8,Completed,1,180,180,64.0,244.0,244.0
+RS219,Dindigul,Food,Bicycle,9.4,Completed,1,180,180,67.0,247.0,247.0
+RS220,Dindigul,Grocery,Scooter,11.1,Completed,1,350,350,75.5,425.5,425.5
+RS221,Dindigul,Personal Care,Bicycle,8.8,Completed,1,275,275,64.0,339.0,339.0
+RS222,Madurai,Food,Scooter,8.7,Completed,1,180,180,63.5,243.5,243.5
+RS223,Dindigul,Food,Scooter,6.1,Completed,1,180,180,50.5,230.5,230.5
+RS224,Dindigul,Medicine,Scooter,6.5,Unfinished,1,200,200,52.5,252.5,0.0
+RS225,Dindigul,Electronics,Scooter,11.2,Unfinished,1,1800,1800,76.0,1876.0,0.0
+RS226,Madurai,Food,Scooter,6.6,Completed,1,180,180,53.0,233.0,233.0
+RS227,Madurai,Grocery,Bicycle,11.8,Completed,1,350,350,79.0,429.0,429.0
+RS228,Dindigul,Medicine,Scooter,8.7,Completed,1,200,200,63.5,263.5,263.5
+RS229,Madurai,Clothing,Scooter,4.3,Unfinished,1,650,650,41.5,691.5,0.0
+RS230,Madurai,Food,Scooter,3.1,Completed,1,180,180,35.5,215.5,215.5
+RS231,Madurai,Food,Scooter,1.2,Completed,1,180,180,26.0,206.0,206.0
+RS232,Madurai,Clothing,Scooter,7.5,Unfinished,1,650,650,57.5,707.5,0.0
+RS233,Madurai,Grocery,Scooter,7.2,Completed,1,350,350,56.0,406.0,406.0
+RS234,Madurai,Personal Care,Scooter,5.6,Completed,1,275,275,48.0,323.0,323.0
+RS235,Dindigul,Grocery,Scooter,4.5,Unfinished,1,350,350,42.5,392.5,0.0
+RS236,Madurai,Electronics,Scooter,7.4,Unfinished,1,1800,1800,57.0,1857.0,0.0
+RS237,Dindigul,Medicine,Bicycle,8.3,Completed,1,200,200,61.5,261.5,261.5
+RS238,Dindigul,Food,Bicycle,5.7,Unfinished,1,180,180,48.5,228.5,0.0
+RS239,Madurai,Food,Scooter,3.9,Unfinished,1,180,180,39.5,219.5,0.0
+RS240,Dindigul,Electronics,Scooter,6.9,Completed,1,1800,1800,54.5,1854.5,1854.5
+RS241,Dindigul,Medicine,Bicycle,5.0,Completed,1,200,200,45.0,245.0,245.0
+RS242,Dindigul,Grocery,Scooter,11.4,Completed,1,350,350,77.0,427.0,427.0
+RS243,Dindigul,Books & Stationery,Scooter,11.1,Completed,1,250,250,75.5,325.5,325.5
+RS244,Madurai,Grocery,Scooter,9.2,Completed,1,350,350,66.0,416.0,416.0
+RS245,Madurai,Medicine,Bicycle,2.5,Completed,1,200,200,32.5,232.5,232.5
+RS246,Dindigul,Grocery,Scooter,10.3,Completed,1,350,350,71.5,421.5,421.5
+RS247,Madurai,Clothing,Scooter,3.4,Completed,1,650,650,37.0,687.0,687.0
+RS248,Dindigul,Food,Scooter,3.6,Completed,1,180,180,38.0,218.0,218.0
+RS249,Madurai,Food,Scooter,10.2,Unfinished,1,180,180,71.0,251.0,0.0
+RS250,Madurai,Electronics,Scooter,6.7,Completed,1,1800,1800,53.5,1853.5,1853.5
+RS251,Dindigul,Food,Scooter,2.0,Completed,1,180,180,30.0,210.0,210.0
+RS252,Dindigul,Grocery,Scooter,10.2,Completed,1,350,350,71.0,421.0,421.0
+RS253,Madurai,Medicine,Scooter,6.2,Completed,1,200,200,51.0,251.0,251.0
+RS254,Dindigul,Food,Scooter,3.9,Completed,1,180,180,39.5,219.5,219.5
+RS255,Madurai,Books & Stationery,Scooter,6.0,Unfinished,1,250,250,50.0,300.0,0.0
+RS256,Dindigul,Food,Scooter,1.0,Completed,1,180,180,25.0,205.0,205.0
+RS257,Madurai,Food,Bicycle,7.6,Completed,1,180,180,58.0,238.0,238.0
+RS258,Dindigul,Personal Care,Scooter,8.9,Unfinished,1,275,275,64.5,339.5,0.0
+RS259,Dindigul,Food,Scooter,4.1,Completed,1,180,180,40.5,220.5,220.5
+RS260,Dindigul,Medicine,Bicycle,8.4,Completed,1,200,200,62.0,262.0,262.0
+RS261,Dindigul,Clothing,Bicycle,6.2,Completed,1,650,650,51.0,701.0,701.0
+RS262,Dindigul,Food,Scooter,6.7,Completed,1,180,180,53.5,233.5,233.5
+RS263,Madurai,Books & Stationery,Scooter,4.2,Completed,1,250,250,41.0,291.0,291.0
+RS264,Dindigul,Personal Care,Scooter,9.9,Unfinished,1,275,275,69.5,344.5,0.0
+RS265,Madurai,Electronics,Scooter,6.0,Completed,1,1800,1800,50.0,1850.0,1850.0
+RS266,Dindigul,Grocery,Bicycle,9.3,Completed,1,350,350,66.5,416.5,416.5
+RS267,Madurai,Grocery,Bicycle,6.4,Completed,1,350,350,52.0,402.0,402.0
+RS268,Madurai,Grocery,Bicycle,6.1,Unfinished,1,350,350,50.5,400.5,0.0
+RS269,Dindigul,Books & Stationery,Bicycle,4.1,Completed,1,250,250,40.5,290.5,290.5
+RS270,Dindigul,Medicine,Bicycle,6.5,Completed,1,200,200,52.5,252.5,252.5
+RS271,Dindigul,Medicine,Scooter,2.4,Completed,1,200,200,32.0,232.0,232.0
+RS272,Dindigul,Medicine,Scooter,5.8,Completed,1,200,200,49.0,249.0,249.0
+RS273,Madurai,Clothing,Scooter,8.1,Completed,1,650,650,60.5,710.5,710.5
+RS274,Madurai,Food,Scooter,6.6,Cancelled,1,180,180,53.0,233.0,0.0
+RS275,Madurai,Grocery,Scooter,10.3,Completed,1,350,350,71.5,421.5,421.5
+RS276,Dindigul,Books & Stationery,Scooter,13.8,Completed,1,250,250,89.0,339.0,339.0
+RS277,Dindigul,Medicine,Bicycle,6.6,Completed,1,200,200,53.0,253.0,253.0
+RS278,Dindigul,Grocery,Bicycle,6.2,Completed,1,350,350,51.0,401.0,401.0
+RS279,Dindigul,Food,Scooter,6.0,Completed,1,180,180,50.0,230.0,230.0
+RS280,Madurai,Food,Scooter,6.8,Completed,1,180,180,54.0,234.0,234.0
+RS281,Madurai,Electronics,Bicycle,1.0,Completed,1,1800,1800,25.0,1825.0,1825.0
+RS282,Madurai,Grocery,Scooter,6.4,Unfinished,1,350,350,52.0,402.0,0.0
+RS283,Dindigul,Food,Scooter,6.6,Completed,1,180,180,53.0,233.0,233.0
+RS284,Dindigul,Books & Stationery,Scooter,9.9,Completed,1,250,250,69.5,319.5,319.5
+RS285,Madurai,Clothing,Scooter,7.5,Completed,1,650,650,57.5,707.5,707.5
+RS286,Dindigul,Food,Scooter,10.2,Completed,1,180,180,71.0,251.0,251.0
+RS287,Dindigul,Food,Scooter,3.8,Unfinished,1,180,180,39.0,219.0,0.0
+RS288,Dindigul,Grocery,Bicycle,4.7,Completed,1,350,350,43.5,393.5,393.5
+RS289,Madurai,Food,Bicycle,5.1,Unfinished,1,180,180,45.5,225.5,0.0
+RS290,Madurai,Food,Scooter,8.0,Completed,1,180,180,60.0,240.0,240.0
+RS291,Madurai,Food,Scooter,4.8,Completed,1,180,180,44.0,224.0,224.0
+RS292,Dindigul,Grocery,Scooter,8.9,Unfinished,1,350,350,64.5,414.5,0.0
+RS293,Dindigul,Electronics,Scooter,6.4,Completed,1,1800,1800,52.0,1852.0,1852.0
+RS294,Dindigul,Food,Scooter,9.8,Completed,1,180,180,69.0,249.0,249.0
+RS295,Madurai,Electronics,Scooter,7.7,Completed,1,1800,1800,58.5,1858.5,1858.5
+RS296,Dindigul,Food,Scooter,12.6,Completed,1,180,180,83.0,263.0,263.0
+RS297,Madurai,Medicine,Scooter,1.6,Completed,1,200,200,28.0,228.0,228.0
+RS298,Dindigul,Electronics,Bicycle,4.7,Completed,1,1800,1800,43.5,1843.5,1843.5
+RS299,Madurai,Grocery,Scooter,8.5,Completed,1,350,350,62.5,412.5,412.5
+RS300,Dindigul,Electronics,Scooter,7.0,Completed,1,1800,1800,55.0,1855.0,1855.0
+RS301,Dindigul,Books & Stationery,Scooter,5.9,Unfinished,1,250,250,49.5,299.5,0.0
+RS302,Madurai,Clothing,Scooter,5.1,Cancelled,1,650,650,45.5,695.5,0.0
+RS303,Madurai,Food,Scooter,11.6,Unfinished,1,180,180,78.0,258.0,0.0
+RS304,Dindigul,Medicine,Scooter,6.2,Completed,1,200,200,51.0,251.0,251.0
+RS305,Dindigul,Electronics,Scooter,6.9,Completed,1,1800,1800,54.5,1854.5,1854.5
+RS306,Madurai,Grocery,Scooter,6.7,Completed,1,350,350,53.5,403.5,403.5
+RS307,Madurai,Medicine,Scooter,7.2,Unfinished,1,200,200,56.0,256.0,0.0
+RS308,Dindigul,Books & Stationery,Scooter,4.9,Cancelled,1,250,250,44.5,294.5,0.0
+RS309,Madurai,Electronics,Bicycle,9.1,Completed,1,1800,1800,65.5,1865.5,1865.5
+RS310,Dindigul,Grocery,Bicycle,2.7,Completed,1,350,350,33.5,383.5,383.5
+RS311,Dindigul,Food,Bicycle,9.2,Completed,1,180,180,66.0,246.0,246.0
+RS312,Dindigul,Grocery,Scooter,2.9,Completed,1,350,350,34.5,384.5,384.5
+RS313,Madurai,Grocery,Scooter,8.7,Unfinished,1,350,350,63.5,413.5,0.0
+RS314,Dindigul,Food,Scooter,6.2,Completed,1,180,180,51.0,231.0,231.0
+RS315,Dindigul,Food,Bicycle,1.0,Completed,1,180,180,25.0,205.0,205.0
+RS316,Madurai,Grocery,Scooter,5.0,Completed,1,350,350,45.0,395.0,395.0
+RS317,Dindigul,Grocery,Scooter,1.0,Completed,1,350,350,25.0,375.0,375.0
+RS318,Madurai,Food,Scooter,8.5,Completed,1,180,180,62.5,242.5,242.5
+RS319,Madurai,Grocery,Scooter,1.0,Completed,1,350,350,25.0,375.0,375.0
+RS320,Madurai,Books & Stationery,Scooter,9.7,Completed,1,250,250,68.5,318.5,318.5
+RS321,Madurai,Personal Care,Scooter,1.0,Completed,1,275,275,25.0,300.0,300.0
+RS322,Madurai,Clothing,Scooter,10.2,Completed,1,650,650,71.0,721.0,721.0
+RS323,Dindigul,Clothing,Scooter,3.7,Completed,1,650,650,38.5,688.5,688.5
+RS324,Madurai,Food,Scooter,4.6,Completed,1,180,180,43.0,223.0,223.0
+RS325,Dindigul,Medicine,Scooter,3.6,Completed,1,200,200,38.0,238.0,238.0
+RS326,Dindigul,Books & Stationery,Bicycle,4.7,Completed,1,250,250,43.5,293.5,293.5
+RS327,Madurai,Books & Stationery,Scooter,5.6,Unfinished,1,250,250,48.0,298.0,0.0
+RS328,Madurai,Grocery,Scooter,1.0,Completed,1,350,350,25.0,375.0,375.0
+RS329,Madurai,Medicine,Scooter,6.2,Unfinished,1,200,200,51.0,251.0,0.0
+RS330,Dindigul,Food,Bicycle,11.2,Unfinished,1,180,180,76.0,256.0,0.0
+RS331,Dindigul,Food,Scooter,10.1,Completed,1,180,180,70.5,250.5,250.5
+RS332,Madurai,Food,Bicycle,2.7,Cancelled,1,180,180,33.5,213.5,0.0
+RS333,Dindigul,Medicine,Bicycle,9.6,Completed,1,200,200,68.0,268.0,268.0
+RS334,Dindigul,Books & Stationery,Bicycle,9.0,Completed,1,250,250,65.0,315.0,315.0
+RS335,Madurai,Personal Care,Scooter,9.7,Cancelled,1,275,275,68.5,343.5,0.0
+RS336,Madurai,Grocery,Scooter,7.0,Unfinished,1,350,350,55.0,405.0,0.0
+RS337,Dindigul,Personal Care,Scooter,5.6,Completed,1,275,275,48.0,323.0,323.0
+RS338,Dindigul,Books & Stationery,Scooter,5.9,Completed,1,250,250,49.5,299.5,299.5
+RS339,Madurai,Books & Stationery,Scooter,9.9,Completed,1,250,250,69.5,319.5,319.5
+RS340,Dindigul,Books & Stationery,Bicycle,10.4,Completed,1,250,250,72.0,322.0,322.0
+RS341,Madurai,Food,Scooter,7.3,Completed,1,180,180,56.5,236.5,236.5
+RS342,Madurai,Clothing,Bicycle,3.1,Completed,1,650,650,35.5,685.5,685.5
+RS343,Madurai,Food,Scooter,3.9,Unfinished,1,180,180,39.5,219.5,0.0
+RS344,Dindigul,Personal Care,Scooter,9.4,Completed,1,275,275,67.0,342.0,342.0
+RS345,Dindigul,Electronics,Bicycle,3.8,Completed,1,1800,1800,39.0,1839.0,1839.0
+RS346,Madurai,Food,Scooter,7.2,Completed,1,180,180,56.0,236.0,236.0
+RS347,Madurai,Grocery,Scooter,9.7,Completed,1,350,350,68.5,418.5,418.5
+RS348,Dindigul,Books & Stationery,Scooter,2.7,Completed,1,250,250,33.5,283.5,283.5
+RS349,Dindigul,Clothing,Scooter,5.5,Completed,1,650,650,47.5,697.5,697.5
+RS350,Dindigul,Clothing,Bicycle,7.3,Completed,1,650,650,56.5,706.5,706.5
+RS351,Madurai,Medicine,Scooter,7.6,Cancelled,1,200,200,58.0,258.0,0.0
+RS352,Dindigul,Food,Scooter,2.0,Completed,1,180,180,30.0,210.0,210.0
+RS353,Dindigul,Food,Bicycle,4.8,Completed,1,180,180,44.0,224.0,224.0
+RS354,Dindigul,Personal Care,Scooter,6.9,Completed,1,275,275,54.5,329.5,329.5
+RS355,Dindigul,Food,Scooter,4.1,Completed,1,180,180,40.5,220.5,220.5
+RS356,Dindigul,Personal Care,Scooter,7.5,Completed,1,275,275,57.5,332.5,332.5
+RS357,Madurai,Food,Scooter,4.7,Completed,1,180,180,43.5,223.5,223.5
+RS358,Dindigul,Electronics,Bicycle,7.1,Unfinished,1,1800,1800,55.5,1855.5,0.0
+RS359,Madurai,Clothing,Bicycle,11.9,Completed,1,650,650,79.5,729.5,729.5
+RS360,Dindigul,Books & Stationery,Bicycle,7.3,Completed,1,250,250,56.5,306.5,306.5
+RS361,Madurai,Books & Stationery,Bicycle,10.9,Unfinished,1,250,250,74.5,324.5,0.0
+RS362,Madurai,Food,Scooter,5.1,Cancelled,1,180,180,45.5,225.5,0.0
+RS363,Dindigul,Medicine,Scooter,1.0,Completed,1,200,200,25.0,225.0,225.0
+RS364,Madurai,Books & Stationery,Scooter,6.2,Completed,1,250,250,51.0,301.0,301.0
+RS365,Dindigul,Clothing,Bicycle,1.8,Completed,1,650,650,29.0,679.0,679.0
+RS366,Dindigul,Food,Bicycle,1.0,Completed,1,180,180,25.0,205.0,205.0
+RS367,Dindigul,Medicine,Bicycle,9.1,Completed,1,200,200,65.5,265.5,265.5
+RS368,Dindigul,Food,Scooter,5.5,Unfinished,1,180,180,47.5,227.5,0.0
+RS369,Dindigul,Books & Stationery,Scooter,4.5,Completed,1,250,250,42.5,292.5,292.5
+RS370,Madurai,Books & Stationery,Scooter,2.8,Unfinished,1,250,250,34.0,284.0,0.0
+RS371,Dindigul,Grocery,Scooter,8.6,Completed,1,350,350,63.0,413.0,413.0
+RS372,Dindigul,Food,Scooter,11.5,Completed,1,180,180,77.5,257.5,257.5
+RS373,Madurai,Personal Care,Scooter,8.5,Completed,1,275,275,62.5,337.5,337.5
+RS374,Dindigul,Grocery,Bicycle,9.4,Completed,1,350,350,67.0,417.0,417.0
+RS375,Madurai,Personal Care,Scooter,4.6,Unfinished,1,275,275,43.0,318.0,0.0
+RS376,Dindigul,Medicine,Scooter,7.1,Unfinished,1,200,200,55.5,255.5,0.0
+RS377,Dindigul,Food,Bicycle,5.9,Completed,1,180,180,49.5,229.5,229.5
+RS378,Dindigul,Electronics,Scooter,8.8,Completed,1,1800,1800,64.0,1864.0,1864.0
+RS379,Madurai,Personal Care,Scooter,6.7,Completed,1,275,275,53.5,328.5,328.5
+RS380,Dindigul,Clothing,Scooter,2.8,Completed,1,650,650,34.0,684.0,684.0
+RS381,Dindigul,Clothing,Scooter,4.8,Completed,1,650,650,44.0,694.0,694.0
+RS382,Dindigul,Food,Scooter,8.5,Completed,1,180,180,62.5,242.5,242.5
+RS383,Madurai,Food,Scooter,6.4,Completed,1,180,180,52.0,232.0,232.0
+RS384,Dindigul,Books & Stationery,Bicycle,11.0,Completed,1,250,250,75.0,325.0,325.0
+RS385,Madurai,Food,Scooter,5.1,Unfinished,1,180,180,45.5,225.5,0.0
+RS386,Madurai,Books & Stationery,Scooter,12.7,Completed,1,250,250,83.5,333.5,333.5
+RS387,Dindigul,Food,Scooter,6.5,Completed,1,180,180,52.5,232.5,232.5
+RS388,Madurai,Books & Stationery,Scooter,8.6,Cancelled,1,250,250,63.0,313.0,0.0
+RS389,Madurai,Personal Care,Scooter,14.2,Unfinished,1,275,275,91.0,366.0,0.0
+RS390,Madurai,Medicine,Scooter,8.5,Completed,1,200,200,62.5,262.5,262.5
+RS391,Madurai,Food,Scooter,12.1,Completed,1,180,180,80.5,260.5,260.5
+RS392,Dindigul,Clothing,Scooter,2.8,Cancelled,1,650,650,34.0,684.0,0.0
+RS393,Madurai,Clothing,Scooter,11.6,Completed,1,650,650,78.0,728.0,728.0
+RS394,Madurai,Food,Scooter,6.6,Completed,1,180,180,53.0,233.0,233.0
+RS395,Dindigul,Food,Scooter,9.2,Completed,1,180,180,66.0,246.0,246.0
+RS396,Dindigul,Grocery,Scooter,5.2,Completed,1,350,350,46.0,396.0,396.0
+RS397,Dindigul,Grocery,Scooter,9.5,Completed,1,350,350,67.5,417.5,417.5
+RS398,Dindigul,Food,Scooter,6.9,Unfinished,1,180,180,54.5,234.5,0.0
+RS399,Dindigul,Food,Scooter,1.0,Completed,1,180,180,25.0,205.0,205.0
+RS400,Dindigul,Grocery,Scooter,4.4,Completed,1,350,350,42.0,392.0,392.0
+RS401,Madurai,Food,Scooter,12.1,Completed,1,180,180,80.5,260.5,260.5
+RS402,Dindigul,Food,Bicycle,4.6,Completed,1,180,180,43.0,223.0,223.0
+RS403,Dindigul,Clothing,Scooter,4.1,Completed,1,650,650,40.5,690.5,690.5
+RS404,Madurai,Books & Stationery,Scooter,9.9,Unfinished,1,250,250,69.5,319.5,0.0
+RS405,Dindigul,Grocery,Bicycle,4.7,Completed,1,350,350,43.5,393.5,393.5
+RS406,Madurai,Personal Care,Scooter,6.0,Completed,1,275,275,50.0,325.0,325.0
+RS407,Madurai,Grocery,Bicycle,14.3,Unfinished,1,350,350,91.5,441.5,0.0
+RS408,Dindigul,Grocery,Bicycle,9.5,Completed,1,350,350,67.5,417.5,417.5
+RS409,Madurai,Personal Care,Scooter,11.4,Completed,1,275,275,77.0,352.0,352.0
+RS410,Dindigul,Food,Scooter,8.0,Completed,1,180,180,60.0,240.0,240.0
+RS411,Dindigul,Food,Scooter,6.7,Completed,1,180,180,53.5,233.5,233.5
+RS412,Dindigul,Food,Bicycle,6.6,Completed,1,180,180,53.0,233.0,233.0
+RS413,Madurai,Food,Scooter,9.1,Completed,1,180,180,65.5,245.5,245.5
+RS414,Madurai,Clothing,Scooter,9.6,Completed,1,650,650,68.0,718.0,718.0
+RS415,Dindigul,Medicine,Bicycle,7.3,Cancelled,1,200,200,56.5,256.5,0.0
+RS416,Madurai,Grocery,Scooter,12.6,Unfinished,1,350,350,83.0,433.0,0.0
+RS417,Madurai,Food,Bicycle,6.8,Completed,1,180,180,54.0,234.0,234.0
+RS418,Dindigul,Medicine,Scooter,3.1,Completed,1,200,200,35.5,235.5,235.5
+RS419,Dindigul,Medicine,Scooter,5.8,Completed,1,200,200,49.0,249.0,249.0
+RS420,Dindigul,Personal Care,Scooter,1.4,Completed,1,275,275,27.0,302.0,302.0
+RS421,Madurai,Grocery,Bicycle,8.4,Completed,1,350,350,62.0,412.0,412.0
+RS422,Dindigul,Food,Bicycle,7.1,Completed,1,180,180,55.5,235.5,235.5
+RS423,Dindigul,Food,Bicycle,11.0,Completed,1,180,180,75.0,255.0,255.0
+RS424,Madurai,Grocery,Bicycle,8.3,Completed,1,350,350,61.5,411.5,411.5
+RS425,Dindigul,Personal Care,Scooter,6.2,Completed,1,275,275,51.0,326.0,326.0
+RS426,Madurai,Food,Scooter,11.5,Completed,1,180,180,77.5,257.5,257.5
+RS427,Dindigul,Clothing,Scooter,10.5,Completed,1,650,650,72.5,722.5,722.5
+RS428,Madurai,Food,Scooter,10.1,Completed,1,180,180,70.5,250.5,250.5
+RS429,Madurai,Food,Scooter,6.7,Completed,1,180,180,53.5,233.5,233.5
+RS430,Madurai,Food,Bicycle,2.6,Completed,1,180,180,33.0,213.0,213.0
+RS431,Dindigul,Books & Stationery,Scooter,10.3,Unfinished,1,250,250,71.5,321.5,0.0
+RS432,Dindigul,Books & Stationery,Scooter,1.0,Completed,1,250,250,25.0,275.0,275.0
+RS433,Dindigul,Electronics,Scooter,12.5,Completed,1,1800,1800,82.5,1882.5,1882.5
+RS434,Dindigul,Food,Scooter,3.6,Completed,1,180,180,38.0,218.0,218.0
+RS435,Dindigul,Food,Scooter,8.5,Completed,1,180,180,62.5,242.5,242.5
+RS436,Madurai,Personal Care,Scooter,7.6,Unfinished,1,275,275,58.0,333.0,0.0
+RS437,Dindigul,Food,Scooter,9.1,Completed,1,180,180,65.5,245.5,245.5
+RS438,Dindigul,Grocery,Bicycle,7.6,Completed,1,350,350,58.0,408.0,408.0
+RS439,Madurai,Books & Stationery,Scooter,3.2,Completed,1,250,250,36.0,286.0,286.0
+RS440,Dindigul,Food,Scooter,9.3,Unfinished,1,180,180,66.5,246.5,0.0
+RS441,Dindigul,Personal Care,Scooter,9.9,Completed,1,275,275,69.5,344.5,344.5
+RS442,Dindigul,Food,Scooter,9.2,Completed,1,180,180,66.0,246.0,246.0
+RS443,Dindigul,Food,Scooter,7.3,Completed,1,180,180,56.5,236.5,236.5
+RS444,Madurai,Grocery,Scooter,5.2,Completed,1,350,350,46.0,396.0,396.0
+RS445,Madurai,Medicine,Bicycle,1.6,Completed,1,200,200,28.0,228.0,228.0
+RS446,Dindigul,Clothing,Scooter,9.3,Completed,1,650,650,66.5,716.5,716.5
+RS447,Madurai,Electronics,Bicycle,4.3,Cancelled,1,1800,1800,41.5,1841.5,0.0
+RS448,Dindigul,Personal Care,Scooter,7.9,Completed,1,275,275,59.5,334.5,334.5
+RS449,Madurai,Electronics,Scooter,3.6,Unfinished,1,1800,1800,38.0,1838.0,0.0
+RS450,Madurai,Grocery,Scooter,2.7,Completed,1,350,350,33.5,383.5,383.5
+RS451,Dindigul,Grocery,Scooter,10.0,Completed,1,350,350,70.0,420.0,420.0
+RS452,Madurai,Books & Stationery,Scooter,2.3,Completed,1,250,250,31.5,281.5,281.5
+RS453,Dindigul,Books & Stationery,Scooter,5.0,Completed,1,250,250,45.0,295.0,295.0
+RS454,Madurai,Food,Scooter,8.1,Completed,1,180,180,60.5,240.5,240.5
+RS455,Madurai,Books & Stationery,Scooter,6.3,Cancelled,1,250,250,51.5,301.5,0.0
+RS456,Madurai,Food,Scooter,1.6,Completed,1,180,180,28.0,208.0,208.0
+RS457,Madurai,Food,Scooter,8.1,Completed,1,180,180,60.5,240.5,240.5
+RS458,Madurai,Electronics,Scooter,6.5,Unfinished,1,1800,1800,52.5,1852.5,0.0
+RS459,Madurai,Grocery,Bicycle,8.1,Completed,1,350,350,60.5,410.5,410.5
+RS460,Dindigul,Electronics,Scooter,12.0,Completed,1,1800,1800,80.0,1880.0,1880.0
+RS461,Madurai,Books & Stationery,Scooter,11.6,Unfinished,1,250,250,78.0,328.0,0.0
+RS462,Madurai,Food,Scooter,5.5,Completed,1,180,180,47.5,227.5,227.5
+RS463,Madurai,Food,Bicycle,6.2,Completed,1,180,180,51.0,231.0,231.0
+RS464,Madurai,Electronics,Bicycle,11.2,Completed,1,1800,1800,76.0,1876.0,1876.0
+RS465,Dindigul,Food,Scooter,6.9,Completed,1,180,180,54.5,234.5,234.5
+RS466,Madurai,Books & Stationery,Scooter,3.6,Completed,1,250,250,38.0,288.0,288.0
+RS467,Dindigul,Medicine,Scooter,6.4,Unfinished,1,200,200,52.0,252.0,0.0
+RS468,Dindigul,Personal Care,Bicycle,7.3,Completed,1,275,275,56.5,331.5,331.5
+RS469,Dindigul,Grocery,Scooter,3.7,Completed,1,350,350,38.5,388.5,388.5
+RS470,Madurai,Books & Stationery,Bicycle,3.1,Completed,1,250,250,35.5,285.5,285.5
+RS471,Madurai,Grocery,Bicycle,3.6,Completed,1,350,350,38.0,388.0,388.0
+RS472,Dindigul,Grocery,Scooter,4.5,Completed,1,350,350,42.5,392.5,392.5
+RS473,Dindigul,Grocery,Scooter,4.9,Completed,1,350,350,44.5,394.5,394.5
+RS474,Madurai,Books & Stationery,Scooter,9.6,Unfinished,1,250,250,68.0,318.0,0.0
+RS475,Dindigul,Food,Scooter,3.6,Unfinished,1,180,180,38.0,218.0,0.0
+RS476,Dindigul,Food,Scooter,4.3,Cancelled,1,180,180,41.5,221.5,0.0
+RS477,Madurai,Food,Scooter,2.2,Unfinished,1,180,180,31.0,211.0,0.0
+RS478,Dindigul,Personal Care,Bicycle,5.6,Completed,1,275,275,48.0,323.0,323.0
+RS479,Madurai,Books & Stationery,Bicycle,10.7,Unfinished,1,250,250,73.5,323.5,0.0
+RS480,Madurai,Grocery,Scooter,12.0,Unfinished,1,350,350,80.0,430.0,0.0
+RS481,Dindigul,Personal Care,Scooter,5.0,Completed,1,275,275,45.0,320.0,320.0
+RS482,Dindigul,Electronics,Scooter,8.5,Completed,1,1800,1800,62.5,1862.5,1862.5
+RS483,Dindigul,Medicine,Scooter,1.0,Unfinished,1,200,200,25.0,225.0,0.0
+RS484,Madurai,Grocery,Scooter,3.9,Completed,1,350,350,39.5,389.5,389.5
+RS485,Dindigul,Food,Scooter,8.1,Completed,1,180,180,60.5,240.5,240.5
+RS486,Madurai,Grocery,Scooter,1.0,Completed,1,350,350,25.0,375.0,375.0
+RS487,Dindigul,Books & Stationery,Bicycle,1.7,Completed,1,250,250,28.5,278.5,278.5
+RS488,Dindigul,Books & Stationery,Scooter,1.1,Completed,1,250,250,25.5,275.5,275.5
+RS489,Madurai,Books & Stationery,Scooter,6.5,Completed,1,250,250,52.5,302.5,302.5
+RS490,Madurai,Personal Care,Scooter,8.1,Completed,1,275,275,60.5,335.5,335.5
+RS491,Dindigul,Books & Stationery,Bicycle,1.4,Completed,1,250,250,27.0,277.0,277.0
+RS492,Dindigul,Food,Bicycle,9.4,Completed,1,180,180,67.0,247.0,247.0
+RS493,Dindigul,Clothing,Scooter,15.0,Completed,1,650,650,95.0,745.0,745.0
+RS494,Dindigul,Personal Care,Scooter,12.0,Completed,1,275,275,80.0,355.0,355.0
+RS495,Madurai,Books & Stationery,Bicycle,5.8,Completed,1,250,250,49.0,299.0,299.0
+RS496,Dindigul,Food,Scooter,11.5,Completed,1,180,180,77.5,257.5,257.5
+RS497,Dindigul,Books & Stationery,Scooter,9.1,Completed,1,250,250,65.5,315.5,315.5
+RS498,Madurai,Grocery,Scooter,8.0,Completed,1,350,350,60.0,410.0,410.0
+RS499,Madurai,Grocery,Scooter,8.6,Cancelled,1,350,350,63.0,413.0,0.0
+RS500,Dindigul,Grocery,Bicycle,6.2,Completed,1,350,350,51.0,401.0,401.0

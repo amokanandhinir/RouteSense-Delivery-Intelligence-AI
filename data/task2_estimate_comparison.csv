@@ -1,0 +1,3 @@
+Estimate_ID,Delivery_ID,Estimate_Type,Estimated_Time,Unit,Actual_Time_Min,Difference_Min,Result
+E001,RS001,Original Estimate,30.0,Minutes from pickup,34.0,4.0,Delayed
+E002,RS001,Updated Estimate,40.0,Minutes from pickup,34.0,-6.0,Faster than estimated
