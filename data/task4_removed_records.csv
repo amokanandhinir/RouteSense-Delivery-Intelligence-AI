@@ -1,0 +1,101 @@
+Delivery_ID,City,Product_Type,Pickup_Date,Pickup_Time,Delivery_Method,Distance_KM,Traffic_Level,Initial_Estimated_Time_Min,Actual_Delivery_Time_Min,Delivery_Status
+RS501,,Books & Stationery,29-10-2026,10:22,Scooter,9.1,Low,30,34.0,Completed
+RS502,dindigul,Food,30-10-2026,16:37,Scooter,7.6,Low,26,27.0,Completed
+RS503,  Dindigul  ,Grocery,01-10-2026,20:57,Scooter,9.9,Medium,38,38.0,Completed
+RS504,Dindigul,Food,15-11-2026,13:52,Scooter,-5.0,Medium,30,,Unfinished
+RS505,Dindigul,Clothing,18-11-2026,09:20,Scooter,9999.9,High,34,,Unfinished
+RS506,Dindigul,Books & Stationery,06-10-2026,25:78,Scooter,3.5,Medium,17,21.0,Completed
+RS507,Madurai,Electronics,2026/31/12,12:44,Bicycle,6.0,High,55,,Unfinished
+RS508,Madurai,  Food ,04-11-2026,19:58,Scooter,11.3,Low,36,35.0,Completed
+RS509,Madurai,Grocery,11-12-2026,11:44,Scooter,8.5,Medium,-12,,Unfinished
+RS510,Madurai,Food,10-11-2026,14:50,Scooter,3.9,very-high??,16,17.0,Completed
+RS511,,Food,28-11-2026,10:26,Scooter,3.9,Medium,18,18.0,Completed
+RS512,dindigul,Medicine,29-10-2026,10:21,,6.6,Medium,50,49.0,Completed
+RS513,  Madurai  ,Food,21-10-2026,19:36,Bicycle,5.6,Low,37,23.0,Completed
+RS514,Dindigul,Food,02-10-2026,19:36,Bicycle,-5.0,High,79,113.0,Completed
+RS515,Dindigul,Books & Stationery,07-11-2026,15:25,Bicycle,9999.9,Medium,24,,Completed
+RS516,Madurai,Medicine,08-11-2026,25:78,Scooter,6.6,Low,23,18.0,Completed
+RS517,Dindigul,Food,2026/31/12,08:00,Bicycle,7.6,Medium,57,66.0,Completed
+RS518,Dindigul,  Books & Stationery ,12-12-2026,09:20,Scooter,1.9,Low,10,14.0,Completed
+RS519,Madurai,Clothing,17-10-2026,10:11,Bicycle,8.3,Medium,-12,,Cancelled
+RS520,Madurai,Food,24-11-2026,11:36,Scooter,11.2,very-high??,51,48.0,Completed
+RS521,,Clothing,26-11-2026,16:49,Bicycle,6.0,Medium,46,36.0,Completed
+RS522,madurai,Books & Stationery,30-10-2026,18:02,Scooter,3.4,Medium,16,17.0,Completed
+RS523,  Madurai  ,Grocery,31-10-2026,12:45,Bicycle,8.4,Low,52,49.0,Completed
+RS524,Madurai,Food,13-12-2026,16:04,,-5.0,High,36,36.0,Completed
+RS525,Dindigul,Personal Care,07-10-2026,19:29,Scooter,9999.9,Medium,32,35.0,Completed
+RS526,Madurai,Grocery,14-10-2026,25:78,Scooter,3.1,Medium,15,18.0,Completed
+RS527,Dindigul,Food,2026/31/12,17:23,Scooter,2.1,High,14,17.0,Completed
+RS528,Madurai,  Food ,31-10-2026,10:50,Bicycle,5.5,High,51,66.0,Completed
+RS529,Madurai,Electronics,03-11-2026,21:22,Scooter,9.6,High,-12,,Completed
+RS530,Dindigul,Books & Stationery,08-10-2026,17:53,Scooter,9.1,very-high??,35,36.0,Completed
+RS531,,Clothing,21-10-2026,08:58,Scooter,11.6,High,52,57.0,Completed
+RS532,madurai,Clothing,31-10-2026,14:53,Scooter,2.3,Low,11,,Unfinished
+RS533,  Madurai  ,Medicine,11-10-2026,15:09,Scooter,8.2,Low,27,27.0,Completed
+RS534,Dindigul,Personal Care,08-11-2026,15:48,Scooter,-5.0,Medium,20,25.0,Completed
+RS535,Madurai,Grocery,12-12-2026,09:42,Scooter,9999.9,Medium,11,12.0,Completed
+RS536,Madurai,Medicine,21-10-2026,25:78,Bicycle,10.2,Medium,74,107.0,Completed
+RS537,Madurai,Electronics,2026/31/12,10:17,Scooter,3.9,Medium,18,,Unfinished
+RS538,Madurai,  Books & Stationery ,13-11-2026,11:28,,8.6,Medium,34,,Unfinished
+RS539,Dindigul,Electronics,07-10-2026,09:34,Scooter,8.0,High,-12,,Unfinished
+RS540,Madurai,Books & Stationery,03-11-2026,10:45,Scooter,9.2,very-high??,43,44.0,Completed
+RS541,,Books & Stationery,20-10-2026,17:18,Bicycle,1.4,Medium,15,17.0,Completed
+RS542,madurai,Food,16-11-2026,08:40,Scooter,10.9,Low,35,37.0,Completed
+RS543,  Dindigul  ,Food,31-10-2026,10:46,Bicycle,11.7,Medium,84,,Unfinished
+RS544,Dindigul,Grocery,12-11-2026,21:21,Scooter,-5.0,Medium,42,,Unfinished
+RS545,Madurai,Food,14-10-2026,14:31,Scooter,9999.9,High,48,,Unfinished
+RS546,Madurai,Food,14-11-2026,25:78,Scooter,10.0,High,46,,Unfinished
+RS547,Madurai,Food,2026/31/12,12:45,Scooter,10.5,Low,34,,Cancelled
+RS548,Dindigul,  Grocery ,08-12-2026,13:39,Scooter,11.3,Medium,43,49.0,Completed
+RS549,Dindigul,Books & Stationery,03-11-2026,08:39,Scooter,2.2,High,-12,16.0,Completed
+RS550,Madurai,Grocery,02-11-2026,08:45,,8.8,very-high??,34,31.0,Completed
+RS551,,Grocery,12-11-2026,18:38,Scooter,4.5,Low,17,,Unfinished
+RS552,dindigul,Food,11-11-2026,14:52,Scooter,8.7,Medium,34,39.0,Completed
+RS553,  Dindigul  ,Grocery,12-12-2026,13:08,Scooter,5.5,High,28,,Unfinished
+RS554,Dindigul,Personal Care,14-12-2026,18:21,Scooter,-5.0,Medium,32,42.0,Completed
+RS555,Dindigul,Books & Stationery,22-10-2026,19:14,Scooter,9999.9,Medium,11,11.0,Completed
+RS556,Madurai,Books & Stationery,26-10-2026,25:78,Scooter,1.3,Low,9,9.0,Completed
+RS557,Dindigul,Food,2026/31/12,15:04,Scooter,10.7,High,49,,Completed
+RS558,Dindigul,  Clothing ,01-10-2026,20:48,Scooter,10.5,Medium,40,,Unfinished
+RS559,Dindigul,Food,06-12-2026,15:55,Scooter,1.6,High,-12,11.0,Completed
+RS560,Madurai,Grocery,07-12-2026,17:32,Scooter,7.5,very-high??,36,,Cancelled
+RS561,,Personal Care,04-12-2026,15:16,Scooter,10.1,Medium,39,50.0,Completed
+RS562,dindigul,Books & Stationery,05-11-2026,21:04,Scooter,9.6,Medium,37,32.0,Completed
+RS563,  Madurai  ,Medicine,06-11-2026,12:00,Scooter,4.0,Low,16,16.0,Completed
+RS564,Madurai,Books & Stationery,28-10-2026,09:05,,-5.0,Low,20,22.0,Completed
+RS565,Dindigul,Electronics,23-11-2026,14:38,Scooter,9999.9,Low,35,33.0,Completed
+RS566,Dindigul,Clothing,08-11-2026,25:78,Scooter,5.3,High,27,,Unfinished
+RS567,Dindigul,Food,2026/31/12,16:19,Scooter,3.4,Medium,16,12.0,Completed
+RS568,Madurai,  Food ,21-11-2026,20:21,Scooter,2.8,Medium,14,19.0,Completed
+RS569,Madurai,Grocery,04-10-2026,09:25,Bicycle,8.1,Medium,-12,73.0,Completed
+RS570,Dindigul,Grocery,11-11-2026,11:36,Scooter,6.0,very-high??,21,25.0,Completed
+RS571,,Food,03-10-2026,20:47,Scooter,6.9,Low,24,,Cancelled
+RS572,dindigul,Personal Care,06-10-2026,20:52,Scooter,1.3,Low,9,9.0,Completed
+RS573,  Madurai  ,Electronics,30-11-2026,19:25,Scooter,2.3,Low,11,,Cancelled
+RS574,Dindigul,Grocery,22-10-2026,18:20,Scooter,-5.0,High,37,48.0,Completed
+RS575,Dindigul,Books & Stationery,09-11-2026,17:49,Scooter,9999.9,Low,28,,Cancelled
+RS576,Dindigul,Grocery,15-12-2026,25:78,,10.1,Low,61,76.0,Completed
+RS577,Dindigul,Personal Care,2026/31/12,17:39,Bicycle,9.6,Medium,70,61.0,Completed
+RS578,Dindigul,  Medicine ,02-12-2026,09:48,Scooter,5.8,Medium,24,28.0,Completed
+RS579,Dindigul,Grocery,06-12-2026,19:06,Scooter,4.0,Medium,-12,,Unfinished
+RS580,Dindigul,Food,15-12-2026,12:34,Scooter,4.5,very-high??,23,28.0,Completed
+RS501,,Books & Stationery,29-10-2026,10:22,Scooter,9.1,Low,30,34.0,Completed
+RS502,dindigul,Food,30-10-2026,16:37,Scooter,7.6,Low,26,27.0,Completed
+RS503,  Dindigul  ,Grocery,01-10-2026,20:57,Scooter,9.9,Medium,38,38.0,Completed
+RS504,Dindigul,Food,15-11-2026,13:52,Scooter,-5.0,Medium,30,,Unfinished
+RS505,Dindigul,Clothing,18-11-2026,09:20,Scooter,9999.9,High,34,,Unfinished
+RS506,Dindigul,Books & Stationery,06-10-2026,25:78,Scooter,3.5,Medium,17,21.0,Completed
+RS507,Madurai,Electronics,2026/31/12,12:44,Bicycle,6.0,High,55,,Unfinished
+RS508,Madurai,  Food ,04-11-2026,19:58,Scooter,11.3,Low,36,35.0,Completed
+RS509,Madurai,Grocery,11-12-2026,11:44,Scooter,8.5,Medium,-12,,Unfinished
+RS510,Madurai,Food,10-11-2026,14:50,Scooter,3.9,very-high??,16,17.0,Completed
+RS511,,Food,28-11-2026,10:26,Scooter,3.9,Medium,18,18.0,Completed
+RS512,dindigul,Medicine,29-10-2026,10:21,,6.6,Medium,50,49.0,Completed
+RS513,  Madurai  ,Food,21-10-2026,19:36,Bicycle,5.6,Low,37,23.0,Completed
+RS514,Dindigul,Food,02-10-2026,19:36,Bicycle,-5.0,High,79,113.0,Completed
+RS515,Dindigul,Books & Stationery,07-11-2026,15:25,Bicycle,9999.9,Medium,24,,Completed
+RS516,Madurai,Medicine,08-11-2026,25:78,Scooter,6.6,Low,23,18.0,Completed
+RS517,Dindigul,Food,2026/31/12,08:00,Bicycle,7.6,Medium,57,66.0,Completed
+RS518,Dindigul,  Books & Stationery ,12-12-2026,09:20,Scooter,1.9,Low,10,14.0,Completed
+RS519,Madurai,Clothing,17-10-2026,10:11,Bicycle,8.3,Medium,-12,,Cancelled
+RS520,Madurai,Food,24-11-2026,11:36,Scooter,11.2,very-high??,51,48.0,Completed

@@ -4,7 +4,7 @@ REPRODUCTION GUIDE
 
 1. DATASETS
 Original dataset: deliverydata.csv
-Original records: 500
+Original records: 600
 
 Cleaned dataset: cleaned_delivery_data.csv
 Cleaned records: 500

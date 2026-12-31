@@ -10,7 +10,7 @@ DATA_DIR = ROOT / "data"
 # 1. LOAD PROJECT DATA
 # --------------------------------------------------
 
-original = pd.read_csv(DATA_DIR / "deliverydata.csv")
+original = pd.read_csv(DATA_DIR / "uncleaned_deliverydata.csv")
 cleaned = pd.read_csv(DATA_DIR / "cleaned_delivery_data.csv")
 completed = pd.read_csv(DATA_DIR / "delivery_accuracy_report.csv")
 

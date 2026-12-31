@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 
 # Read original dataset - never modify it
-df = pd.read_csv(DATA_DIR / "deliverydata.csv")
+df = pd.read_csv(DATA_DIR / "uncleaned_deliverydata.csv")
 
 print("=" * 60)
 print("ROUTE SENSE - TASK 02: FOLLOW A PARCEL")

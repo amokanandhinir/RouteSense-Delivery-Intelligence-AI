@@ -1,5 +1,5 @@
 Project_Stage,Source_File,Records_or_Rows,Purpose
-Original dataset,deliverydata.csv,500,Original records preserved
+Original dataset,deliverydata.csv,600,Original records preserved
 Cleaned dataset,cleaned_delivery_data.csv,500,Cleaning decisions recorded
 Accuracy analysis,delivery_accuracy_report.csv,390,Completed trips with valid times
 Excluded records,Task 5 excluded cases,110,"Unfinished, cancelled or invalid-time records"

@@ -2,7 +2,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data" / "deliverydata.csv"
+DATA = ROOT / "data" / "uncleaned_deliverydata.csv"
 
 print("=" * 55)
 print("ROUTE SENSE - TASK 01: BUILD YOUR DELIVERY SERVICE")
