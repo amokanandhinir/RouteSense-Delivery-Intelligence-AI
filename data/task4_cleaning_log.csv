@@ -1,8 +1,0 @@
-Cleaning_Decision,Count
-Exact duplicate rows removed,0
-Duplicate Delivery IDs detected,0
-Invalid distance records,0
-Invalid estimated-time records,0
-Invalid actual-time records,0
-Missing actual times retained,110
-Final cleaned records,500
