@@ -3,22 +3,23 @@ ROUTESENSE - TASK 07
 REPRODUCTION GUIDE
 
 1. DATASETS
+
 Uncleaned dataset: uncleaned_deliverydata.csv
 Uncleaned records: 600
-
-Original valid records: 500
 
 Cleaned dataset: cleaned_delivery_data.csv
 Cleaned records: 500
 
 2. CLEANING DECISIONS
-The original dataset was preserved.
-Exact duplicate and invalid records were checked.
+
+The original 500 records were preserved in the cleaned dataset.
+Duplicate and invalid records were checked.
 Unfinished and cancelled records were retained.
 Missing actual delivery times were not invented.
 Unusually long deliveries were retained for investigation.
 
 3. ACCURACY ANALYSIS
+
 Completed trips used: 390
 Other trips excluded: 110
 
@@ -32,6 +33,7 @@ Overestimated: 132
 Exactly estimated: 36
 
 4. EXCLUSION ASSUMPTIONS
+
 Only completed deliveries with valid positive actual and estimated
 times were included in ETA accuracy calculations.
 
@@ -39,6 +41,7 @@ Unfinished and cancelled deliveries were excluded because they
 do not represent completed delivery durations.
 
 5. TASK 6 EXPERIMENTS
+
 One estimate was changed while keeping actual time fixed.
 A time estimate was converted from minutes to seconds.
 An exact duplicate record was added and then removed.
@@ -46,6 +49,7 @@ An exact duplicate record was added and then removed.
 The original dataset was not changed by these experiments.
 
 6. LIMITATIONS
+
 The dataset is synthetic and represents a sample delivery service.
 Actual delivery timestamps and GPS histories are not available.
 The analysis identifies associations, not causes.
@@ -53,6 +57,7 @@ The average error should not be applied as an identical correction
 to every future delivery.
 
 7. REPRODUCTION
+
 Run the scripts in task order:
 Task 1, Task 2, Task 3, Task 4, Task 5, Task 6, Task 7.
 

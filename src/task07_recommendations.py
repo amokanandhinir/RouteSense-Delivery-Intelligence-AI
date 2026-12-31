@@ -14,7 +14,7 @@ original = pd.read_csv(DATA_DIR / "uncleaned_deliverydata.csv")
 cleaned = pd.read_csv(DATA_DIR / "cleaned_delivery_data.csv")
 completed = pd.read_csv(DATA_DIR / "delivery_accuracy_report.csv")
 
-# Recalculate using the completed delivery records
+# Recalculate using completed delivery records
 completed["Difference"] = (
     completed["Actual_Delivery_Time_Min"]
     - completed["Initial_Estimated_Time_Min"]
@@ -72,10 +72,6 @@ original_trip = original[
     original["Delivery_ID"] == delivery_id
 ].copy()
 
-cleaned_trip = cleaned[
-    cleaned["Delivery_ID"] == delivery_id
-].copy()
-
 accuracy_trip = completed[
     completed["Delivery_ID"] == delivery_id
 ].copy()
@@ -107,6 +103,7 @@ if not accuracy_trip.empty:
         DATA_DIR / "task7_delivery_trace.csv",
         index=False
     )
+
 else:
     trip_result = None
     print("Warning: RS001 not found in completed accuracy report.")
@@ -131,6 +128,7 @@ if avg_diff > 0:
         f"The overall signed error is positive ({avg_diff:.2f} minutes). "
         "Review how estimates allow for additional delivery time."
     )
+
 elif avg_diff < 0:
     recommendations.append(
         "The overall signed error is negative. Review whether estimates allow too much time."
@@ -150,7 +148,7 @@ recommendation_df.to_csv(
 # --------------------------------------------------
 
 summary = pd.DataFrame([
-    ("Original_Deliveries", total_original),
+    ("Uncleaned_Deliveries", total_original),
     ("Cleaned_Deliveries", total_cleaned),
     ("Completed_Deliveries_Used", total_completed),
     ("Excluded_Deliveries", excluded),
@@ -173,29 +171,60 @@ summary.to_csv(
 # --------------------------------------------------
 
 audit = pd.DataFrame([
-    ("Original dataset", "deliverydata.csv",
-     total_original, "Original records preserved"),
+    (
+        "Uncleaned dataset",
+        "uncleaned_deliverydata.csv",
+        total_original,
+        "Uncleaned records used for analysis"
+    ),
 
-    ("Cleaned dataset", "cleaned_delivery_data.csv",
-     total_cleaned, "Cleaning decisions recorded"),
+    (
+        "Cleaned dataset",
+        "cleaned_delivery_data.csv",
+        total_cleaned,
+        "Original 500 records preserved"
+    ),
 
-    ("Accuracy analysis", "delivery_accuracy_report.csv",
-     total_completed, "Completed trips with valid times"),
+    (
+        "Accuracy analysis",
+        "delivery_accuracy_report.csv",
+        total_completed,
+        "Completed trips with valid times"
+    ),
 
-    ("Excluded records", "Task 5 excluded cases",
-     excluded, "Unfinished, cancelled or invalid-time records"),
+    (
+        "Excluded records",
+        "Task 5 excluded cases",
+        excluded,
+        "Unfinished, cancelled or invalid-time records"
+    ),
 
-    ("Task 5 city comparison", "task5_city_comparison.csv",
-     len(city_report), "City-wise ETA comparison"),
+    (
+        "Task 5 city comparison",
+        "task5_city_comparison.csv",
+        len(city_report),
+        "City-wise ETA comparison"
+    ),
 
-    ("Task 5 method comparison", "task5_method_comparison.csv",
-     len(method_report), "Delivery-method ETA comparison"),
+    (
+        "Task 5 method comparison",
+        "task5_method_comparison.csv",
+        len(method_report),
+        "Delivery-method ETA comparison"
+    ),
 
-    ("Task 6 experiments", "task6_experiment_comparison.csv",
-     len(experiment_report), "Controlled changes tested")
+    (
+        "Task 6 experiments",
+        "task6_experiment_comparison.csv",
+        len(experiment_report),
+        "Controlled changes tested"
+    )
+
 ], columns=[
-    "Project_Stage", "Source_File",
-    "Records_or_Rows", "Purpose"
+    "Project_Stage",
+    "Source_File",
+    "Records_or_Rows",
+    "Purpose"
 ])
 
 audit.to_csv(
@@ -212,20 +241,23 @@ ROUTESENSE - TASK 07
 REPRODUCTION GUIDE
 
 1. DATASETS
-Original dataset: deliverydata.csv
-Original records: {total_original}
+
+Uncleaned dataset: uncleaned_deliverydata.csv
+Uncleaned records: {total_original}
 
 Cleaned dataset: cleaned_delivery_data.csv
 Cleaned records: {total_cleaned}
 
 2. CLEANING DECISIONS
-The original dataset was preserved.
-Exact duplicate and invalid records were checked.
+
+The original 500 records were preserved in the cleaned dataset.
+Duplicate and invalid records were checked.
 Unfinished and cancelled records were retained.
 Missing actual delivery times were not invented.
 Unusually long deliveries were retained for investigation.
 
 3. ACCURACY ANALYSIS
+
 Completed trips used: {total_completed}
 Other trips excluded: {excluded}
 
@@ -239,6 +271,7 @@ Overestimated: {over}
 Exactly estimated: {exact}
 
 4. EXCLUSION ASSUMPTIONS
+
 Only completed deliveries with valid positive actual and estimated
 times were included in ETA accuracy calculations.
 
@@ -246,6 +279,7 @@ Unfinished and cancelled deliveries were excluded because they
 do not represent completed delivery durations.
 
 5. TASK 6 EXPERIMENTS
+
 One estimate was changed while keeping actual time fixed.
 A time estimate was converted from minutes to seconds.
 An exact duplicate record was added and then removed.
@@ -253,6 +287,7 @@ An exact duplicate record was added and then removed.
 The original dataset was not changed by these experiments.
 
 6. LIMITATIONS
+
 The dataset is synthetic and represents a sample delivery service.
 Actual delivery timestamps and GPS histories are not available.
 The analysis identifies associations, not causes.
@@ -260,6 +295,7 @@ The average error should not be applied as an identical correction
 to every future delivery.
 
 7. REPRODUCTION
+
 Run the scripts in task order:
 Task 1, Task 2, Task 3, Task 4, Task 5, Task 6, Task 7.
 
@@ -271,59 +307,7 @@ Compare the generated CSV reports with the summary values above.
 )
 
 # --------------------------------------------------
-# 8. CREATE VIDEO OUTLINE
-# --------------------------------------------------
-
-video_outline = """
-ROUTESENSE - TASK 07 VIDEO PRESENTATION
-Suggested duration: 12 minutes
-
-0:00 - 1:00
-Introduce RouteSense and Asha's delivery service.
-Explain the objective of improving delivery-time estimates.
-
-1:00 - 2:30
-Show the original dataset.
-Explain its columns, 500 records and the two service cities.
-
-2:30 - 4:00
-Show Task 3 and Task 4.
-Explain missing values, duplicate checks, unusual trips
-and why original records were preserved.
-
-4:00 - 5:30
-Show the cleaned dataset and cleaning decision files.
-Explain unfinished, cancelled, unresolved and verified records.
-
-5:30 - 7:30
-Show Task 5.
-Explain the 390 completed trips, MAE, signed error,
-city comparison and delivery-method comparison.
-
-7:30 - 9:00
-Follow delivery RS001.
-Show its original record, cleaned record and accuracy result.
-Explain the estimate, actual duration and error.
-
-9:00 - 10:30
-Show Task 6 experiments.
-Explain the changed estimate, seconds conversion
-and duplicate-record experiment.
-
-10:30 - 11:30
-Present recommendations to Asha.
-Explain what she should continue, change and investigate.
-
-11:30 - 12:00
-Explain project limitations and final conclusion.
-"""
-
-(DATA_DIR / "task7_video_outline.txt").write_text(
-    video_outline, encoding="utf-8"
-)
-
-# --------------------------------------------------
-# 9. DISPLAY FINAL RESULTS
+# 8. DISPLAY FINAL RESULTS
 # --------------------------------------------------
 
 print("=" * 60)
@@ -331,7 +315,7 @@ print("ROUTE SENSE - TASK 07: RECOMMENDATIONS TO ASHA")
 print("=" * 60)
 
 print("\nDATASET SUMMARY")
-print("Original records:", total_original)
+print("Uncleaned records:", total_original)
 print("Cleaned records:", total_cleaned)
 print("Completed trips used:", total_completed)
 print("Other trips excluded:", excluded)
@@ -346,18 +330,22 @@ print("Overestimated:", over)
 print("Exactly estimated:", exact)
 
 print("\nDELIVERY TRACE:", delivery_id)
+
 if trip_result:
     print(pd.DataFrame([trip_result]).to_string(index=False))
 
 print("\nCITY COMPARISON")
+
 if not city_report.empty:
     print(city_report.to_string(index=False))
 
 print("\nDELIVERY METHOD COMPARISON")
+
 if not method_report.empty:
     print(method_report.to_string(index=False))
 
 print("\nRECOMMENDATIONS")
+
 for i, item in enumerate(recommendations, 1):
     print(f"{i}. {item}")
 
@@ -367,6 +355,5 @@ print("2. task7_performance_summary.csv")
 print("3. task7_delivery_trace.csv")
 print("4. task7_audit_trail.csv")
 print("5. task7_reproduction_guide.txt")
-print("6. task7_video_outline.txt")
 
 print("\nTASK 07 COMPLETED")
