@@ -3,8 +3,10 @@ ROUTESENSE - TASK 07
 REPRODUCTION GUIDE
 
 1. DATASETS
-Original dataset: deliverydata.csv
-Original records: 600
+Uncleaned dataset: uncleaned_deliverydata.csv
+Uncleaned records: 600
+
+Original valid records: 500
 
 Cleaned dataset: cleaned_delivery_data.csv
 Cleaned records: 500
