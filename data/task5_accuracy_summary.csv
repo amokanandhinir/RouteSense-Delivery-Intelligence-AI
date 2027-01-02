@@ -1,9 +1,0 @@
-Metric,Result
-Completed_Deliveries,390.0
-MAE_Minutes,4.7513
-MSE,44.9256
-RMSE_Minutes,6.7027
-Overestimated_Deliveries,132.0
-Underestimated_Deliveries,222.0
-Exactly_Estimated_Deliveries,36.0
-Average_Difference_Minutes,1.7821
