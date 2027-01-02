@@ -112,7 +112,6 @@ The dataset represents delivery operations in Dindigul and Madurai using Bicycle
 Tracked an individual delivery journey and recorded changes in estimated delivery time.
 
 The task maintains an estimate history and compares different estimates with the actual delivery duration.
-
 **Example: Delivery RS001**
 
 | Estimate | Estimated Time | Actual Time | Result |
