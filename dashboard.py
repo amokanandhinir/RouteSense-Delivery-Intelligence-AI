@@ -29,15 +29,13 @@ ROOT = Path(__file__).resolve().parent
 REPORT_DIR = ROOT / "reports"
 
 
-@st.cache_data
 def load_report(filename):
     path = REPORT_DIR / filename
 
-    if not path.exists():
-        st.error(f"Missing report file: {path}")
-        st.stop()
+    if path.exists():
+        return pd.read_csv(path)
 
-    return pd.read_csv(path)
+    return pd.DataFrame()
 
 
 sales_summary = load_report("sales_summary_report.csv")

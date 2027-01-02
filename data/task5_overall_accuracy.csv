@@ -1,2 +1,2 @@
 Group,Trips_Used,Average_Signed_Error_Min,Average_Absolute_Error_Min,MAE_Min,MSE,RMSE_Min,Underestimated,Overestimated,Accurate
-All completed trips,390,1.78,4.75,4.75,44.93,6.7,222,132,36
+All completed trips,442,2.58,5.78,5.78,70.0,8.37,257,147,38

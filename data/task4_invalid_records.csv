@@ -1,0 +1,31 @@
+Delivery_ID,City,Product_Type,Pickup_Date,Pickup_Time,Delivery_Method,Distance_KM,Traffic_Level,Initial_Estimated_Time_Min,Actual_Delivery_Time_Min,Delivery_Status
+RS503,Dindigul,Electronics,2026-12-03,2.25 PM,Scooter,-4.2,Low,56.0,,Unfinished
+RS504,Madurai,Medicine,2026-12-28,25:78,Scooter,10.0,Low,23.0,52.0,Completed
+RS505,Madurai,Furniture,2026-12-17,8.45 AM,Scooter,7.5,Low,45.0,45.0,Completed
+RS506,Madurai,Food,2026-12-30,8.01 AM,Bicycle,14.0,High,-10.0,62.0,Completed
+RS508,Dindigul,Grocery,2026-12-07,8.35 PM,Scooter,3.0,Low,26.0,0.0,Completed
+RS509,Madurai,Grocery,2026-12-19,9.15 AM,Scooter,12.9,Very High,55.0,78.0,Completed
+RS511,Dindigul,Medicine,,12.00 AM,Bicycle,7.2,Low,71.0,67.0,Completed
+RS512,Madurai,Medicine,2026-12-01,9.35 PM,Scooter,250.0,High,75.0,91.0,Completed
+RS513,Dindigul,Clothing,2026-12-10,7.01 AM,Scooter,1.6,Low,43.0,,Completed
+RS515,Madurai,Grocery,2026-12-22,2.02 PM,Scooter,9.8,High,0.0,,Unfinished
+RS516,Dindigul,Electronics,2026-12-05,0:427083333333333,Scooter,12.3,Medium,42.0,36.0,Completed
+RS517,,Medicine,2026-12-30,9.03 PM,Bicycle,4.0,Low,30.0,,Unfinished
+RS518,Dindigul,,2026-12-23,2.55 PM,Bicycle,7.9,Medium,18.0,38.0,Completed
+RS519,Dindigul,Clothing,2026-12-09,7.01 AM,Bicycle,,High,45.0,59.0,Completed
+RS520,Madurai,Clothing,2026-12-21,9.25 AM,Bicycle,6.9,Moderate,15.0,28.0,Completed
+RS521,Dindigul,Grocery,2026-12-29,2.45 PM,,6.1,Low,58.0,65.0,Completed
+RS522,Madurai,Food,,8.01 PM,Bicycle,8.5,High,85.0,100.0,Completed
+RS523,Dindigul,Medicine,2026-12-23,10.25 PM,Bicycle,6.1,Low,,108.0,Completed
+RS525,Madurai,Electronics,2026-12-03,10.05 AM,Bicycle,8.1,Medium,61.0,-6.0,Completed
+RS526,Dindigul,Medicine,2026-12-09,3.04 PM,Bicycle,0.0,Medium,32.0,34.0,Completed
+RS527,Dindigul,Books & Stationery,2026-12-07,,Scooter,6.5,Medium,49.0,68.0,Completed
+RS529,Madurai,Grocery,,12.05 PM,Bicycle,11.6,High,51.0,,Unfinished
+RS530,Dindigul,Medicine,2026-12-03,10.01 AM,Bicycle,2.2,High,999.0,93.0,Completed
+RS532,Madurai,Clothing,2026-12-29,8.55 PM,Scooter,2.3,Medium,64.0,,Completed
+RS534,Dindigul,Electonic,2026-12-27,10.45 AM,Scooter,6.5,High,35.0,59.0,Completed
+RS535,Dindigul,Grocery,2026-12-21,9.04 AM,Bicycle,,Low,68.0,,Unfinished
+RS538,Madurai,Clothing,2026-12-06,1.15 PM,Bicycle,10.0,Low,-3.0,62.0,Completed
+RS539,Dindigul,Food,,9.03 PM,Bicycle,3.9,High,67.0,,Unfinished
+RS540,Madurai,Grocery,2026-12-11,7.45 PM,Scooter,1.8,Medium,28.0,500.0,Completed
+RS541,Dindigul,Books & Stationery,2026-12-13,12.00 AM,Bicycle,7.7,,57.0,,Unfinished

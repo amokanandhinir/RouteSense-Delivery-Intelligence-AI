@@ -8,37 +8,44 @@ Uncleaned dataset: uncleaned_deliverydata.csv
 Uncleaned records: 600
 
 Cleaned dataset: cleaned_delivery_data.csv
-Cleaned records: 500
+Cleaned records: 570
 
 2. CLEANING DECISIONS
 
-The original 500 records were preserved in the cleaned dataset.
-Duplicate and invalid records were checked.
+The original 600 records were preserved in the
+uncleaned dataset.
+
+Invalid records were checked and removed during cleaning.
 Unfinished and cancelled records were retained.
 Missing actual delivery times were not invented.
 Unusually long deliveries were retained for investigation.
 
 3. ACCURACY ANALYSIS
 
-Completed trips used: 390
-Other trips excluded: 110
+The cleaned dataset was used as the source of truth.
 
-MAE: 4.7513 minutes
-MSE: 44.9256
-RMSE: 6.7027 minutes
-Average signed error: 1.7821 minutes
+Only completed deliveries with valid positive actual
+and estimated times were included.
 
-Underestimated: 222
-Overestimated: 132
-Exactly estimated: 36
+Completed trips used: 442
+Other trips excluded: 128
+
+MAE: 5.7828 minutes
+MSE: 70.0045
+RMSE: 8.3669 minutes
+Average signed error: 2.5792 minutes
+
+Underestimated: 257
+Overestimated: 147
+Exactly estimated: 38
 
 4. EXCLUSION ASSUMPTIONS
 
-Only completed deliveries with valid positive actual and estimated
-times were included in ETA accuracy calculations.
+Unfinished and cancelled deliveries were excluded because
+they do not represent completed delivery durations.
 
-Unfinished and cancelled deliveries were excluded because they
-do not represent completed delivery durations.
+Records with missing or non-positive actual or estimated
+times were also excluded from ETA accuracy calculations.
 
 5. TASK 6 EXPERIMENTS
 

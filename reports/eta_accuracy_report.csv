@@ -1,8 +1,8 @@
 Metric,Value
-Total Original Delivery Records,500.0
-Completed Records with Actual Time,390.0
-Average Estimated Time,36.22
-Average Actual Time,38.0
-Average Delivery Difference,1.78
-Delayed Deliveries,222.0
-On-Time or Early Deliveries,168.0
+Total Original Delivery Records,570.0
+Records with Actual Time,442.0
+Average Estimated Time,37.36
+Average Actual Time,39.93
+Average Delivery Difference,2.58
+Delayed Deliveries,257.0
+On-Time or Early Deliveries,185.0

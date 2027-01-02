@@ -12,9 +12,35 @@ DATA_DIR = ROOT / "data"
 
 original = pd.read_csv(DATA_DIR / "uncleaned_deliverydata.csv")
 cleaned = pd.read_csv(DATA_DIR / "cleaned_delivery_data.csv")
-completed = pd.read_csv(DATA_DIR / "delivery_accuracy_report.csv")
 
-# Recalculate using completed delivery records
+# Use the latest cleaned dataset as the source of truth
+completed = cleaned.copy()
+
+# Standardize delivery status
+completed["Delivery_Status"] = (
+    completed["Delivery_Status"].astype(str).str.strip().str.title()
+)
+
+# Convert time columns to numeric values
+completed["Actual_Delivery_Time_Min"] = pd.to_numeric(
+    completed["Actual_Delivery_Time_Min"], errors="coerce"
+)
+
+completed["Initial_Estimated_Time_Min"] = pd.to_numeric(
+    completed["Initial_Estimated_Time_Min"], errors="coerce"
+)
+
+# Select completed deliveries with valid positive times
+completed = completed[
+    (completed["Delivery_Status"] == "Completed")
+    & (completed["Actual_Delivery_Time_Min"] > 0)
+    & (completed["Initial_Estimated_Time_Min"] > 0)
+].copy()
+
+# --------------------------------------------------
+# 2. CALCULATE OVERALL PERFORMANCE
+# --------------------------------------------------
+
 completed["Difference"] = (
     completed["Actual_Delivery_Time_Min"]
     - completed["Initial_Estimated_Time_Min"]
@@ -40,7 +66,7 @@ exact = int((diff == 0).sum())
 excluded = total_cleaned - total_completed
 
 # --------------------------------------------------
-# 2. LOAD COMPARISON REPORTS
+# 3. LOAD COMPARISON REPORTS
 # --------------------------------------------------
 
 city_file = DATA_DIR / "task5_city_comparison.csv"
@@ -62,18 +88,37 @@ experiment_report = (
     else pd.DataFrame()
 )
 
+# Check whether comparison reports use the same number of trips
+if not city_report.empty and "Trips_Used" in city_report.columns:
+    city_total = int(city_report["Trips_Used"].sum())
+
+    if city_total != total_completed:
+        print(
+            "WARNING: City comparison total does not match "
+            "the overall completed trip count."
+        )
+
+if not method_report.empty and "Trips_Used" in method_report.columns:
+    method_total = int(method_report["Trips_Used"].sum())
+
+    if method_total != total_completed:
+        print(
+            "WARNING: Delivery method comparison total does not match "
+            "the overall completed trip count."
+        )
+
 # --------------------------------------------------
-# 3. FOLLOW ONE DELIVERY THROUGH THE PROJECT
+# 4. FOLLOW ONE DELIVERY THROUGH THE PROJECT
 # --------------------------------------------------
 
 delivery_id = "RS001"
 
 original_trip = original[
-    original["Delivery_ID"] == delivery_id
+    original["Delivery_ID"].astype(str).str.strip() == delivery_id
 ].copy()
 
 accuracy_trip = completed[
-    completed["Delivery_ID"] == delivery_id
+    completed["Delivery_ID"].astype(str).str.strip() == delivery_id
 ].copy()
 
 if original_trip.empty:
@@ -106,10 +151,10 @@ if not accuracy_trip.empty:
 
 else:
     trip_result = None
-    print("Warning: RS001 not found in completed accuracy report.")
+    print("Warning: RS001 not found in completed delivery records.")
 
 # --------------------------------------------------
-# 4. PREPARE RECOMMENDATIONS
+# 5. PREPARE RECOMMENDATIONS
 # --------------------------------------------------
 
 recommendations = [
@@ -144,7 +189,7 @@ recommendation_df.to_csv(
 )
 
 # --------------------------------------------------
-# 5. CREATE PERFORMANCE SUMMARY
+# 6. CREATE PERFORMANCE SUMMARY
 # --------------------------------------------------
 
 summary = pd.DataFrame([
@@ -167,7 +212,7 @@ summary.to_csv(
 )
 
 # --------------------------------------------------
-# 6. CREATE AUDIT TRAIL
+# 7. CREATE AUDIT TRAIL
 # --------------------------------------------------
 
 audit = pd.DataFrame([
@@ -175,51 +220,44 @@ audit = pd.DataFrame([
         "Uncleaned dataset",
         "uncleaned_deliverydata.csv",
         total_original,
-        "Uncleaned records used for analysis"
+        "Original simulated delivery records"
     ),
-
     (
         "Cleaned dataset",
         "cleaned_delivery_data.csv",
         total_cleaned,
-        "Original 500 records preserved"
+        "Cleaned delivery records used as the source"
     ),
-
     (
         "Accuracy analysis",
-        "delivery_accuracy_report.csv",
+        "cleaned_delivery_data.csv",
         total_completed,
-        "Completed trips with valid times"
+        "Completed trips with valid positive actual and estimated times"
     ),
-
     (
         "Excluded records",
-        "Task 5 excluded cases",
+        "Cleaned dataset",
         excluded,
-        "Unfinished, cancelled or invalid-time records"
+        "Records excluded from completed-trip ETA analysis"
     ),
-
     (
         "Task 5 city comparison",
         "task5_city_comparison.csv",
         len(city_report),
         "City-wise ETA comparison"
     ),
-
     (
         "Task 5 method comparison",
         "task5_method_comparison.csv",
         len(method_report),
         "Delivery-method ETA comparison"
     ),
-
     (
         "Task 6 experiments",
         "task6_experiment_comparison.csv",
         len(experiment_report),
         "Controlled changes tested"
     )
-
 ], columns=[
     "Project_Stage",
     "Source_File",
@@ -233,7 +271,7 @@ audit.to_csv(
 )
 
 # --------------------------------------------------
-# 7. CREATE REPRODUCTION GUIDE
+# 8. CREATE REPRODUCTION GUIDE
 # --------------------------------------------------
 
 guide = f"""
@@ -250,13 +288,20 @@ Cleaned records: {total_cleaned}
 
 2. CLEANING DECISIONS
 
-The original 500 records were preserved in the cleaned dataset.
-Duplicate and invalid records were checked.
+The original {total_original} records were preserved in the
+uncleaned dataset.
+
+Invalid records were checked and removed during cleaning.
 Unfinished and cancelled records were retained.
 Missing actual delivery times were not invented.
 Unusually long deliveries were retained for investigation.
 
 3. ACCURACY ANALYSIS
+
+The cleaned dataset was used as the source of truth.
+
+Only completed deliveries with valid positive actual
+and estimated times were included.
 
 Completed trips used: {total_completed}
 Other trips excluded: {excluded}
@@ -272,11 +317,11 @@ Exactly estimated: {exact}
 
 4. EXCLUSION ASSUMPTIONS
 
-Only completed deliveries with valid positive actual and estimated
-times were included in ETA accuracy calculations.
+Unfinished and cancelled deliveries were excluded because
+they do not represent completed delivery durations.
 
-Unfinished and cancelled deliveries were excluded because they
-do not represent completed delivery durations.
+Records with missing or non-positive actual or estimated
+times were also excluded from ETA accuracy calculations.
 
 5. TASK 6 EXPERIMENTS
 
@@ -307,7 +352,7 @@ Compare the generated CSV reports with the summary values above.
 )
 
 # --------------------------------------------------
-# 8. DISPLAY FINAL RESULTS
+# 9. DISPLAY FINAL RESULTS
 # --------------------------------------------------
 
 print("=" * 60)

@@ -1,10 +1,6 @@
 Cleaning_Metric,Count
-Uncleaned records,600
-Original records retained,500
-Additional records removed,100
-Final cleaned records,500
-Duplicate rows detected,40
-Missing values,159
-Invalid distance records,10
-Invalid estimated time records,10
-Invalid actual time records,0
+Original uncleaned records,600
+Invalid records removed,30
+Exact duplicate rows removed,0
+Final cleaned records,570
+Missing values remaining,128

@@ -1,12 +1,12 @@
-,0
+Column,Missing_Count
 Delivery_ID,0
-City,10
+City,0
 Product_Type,0
 Pickup_Date,0
 Pickup_Time,0
-Delivery_Method,7
+Delivery_Method,0
 Distance_KM,0
 Traffic_Level,0
 Initial_Estimated_Time_Min,0
-Actual_Delivery_Time_Min,142
+Actual_Delivery_Time_Min,128
 Delivery_Status,0

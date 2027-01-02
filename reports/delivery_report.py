@@ -1,26 +1,42 @@
 
+from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
-import os
-
-os.makedirs("reports", exist_ok=True)
 
 # --------------------------------
-# LOAD BOTH DATASETS
+# 1. DEFINE PROJECT DIRECTORIES
 # --------------------------------
 
-sales_df = pd.read_csv("data/sales.csv")
-delivery_df = pd.read_csv("data/deliverydata.csv")
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "data"
+REPORT_DIR = ROOT / "reports"
+
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
 # --------------------------------
-# DELIVERY SUMMARY FROM SALES DATA
+# 2. LOAD BOTH DATASETS
+# --------------------------------
+
+sales_df = pd.read_csv(DATA_DIR / "sales.csv")
+delivery_df = pd.read_csv(DATA_DIR / "cleaned_delivery_data.csv")
+
+# --------------------------------
+# 3. DELIVERY SUMMARY FROM SALES DATA
 # --------------------------------
 
 total_deliveries = len(sales_df)
 
-completed = (sales_df["Delivery_Status"] == "Completed").sum()
-unfinished = (sales_df["Delivery_Status"] == "Unfinished").sum()
-cancelled = (sales_df["Delivery_Status"] == "Cancelled").sum()
+completed = (
+    sales_df["Delivery_Status"] == "Completed"
+).sum()
+
+unfinished = (
+    sales_df["Delivery_Status"] == "Unfinished"
+).sum()
+
+cancelled = (
+    sales_df["Delivery_Status"] == "Cancelled"
+).sum()
 
 delivery_summary = pd.DataFrame({
     "Metric": [
@@ -38,7 +54,7 @@ delivery_summary = pd.DataFrame({
 })
 
 # --------------------------------
-# CITY-WISE DELIVERY REPORT
+# 4. CITY-WISE DELIVERY REPORT
 # --------------------------------
 
 city_report = pd.crosstab(
@@ -47,7 +63,7 @@ city_report = pd.crosstab(
 ).reset_index()
 
 # --------------------------------
-# DELIVERY METHOD REPORT
+# 5. DELIVERY METHOD REPORT
 # --------------------------------
 
 method_report = pd.crosstab(
@@ -56,11 +72,15 @@ method_report = pd.crosstab(
 ).reset_index()
 
 # --------------------------------
-# DELIVERY STATUS PERCENTAGE
+# 6. DELIVERY STATUS PERCENTAGE
 # --------------------------------
 
 status_percentage = pd.DataFrame({
-    "Delivery_Status": ["Completed", "Unfinished", "Cancelled"],
+    "Delivery_Status": [
+        "Completed",
+        "Unfinished",
+        "Cancelled"
+    ],
     "Percentage": [
         completed / total_deliveries * 100,
         unfinished / total_deliveries * 100,
@@ -69,8 +89,7 @@ status_percentage = pd.DataFrame({
 })
 
 # --------------------------------
-# DELIVERY TIME ANALYSIS
-# ORIGINAL DELIVERY DATASET
+# 7. DELIVERY TIME ANALYSIS
 # --------------------------------
 
 delivery_df["Delivery_Difference"] = (
@@ -80,7 +99,7 @@ delivery_df["Delivery_Difference"] = (
 
 valid_delivery = delivery_df[
     delivery_df["Actual_Delivery_Time_Min"].notna()
-]
+].copy()
 
 average_estimated_time = valid_delivery[
     "Initial_Estimated_Time_Min"
@@ -105,7 +124,7 @@ on_time = (
 eta_report = pd.DataFrame({
     "Metric": [
         "Total Original Delivery Records",
-        "Completed Records with Actual Time",
+        "Records with Actual Time",
         "Average Estimated Time",
         "Average Actual Time",
         "Average Delivery Difference",
@@ -124,7 +143,7 @@ eta_report = pd.DataFrame({
 })
 
 # --------------------------------
-# CITY-WISE BUSINESS REPORT
+# 8. CITY-WISE BUSINESS REPORT
 # --------------------------------
 
 city_business_report = sales_df.groupby("City").agg(
@@ -135,17 +154,19 @@ city_business_report = sales_df.groupby("City").agg(
 ).reset_index()
 
 # --------------------------------
-# DELIVERY METHOD BUSINESS REPORT
+# 9. DELIVERY METHOD BUSINESS REPORT
 # --------------------------------
 
-method_business_report = sales_df.groupby("Delivery_Method").agg(
+method_business_report = sales_df.groupby(
+    "Delivery_Method"
+).agg(
     Total_Deliveries=("Delivery_ID", "count"),
     Average_Distance=("Distance_KM", "mean"),
     Total_Delivery_Charges=("Delivery_Charge", "sum")
 ).reset_index()
 
 # --------------------------------
-# SAVE CSV REPORTS
+# 10. SAVE CSV REPORTS
 # --------------------------------
 
 reports = {
@@ -159,22 +180,31 @@ reports = {
 }
 
 for filename, report in reports.items():
-    report.to_csv(f"reports/{filename}", index=False)
+    report.to_csv(
+        REPORT_DIR / filename,
+        index=False
+    )
 
 # --------------------------------
 # VISUALIZATION 1: DELIVERY STATUS
 # --------------------------------
 
 plt.figure(figsize=(7, 7))
+
 plt.pie(
     [completed, unfinished, cancelled],
     labels=["Completed", "Unfinished", "Cancelled"],
     autopct="%1.1f%%",
     startangle=90
 )
+
 plt.title("Delivery Status Distribution")
 plt.tight_layout()
-plt.savefig("reports/delivery_status_chart.png")
+
+plt.savefig(
+    REPORT_DIR / "delivery_status_chart.png"
+)
+
 plt.show()
 
 # --------------------------------
@@ -184,14 +214,21 @@ plt.show()
 pd.crosstab(
     sales_df["City"],
     sales_df["Delivery_Status"]
-).plot(kind="bar", figsize=(9, 6))
+).plot(
+    kind="bar",
+    figsize=(9, 6)
+)
 
 plt.title("City-wise Delivery Status")
 plt.xlabel("City")
 plt.ylabel("Number of Deliveries")
 plt.xticks(rotation=0)
 plt.tight_layout()
-plt.savefig("reports/city_wise_delivery_chart.png")
+
+plt.savefig(
+    REPORT_DIR / "city_wise_delivery_chart.png"
+)
+
 plt.show()
 
 # --------------------------------
@@ -201,14 +238,21 @@ plt.show()
 pd.crosstab(
     sales_df["Delivery_Method"],
     sales_df["Delivery_Status"]
-).plot(kind="bar", figsize=(9, 6))
+).plot(
+    kind="bar",
+    figsize=(9, 6)
+)
 
 plt.title("Delivery Method Comparison")
 plt.xlabel("Delivery Method")
 plt.ylabel("Number of Deliveries")
 plt.xticks(rotation=0)
 plt.tight_layout()
-plt.savefig("reports/delivery_method_chart.png")
+
+plt.savefig(
+    REPORT_DIR / "delivery_method_chart.png"
+)
+
 plt.show()
 
 # --------------------------------
@@ -225,14 +269,18 @@ plt.bar(
 plt.title("Estimated vs Actual Delivery Time")
 plt.ylabel("Time (Minutes)")
 plt.tight_layout()
-plt.savefig("reports/eta_comparison_chart.png")
+
+plt.savefig(
+    REPORT_DIR / "eta_comparison_chart.png"
+)
+
 plt.show()
 
 # --------------------------------
-# FINAL OUTPUT
+# 11. FINAL OUTPUT
 # --------------------------------
 
-print("DELIVERY REPORT GENERATED SUCCESSFULLY")
+print("\nDELIVERY REPORT GENERATED SUCCESSFULLY")
 print("--------------------------------------")
 
 print("\nDelivery Summary:")

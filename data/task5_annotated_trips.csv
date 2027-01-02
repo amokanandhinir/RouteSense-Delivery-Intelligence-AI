@@ -1,501 +1,571 @@
 Original_Row_ID,Delivery_ID,City,Product_Type,Pickup_Date,Pickup_Time,Delivery_Method,Distance_KM,Traffic_Level,Initial_Estimated_Time_Min,Actual_Delivery_Time_Min,Delivery_Status,Analysis_Status,Exclusion_Reason,Signed_Error_Min,Absolute_Error_Min,Estimate_Result,Long_Trip_Flag
-OR0001,RS001,Madurai,Books & Stationery,29-10-2026,10:22,Scooter,9.1,Low,30,34.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0002,RS002,Dindigul,Food,30-10-2026,16:37,Scooter,7.6,Low,26,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0003,RS003,Dindigul,Grocery,01-10-2026,20:57,Scooter,9.9,Medium,38,38.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0004,RS004,Dindigul,Food,15-11-2026,13:52,Scooter,7.6,Medium,30,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0005,RS005,Dindigul,Clothing,18-11-2026,09:20,Scooter,7.1,High,34,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0006,RS006,Dindigul,Books & Stationery,06-10-2026,19:17,Scooter,3.5,Medium,17,21.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0007,RS007,Madurai,Electronics,18-11-2026,12:44,Bicycle,6.0,High,55,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0008,RS008,Madurai,Food,04-11-2026,19:58,Scooter,11.3,Low,36,35.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0009,RS009,Madurai,Grocery,11-12-2026,11:44,Scooter,8.5,Medium,33,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0010,RS010,Madurai,Food,10-11-2026,14:50,Scooter,3.9,Low,16,17.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0011,RS011,Dindigul,Food,28-11-2026,10:26,Scooter,3.9,Medium,18,18.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0012,RS012,Dindigul,Medicine,29-10-2026,10:21,Bicycle,6.6,Medium,50,49.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0013,RS013,Madurai,Food,21-10-2026,19:36,Bicycle,5.6,Low,37,23.0,Completed,Included,,-14.0,14.0,Overestimated - too much time,False
-OR0014,RS014,Dindigul,Food,02-10-2026,19:36,Bicycle,8.9,High,79,113.0,Completed,Included,,34.0,34.0,Underestimated - too little time,True
-OR0015,RS015,Dindigul,Books & Stationery,07-11-2026,15:25,Bicycle,2.7,Medium,24,25.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0016,RS016,Madurai,Medicine,08-11-2026,18:54,Scooter,6.6,Low,23,18.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0017,RS017,Dindigul,Food,07-12-2026,08:00,Bicycle,7.6,Medium,57,66.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0018,RS018,Dindigul,Books & Stationery,12-12-2026,09:20,Scooter,1.9,Low,10,14.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0019,RS019,Madurai,Clothing,17-10-2026,10:11,Bicycle,8.3,Medium,61,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0020,RS020,Madurai,Food,24-11-2026,11:36,Scooter,11.2,High,51,48.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0021,RS021,Dindigul,Clothing,26-11-2026,16:49,Bicycle,6.0,Medium,46,36.0,Completed,Included,,-10.0,10.0,Overestimated - too much time,False
-OR0022,RS022,Madurai,Books & Stationery,30-10-2026,18:02,Scooter,3.4,Medium,16,17.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0023,RS023,Madurai,Grocery,31-10-2026,12:45,Bicycle,8.4,Low,52,49.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0024,RS024,Madurai,Food,13-12-2026,16:04,Bicycle,3.7,High,36,36.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0025,RS025,Dindigul,Personal Care,07-10-2026,19:29,Scooter,8.2,Medium,32,35.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0026,RS026,Madurai,Grocery,14-10-2026,12:14,Scooter,3.1,Medium,15,18.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0027,RS027,Dindigul,Food,26-11-2026,17:23,Scooter,2.1,High,14,17.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0028,RS028,Madurai,Food,31-10-2026,10:50,Bicycle,5.5,High,51,66.0,Completed,Included,,15.0,15.0,Underestimated - too little time,False
-OR0029,RS029,Madurai,Electronics,03-11-2026,21:22,Scooter,9.6,High,44,33.0,Completed,Included,,-11.0,11.0,Overestimated - too much time,False
-OR0030,RS030,Dindigul,Books & Stationery,08-10-2026,17:53,Scooter,9.1,Medium,35,36.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0031,RS031,Dindigul,Clothing,21-10-2026,08:58,Scooter,11.6,High,52,57.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0032,RS032,Madurai,Clothing,31-10-2026,14:53,Scooter,2.3,Low,11,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0033,RS033,Madurai,Medicine,11-10-2026,15:09,Scooter,8.2,Low,27,27.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0034,RS034,Dindigul,Personal Care,08-11-2026,15:48,Scooter,4.5,Medium,20,25.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0035,RS035,Madurai,Grocery,12-12-2026,09:42,Scooter,1.8,Medium,11,12.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0036,RS036,Madurai,Medicine,21-10-2026,15:28,Bicycle,10.2,Medium,74,107.0,Completed,Included,,33.0,33.0,Underestimated - too little time,True
-OR0037,RS037,Madurai,Electronics,14-10-2026,10:17,Scooter,3.9,Medium,18,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0038,RS038,Madurai,Books & Stationery,13-11-2026,11:28,Scooter,8.6,Medium,34,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0039,RS039,Dindigul,Electronics,07-10-2026,09:34,Scooter,8.0,High,38,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0040,RS040,Madurai,Books & Stationery,03-11-2026,10:45,Scooter,9.2,High,43,44.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0041,RS041,Madurai,Books & Stationery,20-10-2026,17:18,Bicycle,1.4,Medium,15,17.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0042,RS042,Madurai,Food,16-11-2026,08:40,Scooter,10.9,Low,35,37.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0043,RS043,Dindigul,Food,31-10-2026,10:46,Bicycle,11.7,Medium,84,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0044,RS044,Dindigul,Grocery,12-11-2026,21:21,Scooter,11.2,Medium,42,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0045,RS045,Madurai,Food,14-10-2026,14:31,Scooter,10.6,High,48,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0046,RS046,Madurai,Food,14-11-2026,13:12,Scooter,10.0,High,46,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0047,RS047,Madurai,Food,12-11-2026,12:45,Scooter,10.5,Low,34,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0048,RS048,Dindigul,Grocery,08-12-2026,13:39,Scooter,11.3,Medium,43,49.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0049,RS049,Dindigul,Books & Stationery,03-11-2026,08:39,Scooter,2.2,High,14,16.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0050,RS050,Madurai,Grocery,02-11-2026,08:45,Scooter,8.8,Medium,34,31.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0051,RS051,Madurai,Grocery,12-11-2026,18:38,Scooter,4.5,Low,17,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0052,RS052,Dindigul,Food,11-11-2026,14:52,Scooter,8.7,Medium,34,39.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0053,RS053,Dindigul,Grocery,12-12-2026,13:08,Scooter,5.5,High,28,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0054,RS054,Dindigul,Personal Care,14-12-2026,18:21,Scooter,8.2,Medium,32,42.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0055,RS055,Dindigul,Books & Stationery,22-10-2026,19:14,Scooter,1.9,Medium,11,11.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0056,RS056,Madurai,Books & Stationery,26-10-2026,10:30,Scooter,1.3,Low,9,9.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0057,RS057,Dindigul,Food,28-11-2026,15:04,Scooter,10.7,High,49,49.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0058,RS058,Dindigul,Clothing,01-10-2026,20:48,Scooter,10.5,Medium,40,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0059,RS059,Dindigul,Food,06-12-2026,15:55,Scooter,1.6,High,12,11.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0060,RS060,Madurai,Grocery,07-12-2026,17:32,Scooter,7.5,High,36,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0061,RS061,Dindigul,Personal Care,04-12-2026,15:16,Scooter,10.1,Medium,39,50.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
-OR0062,RS062,Dindigul,Books & Stationery,05-11-2026,21:04,Scooter,9.6,Medium,37,32.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0063,RS063,Madurai,Medicine,06-11-2026,12:00,Scooter,4.0,Low,16,16.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0064,RS064,Madurai,Books & Stationery,28-10-2026,09:05,Scooter,5.6,Low,20,22.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0065,RS065,Dindigul,Electronics,23-11-2026,14:38,Scooter,11.0,Low,35,33.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0066,RS066,Dindigul,Clothing,08-11-2026,20:51,Scooter,5.3,High,27,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0067,RS067,Dindigul,Food,29-10-2026,16:19,Scooter,3.4,Medium,16,12.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0068,RS068,Madurai,Food,21-11-2026,20:21,Scooter,2.8,Medium,14,19.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0069,RS069,Madurai,Grocery,04-10-2026,09:25,Bicycle,8.1,Medium,60,73.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
-OR0070,RS070,Dindigul,Grocery,11-11-2026,11:36,Scooter,6.0,Low,21,25.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0071,RS071,Dindigul,Food,03-10-2026,20:47,Scooter,6.9,Low,24,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0072,RS072,Dindigul,Personal Care,06-10-2026,20:52,Scooter,1.3,Low,9,9.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0073,RS073,Madurai,Electronics,30-11-2026,19:25,Scooter,2.3,Low,11,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0074,RS074,Dindigul,Grocery,22-10-2026,18:20,Scooter,7.7,High,37,48.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
-OR0075,RS075,Dindigul,Books & Stationery,09-11-2026,17:49,Scooter,8.5,Low,28,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0076,RS076,Dindigul,Grocery,15-12-2026,19:47,Bicycle,10.1,Low,61,76.0,Completed,Included,,15.0,15.0,Underestimated - too little time,False
-OR0077,RS077,Dindigul,Personal Care,16-10-2026,17:39,Bicycle,9.6,Medium,70,61.0,Completed,Included,,-9.0,9.0,Overestimated - too much time,False
-OR0078,RS078,Dindigul,Medicine,02-12-2026,09:48,Scooter,5.8,Medium,24,28.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0079,RS079,Dindigul,Grocery,06-12-2026,19:06,Scooter,4.0,Medium,18,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0080,RS080,Dindigul,Food,15-12-2026,12:34,Scooter,4.5,High,23,28.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0081,RS081,Dindigul,Medicine,18-11-2026,13:44,Scooter,1.3,Medium,9,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0082,RS082,Madurai,Grocery,03-11-2026,13:48,Scooter,4.1,Medium,19,20.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0083,RS083,Dindigul,Books & Stationery,25-10-2026,09:27,Scooter,3.7,Medium,17,17.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0084,RS084,Dindigul,Electronics,03-10-2026,09:35,Scooter,4.2,Medium,19,20.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0085,RS085,Madurai,Grocery,30-11-2026,17:26,Scooter,6.8,Medium,28,30.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0086,RS086,Dindigul,Food,16-10-2026,20:18,Scooter,3.1,Low,13,12.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0087,RS087,Madurai,Personal Care,05-11-2026,20:21,Scooter,7.5,Medium,30,20.0,Completed,Included,,-10.0,10.0,Overestimated - too much time,False
-OR0088,RS088,Madurai,Medicine,08-11-2026,08:14,Scooter,8.8,Medium,34,26.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
-OR0089,RS089,Madurai,Food,17-10-2026,18:53,Bicycle,10.6,Medium,77,92.0,Completed,Included,,15.0,15.0,Underestimated - too little time,True
-OR0090,RS090,Dindigul,Food,07-10-2026,12:18,Scooter,11.4,Medium,43,38.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0091,RS091,Madurai,Food,07-10-2026,10:35,Scooter,2.6,Low,12,11.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0092,RS092,Madurai,Books & Stationery,29-10-2026,21:14,Scooter,6.7,Medium,27,44.0,Completed,Included,,17.0,17.0,Underestimated - too little time,False
-OR0093,RS093,Dindigul,Clothing,24-11-2026,13:12,Scooter,7.3,Medium,29,33.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0094,RS094,Madurai,Grocery,11-10-2026,10:40,Scooter,3.6,Low,15,17.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0095,RS095,Madurai,Food,30-11-2026,12:58,Scooter,1.4,Medium,10,11.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0096,RS096,Madurai,Grocery,15-12-2026,19:17,Scooter,9.8,High,45,63.0,Completed,Included,,18.0,18.0,Underestimated - too little time,False
-OR0097,RS097,Madurai,Personal Care,04-11-2026,10:25,Scooter,1.8,Medium,11,11.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0098,RS098,Dindigul,Medicine,08-11-2026,19:56,Scooter,5.4,Medium,23,31.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0099,RS099,Dindigul,Personal Care,25-11-2026,20:32,Scooter,4.5,Medium,20,30.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0100,RS100,Madurai,Electronics,04-11-2026,17:50,Bicycle,1.4,Medium,15,21.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0101,RS101,Dindigul,Food,05-11-2026,11:05,Scooter,12.0,Medium,45,55.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0102,RS102,Dindigul,Clothing,14-10-2026,10:44,Scooter,4.6,Medium,20,13.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0103,RS103,Dindigul,Books & Stationery,10-12-2026,08:37,Scooter,6.0,Medium,25,22.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0104,RS104,Dindigul,Medicine,01-10-2026,19:13,Bicycle,10.6,High,93,135.0,Completed,Included,,42.0,42.0,Underestimated - too little time,True
-OR0105,RS105,Madurai,Grocery,03-12-2026,18:40,Scooter,5.9,Medium,25,27.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0106,RS106,Dindigul,Books & Stationery,16-10-2026,08:29,Scooter,11.7,Medium,44,50.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0107,RS107,Madurai,Food,02-10-2026,17:25,Scooter,5.5,Medium,23,26.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0108,RS108,Madurai,Grocery,07-11-2026,16:41,Scooter,8.8,Low,29,29.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0109,RS109,Dindigul,Medicine,10-12-2026,10:28,Bicycle,5.2,Low,34,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0110,RS110,Madurai,Personal Care,23-11-2026,13:48,Bicycle,11.3,Low,68,74.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0111,RS111,Dindigul,Electronics,02-12-2026,10:32,Bicycle,5.9,Medium,45,41.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0112,RS112,Dindigul,Grocery,28-11-2026,13:29,Scooter,10.6,Medium,40,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0113,RS113,Madurai,Medicine,22-11-2026,08:44,Scooter,4.5,Low,17,22.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0114,RS114,Madurai,Food,04-12-2026,18:04,Scooter,4.7,Low,18,18.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0115,RS115,Dindigul,Personal Care,02-10-2026,20:19,Scooter,2.6,High,16,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0116,RS116,Madurai,Electronics,03-11-2026,13:46,Scooter,7.9,High,37,44.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0117,RS117,Dindigul,Grocery,02-12-2026,17:14,Bicycle,1.4,Medium,15,18.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0118,RS118,Dindigul,Books & Stationery,25-11-2026,09:40,Bicycle,9.4,Medium,69,77.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0119,RS119,Dindigul,Books & Stationery,08-10-2026,13:00,Bicycle,4.9,Low,33,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0120,RS120,Madurai,Food,24-10-2026,10:54,Scooter,2.9,Medium,15,14.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0121,RS121,Dindigul,Clothing,29-11-2026,18:53,Bicycle,3.8,Low,27,34.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0122,RS122,Madurai,Medicine,06-11-2026,19:33,Bicycle,7.0,Medium,53,82.0,Completed,Included,,29.0,29.0,Underestimated - too little time,False
-OR0123,RS123,Dindigul,Clothing,02-11-2026,15:47,Scooter,10.3,Medium,39,34.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0124,RS124,Dindigul,Medicine,18-11-2026,17:45,Bicycle,4.9,Low,33,35.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0125,RS125,Dindigul,Food,07-10-2026,18:20,Scooter,9.2,Medium,36,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0126,RS126,Dindigul,Grocery,15-11-2026,11:44,Bicycle,8.0,Low,50,50.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0127,RS127,Madurai,Food,06-10-2026,13:16,Scooter,9.7,High,45,44.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0128,RS128,Dindigul,Personal Care,26-10-2026,10:15,Scooter,9.7,Medium,37,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0129,RS129,Dindigul,Electronics,22-10-2026,12:23,Scooter,11.1,High,50,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0130,RS130,Dindigul,Electronics,15-10-2026,15:59,Bicycle,11.6,Medium,83,91.0,Completed,Included,,8.0,8.0,Underestimated - too little time,True
-OR0131,RS131,Madurai,Grocery,20-11-2026,17:30,Bicycle,5.0,Medium,39,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0132,RS132,Madurai,Food,17-11-2026,19:28,Scooter,9.2,Low,30,26.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0133,RS133,Dindigul,Electronics,04-10-2026,18:34,Scooter,10.7,Low,34,42.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0134,RS134,Madurai,Personal Care,29-11-2026,19:57,Scooter,4.3,Medium,19,26.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0135,RS135,Dindigul,Food,31-10-2026,17:10,Bicycle,2.5,Low,20,29.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0136,RS136,Dindigul,Medicine,23-11-2026,19:10,Scooter,2.1,Medium,12,8.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0137,RS137,Madurai,Food,26-11-2026,12:01,Scooter,10.4,Low,33,43.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0138,RS138,Dindigul,Clothing,15-11-2026,09:02,Scooter,5.4,High,27,36.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0139,RS139,Dindigul,Clothing,03-10-2026,08:51,Scooter,9.7,Low,31,41.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0140,RS140,Madurai,Food,10-12-2026,11:32,Bicycle,7.5,Low,47,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0141,RS141,Madurai,Medicine,01-10-2026,12:43,Scooter,10.4,Low,33,38.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0142,RS142,Madurai,Medicine,17-10-2026,08:15,Scooter,4.9,High,25,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0143,RS143,Dindigul,Grocery,17-10-2026,20:39,Scooter,5.6,Low,20,24.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0144,RS144,Madurai,Electronics,05-12-2026,18:07,Scooter,2.2,High,14,17.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0145,RS145,Dindigul,Grocery,08-10-2026,16:10,Scooter,10.3,High,47,48.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0146,RS146,Madurai,Food,10-10-2026,09:22,Scooter,4.5,High,23,29.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0147,RS147,Dindigul,Medicine,07-11-2026,15:44,Scooter,6.6,Medium,27,34.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0148,RS148,Madurai,Clothing,10-12-2026,20:18,Bicycle,10.5,Medium,76,89.0,Completed,Included,,13.0,13.0,Underestimated - too little time,True
-OR0149,RS149,Dindigul,Food,10-11-2026,15:17,Scooter,4.4,Medium,20,20.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0150,RS150,Madurai,Grocery,12-10-2026,09:27,Scooter,2.0,Medium,12,14.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0151,RS151,Madurai,Personal Care,12-11-2026,19:26,Scooter,2.3,Medium,13,10.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0152,RS152,Dindigul,Books & Stationery,06-11-2026,18:14,Bicycle,4.4,Medium,35,33.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0153,RS153,Dindigul,Grocery,11-12-2026,14:16,Scooter,2.3,Low,11,13.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0154,RS154,Madurai,Medicine,11-12-2026,08:26,Bicycle,7.7,High,69,70.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0155,RS155,Dindigul,Food,13-11-2026,13:59,Scooter,1.1,Medium,9,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0156,RS156,Dindigul,Food,04-10-2026,09:33,Scooter,9.2,Medium,36,37.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0157,RS157,Dindigul,Grocery,09-11-2026,20:18,Scooter,4.6,Low,18,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0158,RS158,Madurai,Books & Stationery,07-10-2026,19:30,Bicycle,1.9,Low,16,14.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0159,RS159,Dindigul,Food,15-10-2026,13:53,Scooter,5.7,Medium,24,29.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0160,RS160,Dindigul,Food,29-10-2026,14:44,Scooter,11.8,Medium,44,51.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0161,RS161,Madurai,Food,16-10-2026,08:07,Bicycle,6.5,Medium,49,71.0,Completed,Included,,22.0,22.0,Underestimated - too little time,False
-OR0162,RS162,Madurai,Books & Stationery,04-12-2026,17:32,Scooter,10.2,Medium,39,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0163,RS163,Madurai,Food,25-11-2026,08:19,Scooter,6.1,Medium,25,25.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0164,RS164,Dindigul,Personal Care,15-10-2026,14:54,Scooter,1.2,Medium,9,14.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0165,RS165,Dindigul,Electronics,12-10-2026,15:27,Bicycle,10.3,High,90,75.0,Completed,Included,,-15.0,15.0,Overestimated - too much time,False
-OR0166,RS166,Dindigul,Food,29-10-2026,13:41,Bicycle,9.6,Medium,70,64.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0167,RS167,Madurai,Food,14-11-2026,13:59,Scooter,9.0,Low,30,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0168,RS168,Madurai,Books & Stationery,26-10-2026,10:57,Scooter,7.6,Low,26,26.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0169,RS169,Dindigul,Food,14-12-2026,15:39,Scooter,8.5,Medium,33,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0170,RS170,Dindigul,Food,20-10-2026,15:30,Bicycle,1.8,Medium,18,18.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0171,RS171,Dindigul,Personal Care,15-11-2026,16:39,Bicycle,1.8,Medium,18,23.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0172,RS172,Dindigul,Books & Stationery,12-10-2026,18:29,Scooter,7.5,High,36,39.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0173,RS173,Madurai,Medicine,25-10-2026,13:29,Scooter,7.7,High,37,46.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0174,RS174,Dindigul,Clothing,23-10-2026,08:40,Bicycle,3.7,Low,26,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0175,RS175,Dindigul,Clothing,16-11-2026,14:21,Scooter,11.1,Medium,42,46.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0176,RS176,Madurai,Food,09-10-2026,13:37,Bicycle,2.0,Medium,19,16.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0177,RS177,Dindigul,Food,20-10-2026,13:41,Scooter,1.9,High,13,17.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0178,RS178,Dindigul,Grocery,11-10-2026,13:17,Scooter,7.1,Medium,29,29.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0179,RS179,Dindigul,Grocery,07-12-2026,09:35,Bicycle,8.1,Medium,60,55.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0180,RS180,Madurai,Medicine,02-12-2026,11:16,Bicycle,3.5,Medium,29,35.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0181,RS181,Madurai,Clothing,04-12-2026,21:09,Scooter,6.9,High,33,26.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0182,RS182,Madurai,Books & Stationery,24-10-2026,19:49,Scooter,9.5,Low,31,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0183,RS183,Madurai,Personal Care,16-11-2026,19:32,Bicycle,8.9,Low,55,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0184,RS184,Dindigul,Food,30-10-2026,17:06,Bicycle,3.6,High,35,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0185,RS185,Dindigul,Grocery,13-12-2026,15:31,Bicycle,6.1,Low,39,39.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0186,RS186,Dindigul,Grocery,21-10-2026,11:24,Scooter,9.8,Medium,38,40.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0187,RS187,Dindigul,Electronics,06-12-2026,10:07,Scooter,4.1,Low,16,22.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0188,RS188,Dindigul,Food,25-11-2026,09:33,Scooter,11.4,Medium,43,38.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0189,RS189,Madurai,Food,17-11-2026,12:01,Scooter,5.2,Medium,22,25.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0190,RS190,Madurai,Grocery,12-11-2026,21:30,Scooter,2.6,High,16,21.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0191,RS191,Madurai,Grocery,01-10-2026,09:21,Bicycle,1.2,Medium,14,14.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0192,RS192,Madurai,Grocery,07-12-2026,15:13,Scooter,2.2,Medium,12,14.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0193,RS193,Dindigul,Food,09-10-2026,09:53,Scooter,10.2,Medium,39,43.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0194,RS194,Madurai,Personal Care,19-10-2026,12:58,Scooter,5.7,Medium,24,26.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0195,RS195,Madurai,Grocery,07-12-2026,17:17,Scooter,6.6,Medium,27,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0196,RS196,Madurai,Electronics,19-11-2026,14:22,Scooter,3.8,Medium,18,23.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0197,RS197,Madurai,Medicine,14-10-2026,21:10,Scooter,7.4,Medium,30,35.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0198,RS198,Dindigul,Food,29-11-2026,19:52,Bicycle,6.3,Low,40,47.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0199,RS199,Madurai,Personal Care,28-11-2026,08:37,Scooter,4.2,High,22,24.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0200,RS200,Dindigul,Electronics,09-12-2026,16:04,Scooter,3.8,High,21,24.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0201,RS201,Dindigul,Electronics,29-12-2026,16:35,Bicycle,12.3,Medium,94,90.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,True
-OR0202,RS202,Dindigul,Grocery,23-12-2026,15:44,Bicycle,11.0,High,95,95.0,Completed,Included,,0.0,0.0,Accurate estimate,True
-OR0203,RS203,Madurai,Medicine,22-12-2026,09:34,Scooter,6.5,High,38,37.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0204,RS204,Madurai,Food,23-12-2026,16:51,Scooter,8.2,Medium,40,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0205,RS205,Dindigul,Personal Care,29-12-2026,19:54,Bicycle,9.2,Medium,65,75.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0206,RS206,Madurai,Grocery,14-12-2026,12:08,Scooter,4.6,Medium,21,31.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0207,RS207,Madurai,Food,12-12-2026,18:58,Scooter,3.4,Medium,9,17.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0208,RS208,Madurai,Electronics,22-12-2026,21:44,Scooter,6.3,Low,26,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0209,RS209,Madurai,Food,29-12-2026,11:36,Scooter,7.7,Low,34,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0210,RS210,Dindigul,Medicine,13-12-2026,09:51,Scooter,3.1,Medium,26,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0211,RS211,Dindigul,Food,27-12-2026,20:44,Scooter,12.9,Medium,61,56.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0212,RS212,Madurai,Food,21-12-2026,15:12,Scooter,4.7,Medium,25,29.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0213,RS213,Dindigul,Medicine,25-12-2026,14:33,Scooter,7.1,Low,36,32.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0214,RS214,Madurai,Personal Care,21-12-2026,19:13,Scooter,2.9,High,14,20.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0215,RS215,Madurai,Grocery,26-12-2026,19:25,Scooter,5.8,Low,27,22.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0216,RS216,Madurai,Books & Stationery,31-12-2026,20:41,Scooter,12.4,Medium,59,60.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0217,RS217,Dindigul,Grocery,28-12-2026,19:42,Scooter,7.0,Medium,34,38.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0218,RS218,Dindigul,Food,26-12-2026,19:21,Scooter,8.8,Medium,36,38.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0219,RS219,Dindigul,Food,29-12-2026,15:46,Bicycle,9.4,High,76,80.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0220,RS220,Dindigul,Grocery,31-12-2026,19:07,Scooter,11.1,Low,43,47.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0221,RS221,Dindigul,Personal Care,26-12-2026,11:40,Bicycle,8.8,High,78,75.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0222,RS222,Madurai,Food,31-12-2026,09:12,Scooter,8.7,Medium,45,40.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0223,RS223,Dindigul,Food,15-12-2026,14:08,Scooter,6.1,Medium,35,32.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0224,RS224,Dindigul,Medicine,23-12-2026,20:02,Scooter,6.5,Medium,25,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0225,RS225,Dindigul,Electronics,19-12-2026,16:18,Scooter,11.2,Medium,52,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0226,RS226,Madurai,Food,30-12-2026,19:07,Scooter,6.6,Medium,41,37.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0227,RS227,Madurai,Grocery,17-12-2026,21:01,Bicycle,11.8,High,115,109.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,True
-OR0228,RS228,Dindigul,Medicine,17-12-2026,10:44,Scooter,8.7,High,55,50.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0229,RS229,Madurai,Clothing,16-12-2026,13:55,Scooter,4.3,Low,15,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0230,RS230,Madurai,Food,22-12-2026,13:37,Scooter,3.1,High,26,32.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0231,RS231,Madurai,Food,20-12-2026,18:04,Scooter,1.2,Medium,9,11.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0232,RS232,Madurai,Clothing,10-12-2026,14:45,Scooter,7.5,Low,32,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0233,RS233,Madurai,Grocery,14-12-2026,13:32,Scooter,7.2,Medium,39,37.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0234,RS234,Madurai,Personal Care,28-12-2026,17:36,Scooter,5.6,Low,27,24.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0235,RS235,Dindigul,Grocery,12-12-2026,13:15,Scooter,4.5,Medium,21,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0236,RS236,Madurai,Electronics,26-12-2026,20:36,Scooter,7.4,Medium,46,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0237,RS237,Dindigul,Medicine,10-12-2026,14:13,Bicycle,8.3,Low,59,61.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0238,RS238,Dindigul,Food,18-12-2026,19:01,Bicycle,5.7,Medium,55,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0239,RS239,Madurai,Food,14-12-2026,13:17,Scooter,3.9,Medium,25,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0240,RS240,Dindigul,Electronics,24-12-2026,08:03,Scooter,6.9,Medium,31,34.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0241,RS241,Dindigul,Medicine,10-12-2026,09:03,Bicycle,5.0,Low,32,35.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0242,RS242,Dindigul,Grocery,13-12-2026,17:13,Scooter,11.4,Medium,39,52.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
-OR0243,RS243,Dindigul,Books & Stationery,24-12-2026,19:31,Scooter,11.1,Medium,62,53.0,Completed,Included,,-9.0,9.0,Overestimated - too much time,False
-OR0244,RS244,Madurai,Grocery,23-12-2026,19:44,Scooter,9.2,Low,43,42.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0245,RS245,Madurai,Medicine,11-12-2026,14:26,Bicycle,2.5,Low,22,22.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0246,RS246,Dindigul,Grocery,28-12-2026,10:04,Scooter,10.3,Medium,57,52.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0247,RS247,Madurai,Clothing,10-12-2026,09:11,Scooter,3.4,Medium,16,15.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0248,RS248,Dindigul,Food,19-12-2026,15:26,Scooter,3.6,Low,23,25.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0249,RS249,Madurai,Food,16-12-2026,12:50,Scooter,10.2,High,49,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0250,RS250,Madurai,Electronics,12-12-2026,18:32,Scooter,6.7,Medium,34,30.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0251,RS251,Dindigul,Food,15-12-2026,19:54,Scooter,2.0,Low,10,9.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0252,RS252,Dindigul,Grocery,18-12-2026,17:41,Scooter,10.2,Medium,51,45.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0253,RS253,Madurai,Medicine,14-12-2026,19:13,Scooter,6.2,Medium,28,32.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0254,RS254,Dindigul,Food,11-12-2026,19:10,Scooter,3.9,Medium,26,29.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0255,RS255,Madurai,Books & Stationery,23-12-2026,12:42,Scooter,6.0,Medium,29,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0256,RS256,Dindigul,Food,17-12-2026,13:30,Scooter,1.0,Medium,14,8.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0257,RS257,Madurai,Food,15-12-2026,14:14,Bicycle,7.6,Medium,63,56.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0258,RS258,Dindigul,Personal Care,30-12-2026,11:33,Scooter,8.9,Medium,41,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0259,RS259,Dindigul,Food,24-12-2026,12:39,Scooter,4.1,Medium,9,15.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0260,RS260,Dindigul,Medicine,19-12-2026,09:32,Bicycle,8.4,Medium,57,64.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0261,RS261,Dindigul,Clothing,21-12-2026,08:35,Bicycle,6.2,Low,44,43.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0262,RS262,Dindigul,Food,23-12-2026,17:18,Scooter,6.7,Low,26,28.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0263,RS263,Madurai,Books & Stationery,10-12-2026,17:08,Scooter,4.2,Medium,27,22.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0264,RS264,Dindigul,Personal Care,30-12-2026,20:11,Scooter,9.9,Medium,54,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0265,RS265,Madurai,Electronics,12-12-2026,18:29,Scooter,6.0,Medium,42,36.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0266,RS266,Dindigul,Grocery,23-12-2026,15:19,Bicycle,9.3,High,85,85.0,Completed,Included,,0.0,0.0,Accurate estimate,True
-OR0267,RS267,Madurai,Grocery,11-12-2026,15:55,Bicycle,6.4,Medium,59,54.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0268,RS268,Madurai,Grocery,19-12-2026,19:19,Bicycle,6.1,High,54,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0269,RS269,Dindigul,Books & Stationery,29-12-2026,14:10,Bicycle,4.1,Medium,31,39.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0270,RS270,Dindigul,Medicine,29-12-2026,20:49,Bicycle,6.5,Medium,37,48.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
-OR0271,RS271,Dindigul,Medicine,23-12-2026,17:50,Scooter,2.4,Medium,21,16.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0272,RS272,Dindigul,Medicine,17-12-2026,11:32,Scooter,5.8,Medium,29,27.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0273,RS273,Madurai,Clothing,23-12-2026,10:37,Scooter,8.1,Low,37,40.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0274,RS274,Madurai,Food,17-12-2026,14:46,Scooter,6.6,Medium,35,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0275,RS275,Madurai,Grocery,26-12-2026,15:50,Scooter,10.3,Medium,51,50.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0276,RS276,Dindigul,Books & Stationery,30-12-2026,12:41,Scooter,13.8,High,65,68.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0277,RS277,Dindigul,Medicine,12-12-2026,19:29,Bicycle,6.6,Medium,48,49.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0278,RS278,Dindigul,Grocery,30-12-2026,11:41,Bicycle,6.2,High,53,59.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0279,RS279,Dindigul,Food,13-12-2026,16:00,Scooter,6.0,Medium,48,48.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0280,RS280,Madurai,Food,14-12-2026,13:24,Scooter,6.8,Medium,41,33.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
-OR0281,RS281,Madurai,Electronics,29-12-2026,10:08,Bicycle,1.0,Medium,8,12.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0282,RS282,Madurai,Grocery,25-12-2026,20:48,Scooter,6.4,Medium,27,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0283,RS283,Dindigul,Food,16-12-2026,13:21,Scooter,6.6,Medium,39,36.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0284,RS284,Dindigul,Books & Stationery,15-12-2026,16:32,Scooter,9.9,Low,44,46.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0285,RS285,Madurai,Clothing,22-12-2026,10:21,Scooter,7.5,Medium,33,35.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0286,RS286,Dindigul,Food,31-12-2026,18:46,Scooter,10.2,High,48,51.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0287,RS287,Dindigul,Food,24-12-2026,13:20,Scooter,3.8,Medium,25,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0288,RS288,Dindigul,Grocery,24-12-2026,16:07,Bicycle,4.7,Medium,42,36.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0289,RS289,Madurai,Food,18-12-2026,11:52,Bicycle,5.1,Low,42,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0290,RS290,Madurai,Food,11-12-2026,08:18,Scooter,8.0,Medium,36,38.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0291,RS291,Madurai,Food,26-12-2026,19:51,Scooter,4.8,Medium,28,28.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0292,RS292,Dindigul,Grocery,13-12-2026,15:24,Scooter,8.9,Medium,55,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0293,RS293,Dindigul,Electronics,22-12-2026,08:51,Scooter,6.4,Low,39,33.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0294,RS294,Dindigul,Food,21-12-2026,18:32,Scooter,9.8,Low,24,38.0,Completed,Included,,14.0,14.0,Underestimated - too little time,False
-OR0295,RS295,Madurai,Electronics,10-12-2026,20:41,Scooter,7.7,Medium,54,47.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0296,RS296,Dindigul,Food,14-12-2026,20:55,Scooter,12.6,Low,54,54.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0297,RS297,Madurai,Medicine,13-12-2026,09:12,Scooter,1.6,High,10,18.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0298,RS298,Dindigul,Electronics,16-12-2026,21:36,Bicycle,4.7,Medium,41,43.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0299,RS299,Madurai,Grocery,12-12-2026,10:25,Scooter,8.5,Medium,32,45.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
-OR0300,RS300,Dindigul,Electronics,18-12-2026,21:35,Scooter,7.0,Low,35,36.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0301,RS301,Dindigul,Books & Stationery,19-12-2026,17:54,Scooter,5.9,Medium,30,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0302,RS302,Madurai,Clothing,15-12-2026,17:21,Scooter,5.1,High,32,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0303,RS303,Madurai,Food,12-12-2026,18:09,Scooter,11.6,Medium,62,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0304,RS304,Dindigul,Medicine,28-12-2026,13:39,Scooter,6.2,Medium,35,33.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0305,RS305,Dindigul,Electronics,16-12-2026,13:51,Scooter,6.9,Low,27,37.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0306,RS306,Madurai,Grocery,21-12-2026,13:07,Scooter,6.7,Medium,33,38.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0307,RS307,Madurai,Medicine,23-12-2026,21:42,Scooter,7.2,Medium,34,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0308,RS308,Dindigul,Books & Stationery,25-12-2026,21:43,Scooter,4.9,Low,24,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0309,RS309,Madurai,Electronics,24-12-2026,08:48,Bicycle,9.1,Medium,67,67.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0310,RS310,Dindigul,Grocery,27-12-2026,17:58,Bicycle,2.7,Medium,12,23.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
-OR0311,RS311,Dindigul,Food,20-12-2026,18:45,Bicycle,9.2,High,83,74.0,Completed,Included,,-9.0,9.0,Overestimated - too much time,False
-OR0312,RS312,Dindigul,Grocery,21-12-2026,14:14,Scooter,2.9,Medium,22,27.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0313,RS313,Madurai,Grocery,20-12-2026,14:23,Scooter,8.7,Low,40,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0314,RS314,Dindigul,Food,27-12-2026,09:31,Scooter,6.2,Low,32,29.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0315,RS315,Dindigul,Food,18-12-2026,11:49,Bicycle,1.0,Medium,20,17.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0316,RS316,Madurai,Grocery,28-12-2026,21:21,Scooter,5.0,High,33,32.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0317,RS317,Dindigul,Grocery,21-12-2026,13:02,Scooter,1.0,Medium,22,15.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0318,RS318,Madurai,Food,11-12-2026,10:54,Scooter,8.5,Low,46,38.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
-OR0319,RS319,Madurai,Grocery,11-12-2026,12:37,Scooter,1.0,Medium,9,16.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0320,RS320,Madurai,Books & Stationery,13-12-2026,18:34,Scooter,9.7,Low,43,44.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0321,RS321,Madurai,Personal Care,22-12-2026,14:39,Scooter,1.0,Medium,22,15.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0322,RS322,Madurai,Clothing,23-12-2026,17:44,Scooter,10.2,Medium,42,42.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0323,RS323,Dindigul,Clothing,30-12-2026,18:54,Scooter,3.7,Medium,20,21.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0324,RS324,Madurai,Food,31-12-2026,09:18,Scooter,4.6,Medium,23,28.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0325,RS325,Dindigul,Medicine,20-12-2026,21:27,Scooter,3.6,Medium,8,20.0,Completed,Included,,12.0,12.0,Underestimated - too little time,False
-OR0326,RS326,Dindigul,Books & Stationery,18-12-2026,18:20,Bicycle,4.7,High,41,45.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0327,RS327,Madurai,Books & Stationery,20-12-2026,17:31,Scooter,5.6,High,40,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0328,RS328,Madurai,Grocery,22-12-2026,19:27,Scooter,1.0,Medium,13,10.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0329,RS329,Madurai,Medicine,27-12-2026,12:45,Scooter,6.2,Low,32,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0330,RS330,Dindigul,Food,30-12-2026,13:32,Bicycle,11.2,Low,65,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0331,RS331,Dindigul,Food,27-12-2026,20:00,Scooter,10.1,Low,33,44.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
-OR0332,RS332,Madurai,Food,12-12-2026,20:13,Bicycle,2.7,High,21,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0333,RS333,Dindigul,Medicine,21-12-2026,16:20,Bicycle,9.6,Medium,72,73.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0334,RS334,Dindigul,Books & Stationery,18-12-2026,18:56,Bicycle,9.0,Low,50,57.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0335,RS335,Madurai,Personal Care,20-12-2026,21:17,Scooter,9.7,Medium,38,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0336,RS336,Madurai,Grocery,22-12-2026,17:04,Scooter,7.0,Medium,45,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0337,RS337,Dindigul,Personal Care,15-12-2026,18:20,Scooter,5.6,Medium,24,27.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0338,RS338,Dindigul,Books & Stationery,26-12-2026,20:04,Scooter,5.9,Medium,39,34.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0339,RS339,Madurai,Books & Stationery,11-12-2026,19:56,Scooter,9.9,High,48,52.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0340,RS340,Dindigul,Books & Stationery,21-12-2026,18:09,Bicycle,10.4,Medium,90,86.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,True
-OR0341,RS341,Madurai,Food,10-12-2026,09:06,Scooter,7.3,Medium,38,37.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0342,RS342,Madurai,Clothing,15-12-2026,13:50,Bicycle,3.1,Medium,31,29.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0343,RS343,Madurai,Food,26-12-2026,20:06,Scooter,3.9,Medium,22,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0344,RS344,Dindigul,Personal Care,15-12-2026,11:23,Scooter,9.4,Low,31,40.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0345,RS345,Dindigul,Electronics,20-12-2026,10:49,Bicycle,3.8,Medium,26,26.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0346,RS346,Madurai,Food,21-12-2026,20:36,Scooter,7.2,Medium,31,38.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0347,RS347,Madurai,Grocery,18-12-2026,11:48,Scooter,9.7,Low,43,40.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0348,RS348,Dindigul,Books & Stationery,20-12-2026,17:32,Scooter,2.7,High,17,14.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0349,RS349,Dindigul,Clothing,22-12-2026,17:51,Scooter,5.5,Medium,31,33.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0350,RS350,Dindigul,Clothing,17-12-2026,12:49,Bicycle,7.3,Medium,65,73.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0351,RS351,Madurai,Medicine,10-12-2026,15:43,Scooter,7.6,High,59,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0352,RS352,Dindigul,Food,24-12-2026,14:01,Scooter,2.0,High,20,17.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0353,RS353,Dindigul,Food,31-12-2026,18:14,Bicycle,4.8,High,36,41.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0354,RS354,Dindigul,Personal Care,30-12-2026,10:40,Scooter,6.9,Low,25,27.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0355,RS355,Dindigul,Food,26-12-2026,11:22,Scooter,4.1,Medium,10,17.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0356,RS356,Dindigul,Personal Care,30-12-2026,19:52,Scooter,7.5,High,45,47.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0357,RS357,Madurai,Food,26-12-2026,19:31,Scooter,4.7,High,29,31.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0358,RS358,Dindigul,Electronics,28-12-2026,21:11,Bicycle,7.1,High,56,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0359,RS359,Madurai,Clothing,29-12-2026,14:03,Bicycle,11.9,Medium,95,88.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,True
-OR0360,RS360,Dindigul,Books & Stationery,15-12-2026,12:16,Bicycle,7.3,High,66,73.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0361,RS361,Madurai,Books & Stationery,22-12-2026,12:34,Bicycle,10.9,Medium,63,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0362,RS362,Madurai,Food,26-12-2026,19:27,Scooter,5.1,High,18,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0363,RS363,Dindigul,Medicine,19-12-2026,20:45,Scooter,1.0,Low,9,12.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0364,RS364,Madurai,Books & Stationery,18-12-2026,18:26,Scooter,6.2,Low,26,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0365,RS365,Dindigul,Clothing,29-12-2026,13:51,Bicycle,1.8,Medium,20,16.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0366,RS366,Dindigul,Food,31-12-2026,15:23,Bicycle,1.0,Medium,22,17.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0367,RS367,Dindigul,Medicine,21-12-2026,11:12,Bicycle,9.1,Medium,73,69.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0368,RS368,Dindigul,Food,10-12-2026,13:15,Scooter,5.5,Medium,27,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0369,RS369,Dindigul,Books & Stationery,24-12-2026,11:23,Scooter,4.5,Medium,27,22.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0370,RS370,Madurai,Books & Stationery,24-12-2026,21:09,Scooter,2.8,Medium,9,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0371,RS371,Dindigul,Grocery,22-12-2026,17:07,Scooter,8.6,Medium,36,38.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0372,RS372,Dindigul,Food,11-12-2026,11:51,Scooter,11.5,Medium,49,55.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0373,RS373,Madurai,Personal Care,14-12-2026,10:01,Scooter,8.5,Medium,42,46.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0374,RS374,Dindigul,Grocery,29-12-2026,21:04,Bicycle,9.4,High,73,87.0,Completed,Included,,14.0,14.0,Underestimated - too little time,True
-OR0375,RS375,Madurai,Personal Care,16-12-2026,11:30,Scooter,4.6,High,24,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0376,RS376,Dindigul,Medicine,19-12-2026,08:53,Scooter,7.1,High,40,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0377,RS377,Dindigul,Food,30-12-2026,19:12,Bicycle,5.9,Medium,67,56.0,Completed,Included,,-11.0,11.0,Overestimated - too much time,False
-OR0378,RS378,Dindigul,Electronics,23-12-2026,12:53,Scooter,8.8,Low,43,46.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0379,RS379,Madurai,Personal Care,28-12-2026,20:25,Scooter,6.7,Medium,34,38.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0380,RS380,Dindigul,Clothing,18-12-2026,20:31,Scooter,2.8,Low,30,23.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0381,RS381,Dindigul,Clothing,27-12-2026,19:47,Scooter,4.8,High,30,33.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0382,RS382,Dindigul,Food,15-12-2026,18:42,Scooter,8.5,Medium,36,39.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0383,RS383,Madurai,Food,26-12-2026,19:00,Scooter,6.4,Medium,35,38.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0384,RS384,Dindigul,Books & Stationery,29-12-2026,11:16,Bicycle,11.0,Low,74,69.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0385,RS385,Madurai,Food,23-12-2026,12:25,Scooter,5.1,Medium,31,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0386,RS386,Madurai,Books & Stationery,28-12-2026,20:19,Scooter,12.7,Low,49,44.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0387,RS387,Dindigul,Food,28-12-2026,12:11,Scooter,6.5,Medium,19,28.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0388,RS388,Madurai,Books & Stationery,18-12-2026,18:48,Scooter,8.6,Medium,46,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0389,RS389,Madurai,Personal Care,25-12-2026,20:59,Scooter,14.2,Medium,58,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0390,RS390,Madurai,Medicine,21-12-2026,16:29,Scooter,8.5,Medium,47,39.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
-OR0391,RS391,Madurai,Food,19-12-2026,15:45,Scooter,12.1,Low,46,54.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0392,RS392,Dindigul,Clothing,30-12-2026,10:52,Scooter,2.8,Low,21,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0393,RS393,Madurai,Clothing,26-12-2026,18:28,Scooter,11.6,Medium,52,53.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0394,RS394,Madurai,Food,16-12-2026,17:29,Scooter,6.6,Low,34,32.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0395,RS395,Dindigul,Food,15-12-2026,09:12,Scooter,9.2,Medium,47,48.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0396,RS396,Dindigul,Grocery,28-12-2026,17:21,Scooter,5.2,Medium,26,38.0,Completed,Included,,12.0,12.0,Underestimated - too little time,False
-OR0397,RS397,Dindigul,Grocery,19-12-2026,15:05,Scooter,9.5,Low,40,41.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0398,RS398,Dindigul,Food,28-12-2026,11:54,Scooter,6.9,Low,15,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0399,RS399,Dindigul,Food,16-12-2026,14:37,Scooter,1.0,High,20,18.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0400,RS400,Dindigul,Grocery,22-12-2026,19:08,Scooter,4.4,Medium,23,35.0,Completed,Included,,12.0,12.0,Underestimated - too little time,False
-OR0401,RS401,Madurai,Food,10-12-2026,10:12,Scooter,12.1,High,61,58.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0402,RS402,Dindigul,Food,28-12-2026,19:02,Bicycle,4.6,Medium,31,31.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0403,RS403,Dindigul,Clothing,15-12-2026,18:42,Scooter,4.1,Medium,22,20.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0404,RS404,Madurai,Books & Stationery,15-12-2026,19:01,Scooter,9.9,High,61,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0405,RS405,Dindigul,Grocery,15-12-2026,12:19,Bicycle,4.7,Medium,38,36.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0406,RS406,Madurai,Personal Care,29-12-2026,16:12,Scooter,6.0,Medium,36,37.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0407,RS407,Madurai,Grocery,19-12-2026,20:49,Bicycle,14.3,Medium,99,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0408,RS408,Dindigul,Grocery,28-12-2026,09:48,Bicycle,9.5,Low,66,61.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0409,RS409,Madurai,Personal Care,20-12-2026,16:17,Scooter,11.4,Low,44,39.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0410,RS410,Dindigul,Food,27-12-2026,18:47,Scooter,8.0,Medium,39,42.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0411,RS411,Dindigul,Food,18-12-2026,14:35,Scooter,6.7,Low,31,31.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0412,RS412,Dindigul,Food,17-12-2026,19:50,Bicycle,6.6,Medium,50,51.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0413,RS413,Madurai,Food,23-12-2026,12:53,Scooter,9.1,Medium,55,53.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0414,RS414,Madurai,Clothing,14-12-2026,19:29,Scooter,9.6,Medium,38,43.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0415,RS415,Dindigul,Medicine,27-12-2026,08:35,Bicycle,7.3,High,70,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0416,RS416,Madurai,Grocery,29-12-2026,19:10,Scooter,12.6,High,62,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0417,RS417,Madurai,Food,31-12-2026,15:33,Bicycle,6.8,Low,63,57.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0418,RS418,Dindigul,Medicine,26-12-2026,13:54,Scooter,3.1,Medium,28,23.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0419,RS419,Dindigul,Medicine,12-12-2026,16:02,Scooter,5.8,Medium,29,30.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0420,RS420,Dindigul,Personal Care,11-12-2026,13:58,Scooter,1.4,High,9,12.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
-OR0421,RS421,Madurai,Grocery,19-12-2026,12:05,Bicycle,8.4,Medium,57,65.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0422,RS422,Dindigul,Food,25-12-2026,10:11,Bicycle,7.1,Low,53,53.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0423,RS423,Dindigul,Food,25-12-2026,15:51,Bicycle,11.0,High,103,99.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,True
-OR0424,RS424,Madurai,Grocery,23-12-2026,18:05,Bicycle,8.3,Medium,73,66.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
-OR0425,RS425,Dindigul,Personal Care,29-12-2026,12:31,Scooter,6.2,Medium,35,32.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0426,RS426,Madurai,Food,25-12-2026,08:30,Scooter,11.5,Low,43,51.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0427,RS427,Dindigul,Clothing,22-12-2026,13:59,Scooter,10.5,High,50,56.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0428,RS428,Madurai,Food,21-12-2026,19:00,Scooter,10.1,Low,33,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0429,RS429,Madurai,Food,29-12-2026,12:52,Scooter,6.7,High,29,34.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0430,RS430,Madurai,Food,29-12-2026,17:33,Bicycle,2.6,Medium,26,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0431,RS431,Dindigul,Books & Stationery,23-12-2026,11:27,Scooter,10.3,Medium,55,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0432,RS432,Dindigul,Books & Stationery,27-12-2026,19:10,Scooter,1.0,Medium,19,18.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0433,RS433,Dindigul,Electronics,16-12-2026,19:29,Scooter,12.5,Low,47,54.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0434,RS434,Dindigul,Food,25-12-2026,13:20,Scooter,3.6,Low,18,23.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0435,RS435,Dindigul,Food,15-12-2026,19:09,Scooter,8.5,Medium,41,48.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0436,RS436,Madurai,Personal Care,25-12-2026,11:43,Scooter,7.6,Medium,29,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0437,RS437,Dindigul,Food,30-12-2026,10:31,Scooter,9.1,Low,31,37.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0438,RS438,Dindigul,Grocery,26-12-2026,18:29,Bicycle,7.6,Medium,68,66.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0439,RS439,Madurai,Books & Stationery,25-12-2026,18:56,Scooter,3.2,Medium,24,26.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0440,RS440,Dindigul,Food,20-12-2026,18:00,Scooter,9.3,Medium,45,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0441,RS441,Dindigul,Personal Care,18-12-2026,14:18,Scooter,9.9,Low,44,41.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0442,RS442,Dindigul,Food,19-12-2026,20:07,Scooter,9.2,Medium,43,40.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0443,RS443,Dindigul,Food,11-12-2026,10:35,Scooter,7.3,Medium,37,34.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0444,RS444,Madurai,Grocery,22-12-2026,16:50,Scooter,5.2,High,36,37.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0445,RS445,Madurai,Medicine,20-12-2026,11:39,Bicycle,1.6,Medium,22,29.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0446,RS446,Dindigul,Clothing,13-12-2026,12:52,Scooter,9.3,Medium,34,43.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0447,RS447,Madurai,Electronics,26-12-2026,19:29,Bicycle,4.3,Medium,27,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0448,RS448,Dindigul,Personal Care,13-12-2026,12:54,Scooter,7.9,High,36,40.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0449,RS449,Madurai,Electronics,11-12-2026,12:01,Scooter,3.6,Medium,14,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0450,RS450,Madurai,Grocery,16-12-2026,16:56,Scooter,2.7,Medium,18,20.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0451,RS451,Dindigul,Grocery,17-12-2026,12:51,Scooter,10.0,Low,40,39.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0452,RS452,Madurai,Books & Stationery,31-12-2026,09:23,Scooter,2.3,Medium,12,17.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0453,RS453,Dindigul,Books & Stationery,30-12-2026,21:53,Scooter,5.0,Medium,37,42.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0454,RS454,Madurai,Food,10-12-2026,21:47,Scooter,8.1,Medium,48,43.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0455,RS455,Madurai,Books & Stationery,19-12-2026,13:05,Scooter,6.3,Medium,25,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0456,RS456,Madurai,Food,25-12-2026,19:56,Scooter,1.6,Low,8,10.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0457,RS457,Madurai,Food,26-12-2026,16:19,Scooter,8.1,Low,39,35.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0458,RS458,Madurai,Electronics,22-12-2026,20:30,Scooter,6.5,Low,28,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0459,RS459,Madurai,Grocery,14-12-2026,13:16,Bicycle,8.1,Low,52,52.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0460,RS460,Dindigul,Electronics,14-12-2026,19:21,Scooter,12.0,Medium,50,48.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
-OR0461,RS461,Madurai,Books & Stationery,25-12-2026,08:09,Scooter,11.6,Medium,52,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0462,RS462,Madurai,Food,19-12-2026,13:26,Scooter,5.5,Medium,21,29.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
-OR0463,RS463,Madurai,Food,17-12-2026,12:00,Bicycle,6.2,High,50,55.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0464,RS464,Madurai,Electronics,21-12-2026,12:44,Bicycle,11.2,Medium,77,73.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0465,RS465,Dindigul,Food,24-12-2026,17:50,Scooter,6.9,High,33,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0466,RS466,Madurai,Books & Stationery,23-12-2026,11:59,Scooter,3.6,Low,16,20.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0467,RS467,Dindigul,Medicine,22-12-2026,13:20,Scooter,6.4,High,38,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0468,RS468,Dindigul,Personal Care,15-12-2026,14:29,Bicycle,7.3,Medium,64,61.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0469,RS469,Dindigul,Grocery,11-12-2026,20:38,Scooter,3.7,High,40,39.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0470,RS470,Madurai,Books & Stationery,22-12-2026,21:51,Bicycle,3.1,Medium,18,32.0,Completed,Included,,14.0,14.0,Underestimated - too little time,False
-OR0471,RS471,Madurai,Grocery,22-12-2026,11:22,Bicycle,3.6,Low,43,37.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
-OR0472,RS472,Dindigul,Grocery,19-12-2026,08:45,Scooter,4.5,High,41,38.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
-OR0473,RS473,Dindigul,Grocery,15-12-2026,19:52,Scooter,4.9,Medium,33,25.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
-OR0474,RS474,Madurai,Books & Stationery,16-12-2026,15:27,Scooter,9.6,Medium,39,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0475,RS475,Dindigul,Food,16-12-2026,18:26,Scooter,3.6,Low,16,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0476,RS476,Dindigul,Food,19-12-2026,21:40,Scooter,4.3,High,41,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0477,RS477,Madurai,Food,25-12-2026,12:49,Scooter,2.2,High,21,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0478,RS478,Dindigul,Personal Care,22-12-2026,21:47,Bicycle,5.6,Medium,33,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
-OR0479,RS479,Madurai,Books & Stationery,26-12-2026,20:37,Bicycle,10.7,Medium,69,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0480,RS480,Madurai,Grocery,12-12-2026,17:23,Scooter,12.0,Medium,48,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0481,RS481,Dindigul,Personal Care,22-12-2026,09:44,Scooter,5.0,High,30,32.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
-OR0482,RS482,Dindigul,Electronics,13-12-2026,12:03,Scooter,8.5,Medium,37,37.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0483,RS483,Dindigul,Medicine,18-12-2026,16:08,Scooter,1.0,Medium,8,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0484,RS484,Madurai,Grocery,29-12-2026,12:03,Scooter,3.9,Low,28,27.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0485,RS485,Dindigul,Food,13-12-2026,10:15,Scooter,8.1,Medium,26,35.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
-OR0486,RS486,Madurai,Grocery,11-12-2026,15:12,Scooter,1.0,High,22,21.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
-OR0487,RS487,Dindigul,Books & Stationery,31-12-2026,20:59,Bicycle,1.7,High,26,22.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0488,RS488,Dindigul,Books & Stationery,13-12-2026,21:44,Scooter,1.1,High,21,22.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0489,RS489,Madurai,Books & Stationery,15-12-2026,16:49,Scooter,6.5,Medium,26,32.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
-OR0490,RS490,Madurai,Personal Care,29-12-2026,18:14,Scooter,8.1,High,57,45.0,Completed,Included,,-12.0,12.0,Overestimated - too much time,False
-OR0491,RS491,Dindigul,Books & Stationery,14-12-2026,12:24,Bicycle,1.4,Medium,10,15.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
-OR0492,RS492,Dindigul,Food,26-12-2026,20:47,Bicycle,9.4,Low,66,61.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
-OR0493,RS493,Dindigul,Clothing,15-12-2026,18:18,Scooter,15.0,Low,47,47.0,Completed,Included,,0.0,0.0,Accurate estimate,False
-OR0494,RS494,Dindigul,Personal Care,28-12-2026,21:28,Scooter,12.0,Low,37,47.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
-OR0495,RS495,Madurai,Books & Stationery,12-12-2026,11:43,Bicycle,5.8,Low,40,36.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
-OR0496,RS496,Dindigul,Food,29-12-2026,17:31,Scooter,11.5,Medium,62,52.0,Completed,Included,,-10.0,10.0,Overestimated - too much time,False
-OR0497,RS497,Dindigul,Books & Stationery,31-12-2026,18:45,Scooter,9.1,Medium,34,41.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
-OR0498,RS498,Madurai,Grocery,15-12-2026,18:18,Scooter,8.0,High,53,54.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
-OR0499,RS499,Madurai,Grocery,14-12-2026,14:51,Scooter,8.6,Low,32,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
-OR0500,RS500,Dindigul,Grocery,13-12-2026,18:17,Bicycle,6.2,High,57,56.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0001,RS001,Madurai,Books & Stationery,2026-10-29,10.22 AM,Scooter,9.1,Low,30.0,34.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0002,RS002,Dindigul,Food,2026-10-30,4.37 PM,Scooter,7.6,Low,26.0,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0003,RS003,Dindigul,Grocery,2026-10-01,8.57 PM,Scooter,9.9,Medium,38.0,38.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0004,RS004,Dindigul,Food,2026-11-15,1.52 PM,Scooter,7.6,Medium,30.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0005,RS005,Dindigul,Clothing,2026-11-18,9.20 AM,Scooter,7.1,High,34.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0006,RS006,Dindigul,Books & Stationery,2026-10-06,7.17 PM,Scooter,3.5,Medium,17.0,21.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0007,RS007,Madurai,Electronics,2026-11-18,12.44 PM,Bicycle,6.0,High,55.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0008,RS008,Madurai,Food,2026-11-04,7.58 PM,Scooter,11.3,Low,36.0,35.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0009,RS009,Madurai,Grocery,2026-12-11,11.44 AM,Scooter,8.5,Medium,33.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0010,RS010,Madurai,Food,2026-11-10,2.50 PM,Scooter,3.9,Low,16.0,17.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0011,RS011,Dindigul,Food,2026-11-28,10.26 AM,Scooter,3.9,Medium,18.0,18.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0012,RS012,Dindigul,Medicine,2026-10-29,10.21 AM,Bicycle,6.6,Medium,50.0,49.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0013,RS013,Madurai,Food,2026-10-21,7.36 PM,Bicycle,5.6,Low,37.0,23.0,Completed,Included,,-14.0,14.0,Overestimated - too much time,False
+OR0014,RS014,Dindigul,Food,2026-10-02,7.36 PM,Bicycle,8.9,High,79.0,113.0,Completed,Included,,34.0,34.0,Underestimated - too little time,True
+OR0015,RS015,Dindigul,Books & Stationery,2026-11-07,3.25 PM,Bicycle,2.7,Medium,24.0,25.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0016,RS016,Madurai,Medicine,2026-11-08,6.54 PM,Scooter,6.6,Low,23.0,18.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0017,RS017,Dindigul,Food,2026-12-07,8.00 AM,Bicycle,7.6,Medium,57.0,66.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0018,RS018,Dindigul,Books & Stationery,2026-12-12,9.20 AM,Scooter,1.9,Low,10.0,14.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0019,RS019,Madurai,Clothing,2026-10-17,10.11 AM,Bicycle,8.3,Medium,61.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0020,RS020,Madurai,Food,2026-11-24,11.36 AM,Scooter,11.2,High,51.0,48.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0021,RS021,Dindigul,Clothing,2026-11-26,4.49 PM,Bicycle,6.0,Medium,46.0,36.0,Completed,Included,,-10.0,10.0,Overestimated - too much time,False
+OR0022,RS022,Madurai,Books & Stationery,2026-10-30,6.02 PM,Scooter,3.4,Medium,16.0,17.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0023,RS023,Madurai,Grocery,2026-10-31,12.45 PM,Bicycle,8.4,Low,52.0,49.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0024,RS024,Madurai,Food,2026-12-13,4.04 PM,Bicycle,3.7,High,36.0,36.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0025,RS025,Dindigul,Personal Care,2026-10-07,7.29 PM,Scooter,8.2,Medium,32.0,35.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0026,RS026,Madurai,Grocery,2026-10-14,12.14 PM,Scooter,3.1,Medium,15.0,18.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0027,RS027,Dindigul,Food,2026-11-26,5.23 PM,Scooter,2.1,High,14.0,17.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0028,RS028,Madurai,Food,2026-10-31,10.50 AM,Bicycle,5.5,High,51.0,66.0,Completed,Included,,15.0,15.0,Underestimated - too little time,False
+OR0029,RS029,Madurai,Electronics,2026-11-03,9.22 PM,Scooter,9.6,High,44.0,33.0,Completed,Included,,-11.0,11.0,Overestimated - too much time,False
+OR0030,RS030,Dindigul,Books & Stationery,2026-10-08,5.53 PM,Scooter,9.1,Medium,35.0,36.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0031,RS031,Dindigul,Clothing,2026-10-21,8.58 AM,Scooter,11.6,High,52.0,57.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0032,RS032,Madurai,Clothing,2026-10-31,2.53 PM,Scooter,2.3,Low,11.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0033,RS033,Madurai,Medicine,2026-10-11,3.09 PM,Scooter,8.2,Low,27.0,27.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0034,RS034,Dindigul,Personal Care,2026-11-08,3.48 PM,Scooter,4.5,Medium,20.0,25.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0035,RS035,Madurai,Grocery,2026-12-12,9.42 AM,Scooter,1.8,Medium,11.0,12.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0036,RS036,Madurai,Medicine,2026-10-21,3.28 PM,Bicycle,10.2,Medium,74.0,107.0,Completed,Included,,33.0,33.0,Underestimated - too little time,True
+OR0037,RS037,Madurai,Electronics,2026-10-14,10.17 AM,Scooter,3.9,Medium,18.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0038,RS038,Madurai,Books & Stationery,2026-11-13,11.28 AM,Scooter,8.6,Medium,34.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0039,RS039,Dindigul,Electronics,2026-10-07,9.34 AM,Scooter,8.0,High,38.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0040,RS040,Madurai,Books & Stationery,2026-11-03,10.45 AM,Scooter,9.2,High,43.0,44.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0041,RS041,Madurai,Books & Stationery,2026-10-20,5.18 PM,Bicycle,1.4,Medium,15.0,17.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0042,RS042,Madurai,Food,2026-11-16,8.40 AM,Scooter,10.9,Low,35.0,37.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0043,RS043,Dindigul,Food,2026-10-31,10.46 AM,Bicycle,11.7,Medium,84.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0044,RS044,Dindigul,Grocery,2026-11-12,9.21 PM,Scooter,11.2,Medium,42.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0045,RS045,Madurai,Food,2026-10-14,2.31 PM,Scooter,10.6,High,48.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0046,RS046,Madurai,Food,2026-11-14,1.12 PM,Scooter,10.0,High,46.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0047,RS047,Madurai,Food,2026-11-12,12.45 PM,Scooter,10.5,Low,34.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0048,RS048,Dindigul,Grocery,2026-12-08,1.39 PM,Scooter,11.3,Medium,43.0,49.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0049,RS049,Dindigul,Books & Stationery,2026-11-03,8.39 AM,Scooter,2.2,High,14.0,16.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0050,RS050,Madurai,Grocery,2026-11-02,8.45 AM,Scooter,8.8,Medium,34.0,31.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0051,RS051,Madurai,Grocery,2026-11-12,6.38 PM,Scooter,4.5,Low,17.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0052,RS052,Dindigul,Food,2026-11-11,2.52 PM,Scooter,8.7,Medium,34.0,39.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0053,RS053,Dindigul,Grocery,2026-12-12,1.08 PM,Scooter,5.5,High,28.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0054,RS054,Dindigul,Personal Care,2026-12-14,6.21 PM,Scooter,8.2,Medium,32.0,42.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0055,RS055,Dindigul,Books & Stationery,2026-10-22,7.14 PM,Scooter,1.9,Medium,11.0,11.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0056,RS056,Madurai,Books & Stationery,2026-10-26,10.30 AM,Scooter,1.3,Low,9.0,9.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0057,RS057,Dindigul,Food,2026-11-28,3.04 PM,Scooter,10.7,High,49.0,49.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0058,RS058,Dindigul,Clothing,2026-10-01,8.48 PM,Scooter,10.5,Medium,40.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0059,RS059,Dindigul,Food,2026-12-06,3.55 PM,Scooter,1.6,High,12.0,11.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0060,RS060,Madurai,Grocery,2026-12-07,5.32 PM,Scooter,7.5,High,36.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0061,RS061,Dindigul,Personal Care,2026-12-04,3.16 PM,Scooter,10.1,Medium,39.0,50.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
+OR0062,RS062,Dindigul,Books & Stationery,2026-11-05,9.04 PM,Scooter,9.6,Medium,37.0,32.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0063,RS063,Madurai,Medicine,2026-11-06,12.00 PM,Scooter,4.0,Low,16.0,16.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0064,RS064,Madurai,Books & Stationery,2026-10-28,9.05 AM,Scooter,5.6,Low,20.0,22.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0065,RS065,Dindigul,Electronics,2026-11-23,2.38 PM,Scooter,11.0,Low,35.0,33.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0066,RS066,Dindigul,Clothing,2026-11-08,8.51 PM,Scooter,5.3,High,27.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0067,RS067,Dindigul,Food,2026-10-29,4.19 PM,Scooter,3.4,Medium,16.0,12.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0068,RS068,Madurai,Food,2026-11-21,8.21 PM,Scooter,2.8,Medium,14.0,19.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0069,RS069,Madurai,Grocery,2026-10-04,9.25 AM,Bicycle,8.1,Medium,60.0,73.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
+OR0070,RS070,Dindigul,Grocery,2026-11-11,11.36 AM,Scooter,6.0,Low,21.0,25.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0071,RS071,Dindigul,Food,2026-10-03,8.47 PM,Scooter,6.9,Low,24.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0072,RS072,Dindigul,Personal Care,2026-10-06,8.52 PM,Scooter,1.3,Low,9.0,9.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0073,RS073,Madurai,Electronics,2026-11-30,7.25 PM,Scooter,2.3,Low,11.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0074,RS074,Dindigul,Grocery,2026-10-22,6.20 PM,Scooter,7.7,High,37.0,48.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
+OR0075,RS075,Dindigul,Books & Stationery,2026-11-09,5.49 PM,Scooter,8.5,Low,28.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0076,RS076,Dindigul,Grocery,2026-12-15,7.47 PM,Bicycle,10.1,Low,61.0,76.0,Completed,Included,,15.0,15.0,Underestimated - too little time,False
+OR0077,RS077,Dindigul,Personal Care,2026-10-16,5.39 PM,Bicycle,9.6,Medium,70.0,61.0,Completed,Included,,-9.0,9.0,Overestimated - too much time,False
+OR0078,RS078,Dindigul,Medicine,2026-12-02,9.48 AM,Scooter,5.8,Medium,24.0,28.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0079,RS079,Dindigul,Grocery,2026-12-06,7.06 PM,Scooter,4.0,Medium,18.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0080,RS080,Dindigul,Food,2026-12-15,12.34 PM,Scooter,4.5,High,23.0,28.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0081,RS081,Dindigul,Medicine,2026-11-18,1.44 PM,Scooter,1.3,Medium,9.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0082,RS082,Madurai,Grocery,2026-11-03,1.48 PM,Scooter,4.1,Medium,19.0,20.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0083,RS083,Dindigul,Books & Stationery,2026-10-25,9.27 AM,Scooter,3.7,Medium,17.0,17.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0084,RS084,Dindigul,Electronics,2026-10-03,9.35 AM,Scooter,4.2,Medium,19.0,20.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0085,RS085,Madurai,Grocery,2026-11-30,5.26 PM,Scooter,6.8,Medium,28.0,30.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0086,RS086,Dindigul,Food,2026-10-16,8.18 PM,Scooter,3.1,Low,13.0,12.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0087,RS087,Madurai,Personal Care,2026-11-05,8.21 PM,Scooter,7.5,Medium,30.0,20.0,Completed,Included,,-10.0,10.0,Overestimated - too much time,False
+OR0088,RS088,Madurai,Medicine,2026-11-08,8.14 AM,Scooter,8.8,Medium,34.0,26.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
+OR0089,RS089,Madurai,Food,2026-10-17,6.53 PM,Bicycle,10.6,Medium,77.0,92.0,Completed,Included,,15.0,15.0,Underestimated - too little time,True
+OR0090,RS090,Dindigul,Food,2026-10-07,12.18 PM,Scooter,11.4,Medium,43.0,38.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0091,RS091,Madurai,Food,2026-10-07,10.35 AM,Scooter,2.6,Low,12.0,11.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0092,RS092,Madurai,Books & Stationery,2026-10-29,9.14 PM,Scooter,6.7,Medium,27.0,44.0,Completed,Included,,17.0,17.0,Underestimated - too little time,False
+OR0093,RS093,Dindigul,Clothing,2026-11-24,1.12 PM,Scooter,7.3,Medium,29.0,33.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0094,RS094,Madurai,Grocery,2026-10-11,10.40 AM,Scooter,3.6,Low,15.0,17.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0095,RS095,Madurai,Food,2026-11-30,12.58 PM,Scooter,1.4,Medium,10.0,11.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0096,RS096,Madurai,Grocery,2026-12-15,7.17 PM,Scooter,9.8,High,45.0,63.0,Completed,Included,,18.0,18.0,Underestimated - too little time,False
+OR0097,RS097,Madurai,Personal Care,2026-11-04,10.25 AM,Scooter,1.8,Medium,11.0,11.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0098,RS098,Dindigul,Medicine,2026-11-08,7.56 PM,Scooter,5.4,Medium,23.0,31.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0099,RS099,Dindigul,Personal Care,2026-11-25,8.32 PM,Scooter,4.5,Medium,20.0,30.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0100,RS100,Madurai,Electronics,2026-11-04,5.50 PM,Bicycle,1.4,Medium,15.0,21.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0101,RS101,Dindigul,Food,2026-11-05,11.05 AM,Scooter,12.0,Medium,45.0,55.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0102,RS102,Dindigul,Clothing,2026-10-14,10.44 AM,Scooter,4.6,Medium,20.0,13.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0103,RS103,Dindigul,Books & Stationery,2026-12-10,8.37 AM,Scooter,6.0,Medium,25.0,22.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0104,RS104,Dindigul,Medicine,2026-10-01,7.13 PM,Bicycle,10.6,High,93.0,135.0,Completed,Included,,42.0,42.0,Underestimated - too little time,True
+OR0105,RS105,Madurai,Grocery,2026-12-03,6.40 PM,Scooter,5.9,Medium,25.0,27.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0106,RS106,Dindigul,Books & Stationery,2026-10-16,8.29 AM,Scooter,11.7,Medium,44.0,50.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0107,RS107,Madurai,Food,2026-10-02,5.25 PM,Scooter,5.5,Medium,23.0,26.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0108,RS108,Madurai,Grocery,2026-11-07,4.41 PM,Scooter,8.8,Low,29.0,29.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0109,RS109,Dindigul,Medicine,2026-12-10,10.28 AM,Bicycle,5.2,Low,34.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0110,RS110,Madurai,Personal Care,2026-11-23,1.48 PM,Bicycle,11.3,Low,68.0,74.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0111,RS111,Dindigul,Electronics,2026-12-02,10.32 AM,Bicycle,5.9,Medium,45.0,41.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0112,RS112,Dindigul,Grocery,2026-11-28,1.29 PM,Scooter,10.6,Medium,40.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0113,RS113,Madurai,Medicine,2026-11-22,8.44 AM,Scooter,4.5,Low,17.0,22.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0114,RS114,Madurai,Food,2026-12-04,6.04 PM,Scooter,4.7,Low,18.0,18.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0115,RS115,Dindigul,Personal Care,2026-10-02,8.19 PM,Scooter,2.6,High,16.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0116,RS116,Madurai,Electronics,2026-11-03,1.46 PM,Scooter,7.9,High,37.0,44.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0117,RS117,Dindigul,Grocery,2026-12-02,5.14 PM,Bicycle,1.4,Medium,15.0,18.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0118,RS118,Dindigul,Books & Stationery,2026-11-25,9.40 AM,Bicycle,9.4,Medium,69.0,77.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0119,RS119,Dindigul,Books & Stationery,2026-10-08,1.00 PM,Bicycle,4.9,Low,33.0,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0120,RS120,Madurai,Food,2026-10-24,10.54 AM,Scooter,2.9,Medium,15.0,14.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0121,RS121,Dindigul,Clothing,2026-11-29,6.53 PM,Bicycle,3.8,Low,27.0,34.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0122,RS122,Madurai,Medicine,2026-11-06,7.33 PM,Bicycle,7.0,Medium,53.0,82.0,Completed,Included,,29.0,29.0,Underestimated - too little time,False
+OR0123,RS123,Dindigul,Clothing,2026-11-02,3.47 PM,Scooter,10.3,Medium,39.0,34.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0124,RS124,Dindigul,Medicine,2026-11-18,5.45 PM,Bicycle,4.9,Low,33.0,35.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0125,RS125,Dindigul,Food,2026-10-07,6.20 PM,Scooter,9.2,Medium,36.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0126,RS126,Dindigul,Grocery,2026-11-15,11.44 AM,Bicycle,8.0,Low,50.0,50.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0127,RS127,Madurai,Food,2026-10-06,1.16 PM,Scooter,9.7,High,45.0,44.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0128,RS128,Dindigul,Personal Care,2026-10-26,10.15 AM,Scooter,9.7,Medium,37.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0129,RS129,Dindigul,Electronics,2026-10-22,12.23 PM,Scooter,11.1,High,50.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0130,RS130,Dindigul,Electronics,2026-10-15,3.59 PM,Bicycle,11.6,Medium,83.0,91.0,Completed,Included,,8.0,8.0,Underestimated - too little time,True
+OR0131,RS131,Madurai,Grocery,2026-11-20,5.30 PM,Bicycle,5.0,Medium,39.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0132,RS132,Madurai,Food,2026-11-17,7.28 PM,Scooter,9.2,Low,30.0,26.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0133,RS133,Dindigul,Electronics,2026-10-04,6.34 PM,Scooter,10.7,Low,34.0,42.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0134,RS134,Madurai,Personal Care,2026-11-29,7.57 PM,Scooter,4.3,Medium,19.0,26.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0135,RS135,Dindigul,Food,2026-10-31,5.10 PM,Bicycle,2.5,Low,20.0,29.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0136,RS136,Dindigul,Medicine,2026-11-23,7.10 PM,Scooter,2.1,Medium,12.0,8.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0137,RS137,Madurai,Food,2026-11-26,12.01 PM,Scooter,10.4,Low,33.0,43.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0138,RS138,Dindigul,Clothing,2026-11-15,9.02 AM,Scooter,5.4,High,27.0,36.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0139,RS139,Dindigul,Clothing,2026-10-03,8.51 AM,Scooter,9.7,Low,31.0,41.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0140,RS140,Madurai,Food,2026-12-10,11.32 AM,Bicycle,7.5,Low,47.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0141,RS141,Madurai,Medicine,2026-10-01,12.43 PM,Scooter,10.4,Low,33.0,38.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0142,RS142,Madurai,Medicine,2026-10-17,8.15 AM,Scooter,4.9,High,25.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0143,RS143,Dindigul,Grocery,2026-10-17,8.39 PM,Scooter,5.6,Low,20.0,24.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0144,RS144,Madurai,Electronics,2026-12-05,6.07 PM,Scooter,2.2,High,14.0,17.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0145,RS145,Dindigul,Grocery,2026-10-08,4.10 PM,Scooter,10.3,High,47.0,48.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0146,RS146,Madurai,Food,2026-10-10,9.22 AM,Scooter,4.5,High,23.0,29.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0147,RS147,Dindigul,Medicine,2026-11-07,3.44 PM,Scooter,6.6,Medium,27.0,34.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0148,RS148,Madurai,Clothing,2026-12-10,8.18 PM,Bicycle,10.5,Medium,76.0,89.0,Completed,Included,,13.0,13.0,Underestimated - too little time,True
+OR0149,RS149,Dindigul,Food,2026-11-10,3.17 PM,Scooter,4.4,Medium,20.0,20.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0150,RS150,Madurai,Grocery,2026-10-12,9.27 AM,Scooter,2.0,Medium,12.0,14.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0151,RS151,Madurai,Personal Care,2026-11-12,7.26 PM,Scooter,2.3,Medium,13.0,10.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0152,RS152,Dindigul,Books & Stationery,2026-11-06,6.14 PM,Bicycle,4.4,Medium,35.0,33.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0153,RS153,Dindigul,Grocery,2026-12-11,2.16 PM,Scooter,2.3,Low,11.0,13.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0154,RS154,Madurai,Medicine,2026-12-11,8.26 AM,Bicycle,7.7,High,69.0,70.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0155,RS155,Dindigul,Food,2026-11-13,1.59 PM,Scooter,1.1,Medium,9.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0156,RS156,Dindigul,Food,2026-10-04,9.33 AM,Scooter,9.2,Medium,36.0,37.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0157,RS157,Dindigul,Grocery,2026-11-09,8.18 PM,Scooter,4.6,Low,18.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0158,RS158,Madurai,Books & Stationery,2026-10-07,7.30 PM,Bicycle,1.9,Low,16.0,14.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0159,RS159,Dindigul,Food,2026-10-15,1.53 PM,Scooter,5.7,Medium,24.0,29.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0160,RS160,Dindigul,Food,2026-10-29,2.44 PM,Scooter,11.8,Medium,44.0,51.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0161,RS161,Madurai,Food,2026-10-16,8.07 AM,Bicycle,6.5,Medium,49.0,71.0,Completed,Included,,22.0,22.0,Underestimated - too little time,False
+OR0162,RS162,Madurai,Books & Stationery,2026-12-04,5.32 PM,Scooter,10.2,Medium,39.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0163,RS163,Madurai,Food,2026-11-25,8.19 AM,Scooter,6.1,Medium,25.0,25.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0164,RS164,Dindigul,Personal Care,2026-10-15,2.54 PM,Scooter,1.2,Medium,9.0,14.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0165,RS165,Dindigul,Electronics,2026-10-12,3.27 PM,Bicycle,10.3,High,90.0,75.0,Completed,Included,,-15.0,15.0,Overestimated - too much time,False
+OR0166,RS166,Dindigul,Food,2026-10-29,1.41 PM,Bicycle,9.6,Medium,70.0,64.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0167,RS167,Madurai,Food,2026-11-14,1.59 PM,Scooter,9.0,Low,30.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0168,RS168,Madurai,Books & Stationery,2026-10-26,10.57 AM,Scooter,7.6,Low,26.0,26.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0169,RS169,Dindigul,Food,2026-12-14,3.39 PM,Scooter,8.5,Medium,33.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0170,RS170,Dindigul,Food,2026-10-20,3.30 PM,Bicycle,1.8,Medium,18.0,18.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0171,RS171,Dindigul,Personal Care,2026-11-15,4.39 PM,Bicycle,1.8,Medium,18.0,23.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0172,RS172,Dindigul,Books & Stationery,2026-10-12,6.29 PM,Scooter,7.5,High,36.0,39.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0173,RS173,Madurai,Medicine,2026-10-25,1.29 PM,Scooter,7.7,High,37.0,46.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0174,RS174,Dindigul,Clothing,2026-10-23,8.40 AM,Bicycle,3.7,Low,26.0,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0175,RS175,Dindigul,Clothing,2026-11-16,2.21 PM,Scooter,11.1,Medium,42.0,46.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0176,RS176,Madurai,Food,2026-10-09,1.37 PM,Bicycle,2.0,Medium,19.0,16.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0177,RS177,Dindigul,Food,2026-10-20,1.41 PM,Scooter,1.9,High,13.0,17.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0178,RS178,Dindigul,Grocery,2026-10-11,1.17 PM,Scooter,7.1,Medium,29.0,29.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0179,RS179,Dindigul,Grocery,2026-12-07,9.35 AM,Bicycle,8.1,Medium,60.0,55.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0180,RS180,Madurai,Medicine,2026-12-02,11.16 AM,Bicycle,3.5,Medium,29.0,35.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0181,RS181,Madurai,Clothing,2026-12-04,9.09 PM,Scooter,6.9,High,33.0,26.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0182,RS182,Madurai,Books & Stationery,2026-10-24,7.49 PM,Scooter,9.5,Low,31.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0183,RS183,Madurai,Personal Care,2026-11-16,7.32 PM,Bicycle,8.9,Low,55.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0184,RS184,Dindigul,Food,2026-10-30,5.06 PM,Bicycle,3.6,High,35.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0185,RS185,Dindigul,Grocery,2026-12-13,3.31 PM,Bicycle,6.1,Low,39.0,39.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0186,RS186,Dindigul,Grocery,2026-10-21,11.24 AM,Scooter,9.8,Medium,38.0,40.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0187,RS187,Dindigul,Electronics,2026-12-06,10.07 AM,Scooter,4.1,Low,16.0,22.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0188,RS188,Dindigul,Food,2026-11-25,9.33 AM,Scooter,11.4,Medium,43.0,38.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0189,RS189,Madurai,Food,2026-11-17,12.01 PM,Scooter,5.2,Medium,22.0,25.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0190,RS190,Madurai,Grocery,2026-11-12,9.30 PM,Scooter,2.6,High,16.0,21.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0191,RS191,Madurai,Grocery,2026-10-01,9.21 AM,Bicycle,1.2,Medium,14.0,14.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0192,RS192,Madurai,Grocery,2026-12-07,3.13 PM,Scooter,2.2,Medium,12.0,14.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0193,RS193,Dindigul,Food,2026-10-09,9.53 AM,Scooter,10.2,Medium,39.0,43.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0194,RS194,Madurai,Personal Care,2026-10-19,12.58 PM,Scooter,5.7,Medium,24.0,26.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0195,RS195,Madurai,Grocery,2026-12-07,5.17 PM,Scooter,6.6,Medium,27.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0196,RS196,Madurai,Electronics,2026-11-19,2.22 PM,Scooter,3.8,Medium,18.0,23.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0197,RS197,Madurai,Medicine,2026-10-14,9.10 PM,Scooter,7.4,Medium,30.0,35.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0198,RS198,Dindigul,Food,2026-11-29,7.52 PM,Bicycle,6.3,Low,40.0,47.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0199,RS199,Madurai,Personal Care,2026-11-28,8.37 AM,Scooter,4.2,High,22.0,24.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0200,RS200,Dindigul,Electronics,2026-12-09,4.04 PM,Scooter,3.8,High,21.0,24.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0201,RS201,Dindigul,Electronics,2026-12-29,4.35 PM,Bicycle,12.3,Medium,94.0,90.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,True
+OR0202,RS202,Dindigul,Grocery,2026-12-23,3.44 PM,Bicycle,11.0,High,95.0,95.0,Completed,Included,,0.0,0.0,Accurate estimate,True
+OR0203,RS203,Madurai,Medicine,2026-12-22,9.34 AM,Scooter,6.5,High,38.0,37.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0204,RS204,Madurai,Food,2026-12-23,4.51 PM,Scooter,8.2,Medium,40.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0205,RS205,Dindigul,Personal Care,2026-12-29,7.54 PM,Bicycle,9.2,Medium,65.0,75.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0206,RS206,Madurai,Grocery,2026-12-14,12.08 PM,Scooter,4.6,Medium,21.0,31.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0207,RS207,Madurai,Food,2026-12-12,6.58 PM,Scooter,3.4,Medium,9.0,17.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0208,RS208,Madurai,Electronics,2026-12-22,9.44 PM,Scooter,6.3,Low,26.0,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0209,RS209,Madurai,Food,2026-12-29,11.36 AM,Scooter,7.7,Low,34.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0210,RS210,Dindigul,Medicine,2026-12-13,9.51 AM,Scooter,3.1,Medium,26.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0211,RS211,Dindigul,Food,2026-12-27,8.44 PM,Scooter,12.9,Medium,61.0,56.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0212,RS212,Madurai,Food,2026-12-21,3.12 PM,Scooter,4.7,Medium,25.0,29.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0213,RS213,Dindigul,Medicine,2026-12-25,2.33 PM,Scooter,7.1,Low,36.0,32.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0214,RS214,Madurai,Personal Care,2026-12-21,7.13 PM,Scooter,2.9,High,14.0,20.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0215,RS215,Madurai,Grocery,2026-12-26,7.25 PM,Scooter,5.8,Low,27.0,22.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0216,RS216,Madurai,Books & Stationery,2026-12-31,8.41 PM,Scooter,12.4,Medium,59.0,60.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0217,RS217,Dindigul,Grocery,2026-12-28,7.42 PM,Scooter,7.0,Medium,34.0,38.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0218,RS218,Dindigul,Food,2026-12-26,7.21 PM,Scooter,8.8,Medium,36.0,38.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0219,RS219,Dindigul,Food,2026-12-29,3.46 PM,Bicycle,9.4,High,76.0,80.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0220,RS220,Dindigul,Grocery,2026-12-31,7.07 PM,Scooter,11.1,Low,43.0,47.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0221,RS221,Dindigul,Personal Care,2026-12-26,11.40 AM,Bicycle,8.8,High,78.0,75.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0222,RS222,Madurai,Food,2026-12-31,9.12 AM,Scooter,8.7,Medium,45.0,40.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0223,RS223,Dindigul,Food,2026-12-15,2.08 PM,Scooter,6.1,Medium,35.0,32.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0224,RS224,Dindigul,Medicine,2026-12-23,8.02 PM,Scooter,6.5,Medium,25.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0225,RS225,Dindigul,Electronics,2026-12-19,4.18 PM,Scooter,11.2,Medium,52.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0226,RS226,Madurai,Food,2026-12-30,7.07 PM,Scooter,6.6,Medium,41.0,37.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0227,RS227,Madurai,Grocery,2026-12-17,9.01 PM,Bicycle,11.8,High,115.0,109.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,True
+OR0228,RS228,Dindigul,Medicine,2026-12-17,10.44 AM,Scooter,8.7,High,55.0,50.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0229,RS229,Madurai,Clothing,2026-12-16,1.55 PM,Scooter,4.3,Low,15.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0230,RS230,Madurai,Food,2026-12-22,1.37 PM,Scooter,3.1,High,26.0,32.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0231,RS231,Madurai,Food,2026-12-20,6.04 PM,Scooter,1.2,Medium,9.0,11.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0232,RS232,Madurai,Clothing,2026-12-10,2.45 PM,Scooter,7.5,Low,32.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0233,RS233,Madurai,Grocery,2026-12-14,1.32 PM,Scooter,7.2,Medium,39.0,37.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0234,RS234,Madurai,Personal Care,2026-12-28,5.36 PM,Scooter,5.6,Low,27.0,24.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0235,RS235,Dindigul,Grocery,2026-12-12,1.15 PM,Scooter,4.5,Medium,21.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0236,RS236,Madurai,Electronics,2026-12-26,8.36 PM,Scooter,7.4,Medium,46.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0237,RS237,Dindigul,Medicine,2026-12-10,2.13 PM,Bicycle,8.3,Low,59.0,61.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0238,RS238,Dindigul,Food,2026-12-18,7.01 PM,Bicycle,5.7,Medium,55.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0239,RS239,Madurai,Food,2026-12-14,1.17 PM,Scooter,3.9,Medium,25.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0240,RS240,Dindigul,Electronics,2026-12-24,8.03 AM,Scooter,6.9,Medium,31.0,34.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0241,RS241,Dindigul,Medicine,2026-12-10,9.03 AM,Bicycle,5.0,Low,32.0,35.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0242,RS242,Dindigul,Grocery,2026-12-13,5.13 PM,Scooter,11.4,Medium,39.0,52.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
+OR0243,RS243,Dindigul,Books & Stationery,2026-12-24,7.31 PM,Scooter,11.1,Medium,62.0,53.0,Completed,Included,,-9.0,9.0,Overestimated - too much time,False
+OR0244,RS244,Madurai,Grocery,2026-12-23,7.44 PM,Scooter,9.2,Low,43.0,42.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0245,RS245,Madurai,Medicine,2026-12-11,2.26 PM,Bicycle,2.5,Low,22.0,22.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0246,RS246,Dindigul,Grocery,2026-12-28,10.04 AM,Scooter,10.3,Medium,57.0,52.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0247,RS247,Madurai,Clothing,2026-12-10,9.11 AM,Scooter,3.4,Medium,16.0,15.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0248,RS248,Dindigul,Food,2026-12-19,3.26 PM,Scooter,3.6,Low,23.0,25.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0249,RS249,Madurai,Food,2026-12-16,12.50 PM,Scooter,10.2,High,49.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0250,RS250,Madurai,Electronics,2026-12-12,6.32 PM,Scooter,6.7,Medium,34.0,30.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0251,RS251,Dindigul,Food,2026-12-15,7.54 PM,Scooter,2.0,Low,10.0,9.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0252,RS252,Dindigul,Grocery,2026-12-18,5.41 PM,Scooter,10.2,Medium,51.0,45.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0253,RS253,Madurai,Medicine,2026-12-14,7.13 PM,Scooter,6.2,Medium,28.0,32.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0254,RS254,Dindigul,Food,2026-12-11,7.10 PM,Scooter,3.9,Medium,26.0,29.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0255,RS255,Madurai,Books & Stationery,2026-12-23,12.42 PM,Scooter,6.0,Medium,29.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0256,RS256,Dindigul,Food,2026-12-17,1.30 PM,Scooter,1.0,Medium,14.0,8.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0257,RS257,Madurai,Food,2026-12-15,2.14 PM,Bicycle,7.6,Medium,63.0,56.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0258,RS258,Dindigul,Personal Care,2026-12-30,11.33 AM,Scooter,8.9,Medium,41.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0259,RS259,Dindigul,Food,2026-12-24,12.39 PM,Scooter,4.1,Medium,9.0,15.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0260,RS260,Dindigul,Medicine,2026-12-19,9.32 AM,Bicycle,8.4,Medium,57.0,64.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0261,RS261,Dindigul,Clothing,2026-12-21,8.35 AM,Bicycle,6.2,Low,44.0,43.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0262,RS262,Dindigul,Food,2026-12-23,5.18 PM,Scooter,6.7,Low,26.0,28.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0263,RS263,Madurai,Books & Stationery,2026-12-10,5.08 PM,Scooter,4.2,Medium,27.0,22.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0264,RS264,Dindigul,Personal Care,2026-12-30,8.11 PM,Scooter,9.9,Medium,54.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0265,RS265,Madurai,Electronics,2026-12-12,6.29 PM,Scooter,6.0,Medium,42.0,36.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0266,RS266,Dindigul,Grocery,2026-12-23,3.19 PM,Bicycle,9.3,High,85.0,85.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0267,RS267,Madurai,Grocery,2026-12-11,3.55 PM,Bicycle,6.4,Medium,59.0,54.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0268,RS268,Madurai,Grocery,2026-12-19,7.19 PM,Bicycle,6.1,High,54.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0269,RS269,Dindigul,Books & Stationery,2026-12-29,2.10 PM,Bicycle,4.1,Medium,31.0,39.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0270,RS270,Dindigul,Medicine,2026-12-29,8.49 PM,Bicycle,6.5,Medium,37.0,48.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
+OR0271,RS271,Dindigul,Medicine,2026-12-23,5.50 PM,Scooter,2.4,Medium,21.0,16.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0272,RS272,Dindigul,Medicine,2026-12-17,11.32 AM,Scooter,5.8,Medium,29.0,27.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0273,RS273,Madurai,Clothing,2026-12-23,10.37 AM,Scooter,8.1,Low,37.0,40.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0274,RS274,Madurai,Food,2026-12-17,2.46 PM,Scooter,6.6,Medium,35.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0275,RS275,Madurai,Grocery,2026-12-26,3.50 PM,Scooter,10.3,Medium,51.0,50.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0276,RS276,Dindigul,Books & Stationery,2026-12-30,12.41 PM,Scooter,13.8,High,65.0,68.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0277,RS277,Dindigul,Medicine,2026-12-12,7.29 PM,Bicycle,6.6,Medium,48.0,49.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0278,RS278,Dindigul,Grocery,2026-12-30,11.41 AM,Bicycle,6.2,High,53.0,59.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0279,RS279,Dindigul,Food,2026-12-13,4.00 PM,Scooter,6.0,Medium,48.0,48.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0280,RS280,Madurai,Food,2026-12-14,1.24 PM,Scooter,6.8,Medium,41.0,33.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
+OR0281,RS281,Madurai,Electronics,2026-12-29,10.08 AM,Bicycle,1.0,Medium,8.0,12.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0282,RS282,Madurai,Grocery,2026-12-25,8.48 PM,Scooter,6.4,Medium,27.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0283,RS283,Dindigul,Food,2026-12-16,1.21 PM,Scooter,6.6,Medium,39.0,36.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0284,RS284,Dindigul,Books & Stationery,2026-12-15,4.32 PM,Scooter,9.9,Low,44.0,46.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0285,RS285,Madurai,Clothing,2026-12-22,10.21 AM,Scooter,7.5,Medium,33.0,35.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0286,RS286,Dindigul,Food,2026-12-31,6.46 PM,Scooter,10.2,High,48.0,51.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0287,RS287,Dindigul,Food,2026-12-24,1.20 PM,Scooter,3.8,Medium,25.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0288,RS288,Dindigul,Grocery,2026-12-24,4.07 PM,Bicycle,4.7,Medium,42.0,36.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0289,RS289,Madurai,Food,2026-12-18,11.52 AM,Bicycle,5.1,Low,42.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0290,RS290,Madurai,Food,2026-12-11,8.18 AM,Scooter,8.0,Medium,36.0,38.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0291,RS291,Madurai,Food,2026-12-26,7.51 PM,Scooter,4.8,Medium,28.0,28.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0292,RS292,Dindigul,Grocery,2026-12-13,3.24 PM,Scooter,8.9,Medium,55.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0293,RS293,Dindigul,Electronics,2026-12-22,8.51 AM,Scooter,6.4,Low,39.0,33.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0294,RS294,Dindigul,Food,2026-12-21,6.32 PM,Scooter,9.8,Low,24.0,38.0,Completed,Included,,14.0,14.0,Underestimated - too little time,False
+OR0295,RS295,Madurai,Electronics,2026-12-10,8.41 PM,Scooter,7.7,Medium,54.0,47.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0296,RS296,Dindigul,Food,2026-12-14,8.55 PM,Scooter,12.6,Low,54.0,54.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0297,RS297,Madurai,Medicine,2026-12-13,9.12 AM,Scooter,1.6,High,10.0,18.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0298,RS298,Dindigul,Electronics,2026-12-16,9.36 PM,Bicycle,4.7,Medium,41.0,43.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0299,RS299,Madurai,Grocery,2026-12-12,10.25 AM,Scooter,8.5,Medium,32.0,45.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
+OR0300,RS300,Dindigul,Electronics,2026-12-18,9.35 PM,Scooter,7.0,Low,35.0,36.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0301,RS301,Dindigul,Books & Stationery,2026-12-19,5.54 PM,Scooter,5.9,Medium,30.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0302,RS302,Madurai,Clothing,2026-12-15,5.21 PM,Scooter,5.1,High,32.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0303,RS303,Madurai,Food,2026-12-12,6.09 PM,Scooter,11.6,Medium,62.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0304,RS304,Dindigul,Medicine,2026-12-28,1.39 PM,Scooter,6.2,Medium,35.0,33.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0305,RS305,Dindigul,Electronics,2026-12-16,1.51 PM,Scooter,6.9,Low,27.0,37.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0306,RS306,Madurai,Grocery,2026-12-21,1.07 PM,Scooter,6.7,Medium,33.0,38.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0307,RS307,Madurai,Medicine,2026-12-23,9.42 PM,Scooter,7.2,Medium,34.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0308,RS308,Dindigul,Books & Stationery,2026-12-25,9.43 PM,Scooter,4.9,Low,24.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0309,RS309,Madurai,Electronics,2026-12-24,8.48 AM,Bicycle,9.1,Medium,67.0,67.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0310,RS310,Dindigul,Grocery,2026-12-27,5.58 PM,Bicycle,2.7,Medium,12.0,23.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
+OR0311,RS311,Dindigul,Food,2026-12-20,6.45 PM,Bicycle,9.2,High,83.0,74.0,Completed,Included,,-9.0,9.0,Overestimated - too much time,False
+OR0312,RS312,Dindigul,Grocery,2026-12-21,2.14 PM,Scooter,2.9,Medium,22.0,27.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0313,RS313,Madurai,Grocery,2026-12-20,2.23 PM,Scooter,8.7,Low,40.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0314,RS314,Dindigul,Food,2026-12-27,9.31 AM,Scooter,6.2,Low,32.0,29.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0315,RS315,Dindigul,Food,2026-12-18,11.49 AM,Bicycle,1.0,Medium,20.0,17.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0316,RS316,Madurai,Grocery,2026-12-28,9.21 PM,Scooter,5.0,High,33.0,32.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0317,RS317,Dindigul,Grocery,2026-12-21,1.02 PM,Scooter,1.0,Medium,22.0,15.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0318,RS318,Madurai,Food,2026-12-11,10.54 AM,Scooter,8.5,Low,46.0,38.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
+OR0319,RS319,Madurai,Grocery,2026-12-11,12.37 PM,Scooter,1.0,Medium,9.0,16.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0320,RS320,Madurai,Books & Stationery,2026-12-13,6.34 PM,Scooter,9.7,Low,43.0,44.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0321,RS321,Madurai,Personal Care,2026-12-22,2.39 PM,Scooter,1.0,Medium,22.0,15.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0322,RS322,Madurai,Clothing,2026-12-23,5.44 PM,Scooter,10.2,Medium,42.0,42.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0323,RS323,Dindigul,Clothing,2026-12-30,6.54 PM,Scooter,3.7,Medium,20.0,21.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0324,RS324,Madurai,Food,2026-12-31,9.18 AM,Scooter,4.6,Medium,23.0,28.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0325,RS325,Dindigul,Medicine,2026-12-20,9.27 PM,Scooter,3.6,Medium,8.0,20.0,Completed,Included,,12.0,12.0,Underestimated - too little time,False
+OR0326,RS326,Dindigul,Books & Stationery,2026-12-18,6.20 PM,Bicycle,4.7,High,41.0,45.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0327,RS327,Madurai,Books & Stationery,2026-12-20,5.31 PM,Scooter,5.6,High,40.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0328,RS328,Madurai,Grocery,2026-12-22,7.27 PM,Scooter,1.0,Medium,13.0,10.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0329,RS329,Madurai,Medicine,2026-12-27,12.45 PM,Scooter,6.2,Low,32.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0330,RS330,Dindigul,Food,2026-12-30,1.32 PM,Bicycle,11.2,Low,65.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0331,RS331,Dindigul,Food,2026-12-27,8.00 PM,Scooter,10.1,Low,33.0,44.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
+OR0332,RS332,Madurai,Food,2026-12-12,8.13 PM,Bicycle,2.7,High,21.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0333,RS333,Dindigul,Medicine,2026-12-21,4.20 PM,Bicycle,9.6,Medium,72.0,73.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0334,RS334,Dindigul,Books & Stationery,2026-12-18,6.56 PM,Bicycle,9.0,Low,50.0,57.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0335,RS335,Madurai,Personal Care,2026-12-20,9.17 PM,Scooter,9.7,Medium,38.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0336,RS336,Madurai,Grocery,2026-12-22,5.04 PM,Scooter,7.0,Medium,45.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0337,RS337,Dindigul,Personal Care,2026-12-15,6.20 PM,Scooter,5.6,Medium,24.0,27.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0338,RS338,Dindigul,Books & Stationery,2026-12-26,8.04 PM,Scooter,5.9,Medium,39.0,34.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0339,RS339,Madurai,Books & Stationery,2026-12-11,7.56 PM,Scooter,9.9,High,48.0,52.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0340,RS340,Dindigul,Books & Stationery,2026-12-21,6.09 PM,Bicycle,10.4,Medium,90.0,86.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0341,RS341,Madurai,Food,2026-12-10,9.06 AM,Scooter,7.3,Medium,38.0,37.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0342,RS342,Madurai,Clothing,2026-12-15,1.50 PM,Bicycle,3.1,Medium,31.0,29.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0343,RS343,Madurai,Food,2026-12-26,8.06 PM,Scooter,3.9,Medium,22.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0344,RS344,Dindigul,Personal Care,2026-12-15,11.23 AM,Scooter,9.4,Low,31.0,40.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0345,RS345,Dindigul,Electronics,2026-12-20,10.49 AM,Bicycle,3.8,Medium,26.0,26.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0346,RS346,Madurai,Food,2026-12-21,8.36 PM,Scooter,7.2,Medium,31.0,38.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0347,RS347,Madurai,Grocery,2026-12-18,11.48 AM,Scooter,9.7,Low,43.0,40.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0348,RS348,Dindigul,Books & Stationery,2026-12-20,5.32 PM,Scooter,2.7,High,17.0,14.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0349,RS349,Dindigul,Clothing,2026-12-22,5.51 PM,Scooter,5.5,Medium,31.0,33.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0350,RS350,Dindigul,Clothing,2026-12-17,12.49 PM,Bicycle,7.3,Medium,65.0,73.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0351,RS351,Madurai,Medicine,2026-12-10,3.43 PM,Scooter,7.6,High,59.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0352,RS352,Dindigul,Food,2026-12-24,2.01 PM,Scooter,2.0,High,20.0,17.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0353,RS353,Dindigul,Food,2026-12-31,6.14 PM,Bicycle,4.8,High,36.0,41.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0354,RS354,Dindigul,Personal Care,2026-12-30,10.40 AM,Scooter,6.9,Low,25.0,27.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0355,RS355,Dindigul,Food,2026-12-26,11.22 AM,Scooter,4.1,Medium,10.0,17.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0356,RS356,Dindigul,Personal Care,2026-12-30,7.52 PM,Scooter,7.5,High,45.0,47.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0357,RS357,Madurai,Food,2026-12-26,7.31 PM,Scooter,4.7,High,29.0,31.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0358,RS358,Dindigul,Electronics,2026-12-28,9.11 PM,Bicycle,7.1,High,56.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0359,RS359,Madurai,Clothing,2026-12-29,2.03 PM,Bicycle,11.9,Medium,95.0,88.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,True
+OR0360,RS360,Dindigul,Books & Stationery,2026-12-15,12.16 PM,Bicycle,7.3,High,66.0,73.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0361,RS361,Madurai,Books & Stationery,2026-12-22,12.34 PM,Bicycle,10.9,Medium,63.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0362,RS362,Madurai,Food,2026-12-26,7.27 PM,Scooter,5.1,High,18.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0363,RS363,Dindigul,Medicine,2026-12-19,8.45 PM,Scooter,1.0,Low,9.0,12.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0364,RS364,Madurai,Books & Stationery,2026-12-18,6.26 PM,Scooter,6.2,Low,26.0,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0365,RS365,Dindigul,Clothing,2026-12-29,1.51 PM,Bicycle,1.8,Medium,20.0,16.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0366,RS366,Dindigul,Food,2026-12-31,3.23 PM,Bicycle,1.0,Medium,22.0,17.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0367,RS367,Dindigul,Medicine,2026-12-21,11.12 AM,Bicycle,9.1,Medium,73.0,69.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0368,RS368,Dindigul,Food,2026-12-10,1.15 PM,Scooter,5.5,Medium,27.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0369,RS369,Dindigul,Books & Stationery,2026-12-24,11.23 AM,Scooter,4.5,Medium,27.0,22.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0370,RS370,Madurai,Books & Stationery,2026-12-24,9.09 PM,Scooter,2.8,Medium,9.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0371,RS371,Dindigul,Grocery,2026-12-22,5.07 PM,Scooter,8.6,Medium,36.0,38.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0372,RS372,Dindigul,Food,2026-12-11,11.51 AM,Scooter,11.5,Medium,49.0,55.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0373,RS373,Madurai,Personal Care,2026-12-14,10.01 AM,Scooter,8.5,Medium,42.0,46.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0374,RS374,Dindigul,Grocery,2026-12-29,9.04 PM,Bicycle,9.4,High,73.0,87.0,Completed,Included,,14.0,14.0,Underestimated - too little time,False
+OR0375,RS375,Madurai,Personal Care,2026-12-16,11.30 AM,Scooter,4.6,High,24.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0376,RS376,Dindigul,Medicine,2026-12-19,8.53 AM,Scooter,7.1,High,40.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0377,RS377,Dindigul,Food,2026-12-30,7.12 PM,Bicycle,5.9,Medium,67.0,56.0,Completed,Included,,-11.0,11.0,Overestimated - too much time,False
+OR0378,RS378,Dindigul,Electronics,2026-12-23,12.53 PM,Scooter,8.8,Low,43.0,46.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0379,RS379,Madurai,Personal Care,2026-12-28,8.25 PM,Scooter,6.7,Medium,34.0,38.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0380,RS380,Dindigul,Clothing,2026-12-18,8.31 PM,Scooter,2.8,Low,30.0,23.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0381,RS381,Dindigul,Clothing,2026-12-27,7.47 PM,Scooter,4.8,High,30.0,33.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0382,RS382,Dindigul,Food,2026-12-15,6.42 PM,Scooter,8.5,Medium,36.0,39.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0383,RS383,Madurai,Food,2026-12-26,7.00 PM,Scooter,6.4,Medium,35.0,38.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0384,RS384,Dindigul,Books & Stationery,2026-12-29,11.16 AM,Bicycle,11.0,Low,74.0,69.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0385,RS385,Madurai,Food,2026-12-23,12.25 PM,Scooter,5.1,Medium,31.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0386,RS386,Madurai,Books & Stationery,2026-12-28,8.19 PM,Scooter,12.7,Low,49.0,44.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0387,RS387,Dindigul,Food,2026-12-28,12.11 PM,Scooter,6.5,Medium,19.0,28.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0388,RS388,Madurai,Books & Stationery,2026-12-18,6.48 PM,Scooter,8.6,Medium,46.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0389,RS389,Madurai,Personal Care,2026-12-25,8.59 PM,Scooter,14.2,Medium,58.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0390,RS390,Madurai,Medicine,2026-12-21,4.29 PM,Scooter,8.5,Medium,47.0,39.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
+OR0391,RS391,Madurai,Food,2026-12-19,3.45 PM,Scooter,12.1,Low,46.0,54.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0392,RS392,Dindigul,Clothing,2026-12-30,10.52 AM,Scooter,2.8,Low,21.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0393,RS393,Madurai,Clothing,2026-12-26,6.28 PM,Scooter,11.6,Medium,52.0,53.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0394,RS394,Madurai,Food,2026-12-16,5.29 PM,Scooter,6.6,Low,34.0,32.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0395,RS395,Dindigul,Food,2026-12-15,9.12 AM,Scooter,9.2,Medium,47.0,48.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0396,RS396,Dindigul,Grocery,2026-12-28,5.21 PM,Scooter,5.2,Medium,26.0,38.0,Completed,Included,,12.0,12.0,Underestimated - too little time,False
+OR0397,RS397,Dindigul,Grocery,2026-12-19,3.05 PM,Scooter,9.5,Low,40.0,41.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0398,RS398,Dindigul,Food,2026-12-28,11.54 AM,Scooter,6.9,Low,15.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0399,RS399,Dindigul,Food,2026-12-16,2.37 PM,Scooter,1.0,High,20.0,18.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0400,RS400,Dindigul,Grocery,2026-12-22,7.08 PM,Scooter,4.4,Medium,23.0,35.0,Completed,Included,,12.0,12.0,Underestimated - too little time,False
+OR0401,RS401,Madurai,Food,2026-12-10,10.12 AM,Scooter,12.1,High,61.0,58.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0402,RS402,Dindigul,Food,2026-12-28,7.02 PM,Bicycle,4.6,Medium,31.0,31.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0403,RS403,Dindigul,Clothing,2026-12-15,6.42 PM,Scooter,4.1,Medium,22.0,20.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0404,RS404,Madurai,Books & Stationery,2026-12-15,7.01 PM,Scooter,9.9,High,61.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0405,RS405,Dindigul,Grocery,2026-12-15,12.19 PM,Bicycle,4.7,Medium,38.0,36.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0406,RS406,Madurai,Personal Care,2026-12-29,4.12 PM,Scooter,6.0,Medium,36.0,37.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0407,RS407,Madurai,Grocery,2026-12-19,8.49 PM,Bicycle,14.3,Medium,99.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0408,RS408,Dindigul,Grocery,2026-12-28,9.48 AM,Bicycle,9.5,Low,66.0,61.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0409,RS409,Madurai,Personal Care,2026-12-20,4.17 PM,Scooter,11.4,Low,44.0,39.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0410,RS410,Dindigul,Food,2026-12-27,6.47 PM,Scooter,8.0,Medium,39.0,42.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0411,RS411,Dindigul,Food,2026-12-18,2.35 PM,Scooter,6.7,Low,31.0,31.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0412,RS412,Dindigul,Food,2026-12-17,7.50 PM,Bicycle,6.6,Medium,50.0,51.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0413,RS413,Madurai,Food,2026-12-23,12.53 PM,Scooter,9.1,Medium,55.0,53.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0414,RS414,Madurai,Clothing,2026-12-14,7.29 PM,Scooter,9.6,Medium,38.0,43.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0415,RS415,Dindigul,Medicine,2026-12-27,8.35 AM,Bicycle,7.3,High,70.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0416,RS416,Madurai,Grocery,2026-12-29,7.10 PM,Scooter,12.6,High,62.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0417,RS417,Madurai,Food,2026-12-31,3.33 PM,Bicycle,6.8,Low,63.0,57.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0418,RS418,Dindigul,Medicine,2026-12-26,1.54 PM,Scooter,3.1,Medium,28.0,23.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0419,RS419,Dindigul,Medicine,2026-12-12,4.02 PM,Scooter,5.8,Medium,29.0,30.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0420,RS420,Dindigul,Personal Care,2026-12-11,1.58 PM,Scooter,1.4,High,9.0,12.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0421,RS421,Madurai,Grocery,2026-12-19,12.05 PM,Bicycle,8.4,Medium,57.0,65.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0422,RS422,Dindigul,Food,2026-12-25,10.11 AM,Bicycle,7.1,Low,53.0,53.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0423,RS423,Dindigul,Food,2026-12-25,3.51 PM,Bicycle,11.0,High,103.0,99.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,True
+OR0424,RS424,Madurai,Grocery,2026-12-23,6.05 PM,Bicycle,8.3,Medium,73.0,66.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0425,RS425,Dindigul,Personal Care,2026-12-29,12.31 PM,Scooter,6.2,Medium,35.0,32.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0426,RS426,Madurai,Food,2026-12-25,8.30 AM,Scooter,11.5,Low,43.0,51.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0427,RS427,Dindigul,Clothing,2026-12-22,1.59 PM,Scooter,10.5,High,50.0,56.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0428,RS428,Madurai,Food,2026-12-21,7.00 PM,Scooter,10.1,Low,33.0,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0429,RS429,Madurai,Food,2026-12-29,12.52 PM,Scooter,6.7,High,29.0,34.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0430,RS430,Madurai,Food,2026-12-29,5.33 PM,Bicycle,2.6,Medium,26.0,27.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0431,RS431,Dindigul,Books & Stationery,2026-12-23,11.27 AM,Scooter,10.3,Medium,55.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0432,RS432,Dindigul,Books & Stationery,2026-12-27,7.10 PM,Scooter,1.0,Medium,19.0,18.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0433,RS433,Dindigul,Electronics,2026-12-16,7.29 PM,Scooter,12.5,Low,47.0,54.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0434,RS434,Dindigul,Food,2026-12-25,1.20 PM,Scooter,3.6,Low,18.0,23.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0435,RS435,Dindigul,Food,2026-12-15,7.09 PM,Scooter,8.5,Medium,41.0,48.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0436,RS436,Madurai,Personal Care,2026-12-25,11.43 AM,Scooter,7.6,Medium,29.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0437,RS437,Dindigul,Food,2026-12-30,10.31 AM,Scooter,9.1,Low,31.0,37.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0438,RS438,Dindigul,Grocery,2026-12-26,6.29 PM,Bicycle,7.6,Medium,68.0,66.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0439,RS439,Madurai,Books & Stationery,2026-12-25,6.56 PM,Scooter,3.2,Medium,24.0,26.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0440,RS440,Dindigul,Food,2026-12-20,6.00 PM,Scooter,9.3,Medium,45.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0441,RS441,Dindigul,Personal Care,2026-12-18,2.18 PM,Scooter,9.9,Low,44.0,41.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0442,RS442,Dindigul,Food,2026-12-19,8.07 PM,Scooter,9.2,Medium,43.0,40.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0443,RS443,Dindigul,Food,2026-12-11,10.35 AM,Scooter,7.3,Medium,37.0,34.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0444,RS444,Madurai,Grocery,2026-12-22,4.50 PM,Scooter,5.2,High,36.0,37.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0445,RS445,Madurai,Medicine,2026-12-20,11.39 AM,Bicycle,1.6,Medium,22.0,29.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0446,RS446,Dindigul,Clothing,2026-12-13,12.52 PM,Scooter,9.3,Medium,34.0,43.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0447,RS447,Madurai,Electronics,2026-12-26,7.29 PM,Bicycle,4.3,Medium,27.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0448,RS448,Dindigul,Personal Care,2026-12-13,12.54 PM,Scooter,7.9,High,36.0,40.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0449,RS449,Madurai,Electronics,2026-12-11,12.01 PM,Scooter,3.6,Medium,14.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0450,RS450,Madurai,Grocery,2026-12-16,4.56 PM,Scooter,2.7,Medium,18.0,20.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0451,RS451,Dindigul,Grocery,2026-12-17,12.51 PM,Scooter,10.0,Low,40.0,39.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0452,RS452,Madurai,Books & Stationery,2026-12-31,9.23 AM,Scooter,2.3,Medium,12.0,17.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0453,RS453,Dindigul,Books & Stationery,2026-12-30,9.53 PM,Scooter,5.0,Medium,37.0,42.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0454,RS454,Madurai,Food,2026-12-10,9.47 PM,Scooter,8.1,Medium,48.0,43.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0455,RS455,Madurai,Books & Stationery,2026-12-19,1.05 PM,Scooter,6.3,Medium,25.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0456,RS456,Madurai,Food,2026-12-25,7.56 PM,Scooter,1.6,Low,8.0,10.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0457,RS457,Madurai,Food,2026-12-26,4.19 PM,Scooter,8.1,Low,39.0,35.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0458,RS458,Madurai,Electronics,2026-12-22,8.30 PM,Scooter,6.5,Low,28.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0459,RS459,Madurai,Grocery,2026-12-14,1.16 PM,Bicycle,8.1,Low,52.0,52.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0460,RS460,Dindigul,Electronics,2026-12-14,7.21 PM,Scooter,12.0,Medium,50.0,48.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0461,RS461,Madurai,Books & Stationery,2026-12-25,8.09 AM,Scooter,11.6,Medium,52.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0462,RS462,Madurai,Food,2026-12-19,1.26 PM,Scooter,5.5,Medium,21.0,29.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0463,RS463,Madurai,Food,2026-12-17,12.00 PM,Bicycle,6.2,High,50.0,55.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0464,RS464,Madurai,Electronics,2026-12-21,12.44 PM,Bicycle,11.2,Medium,77.0,73.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0465,RS465,Dindigul,Food,2026-12-24,5.50 PM,Scooter,6.9,High,33.0,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0466,RS466,Madurai,Books & Stationery,2026-12-23,11.59 AM,Scooter,3.6,Low,16.0,20.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0467,RS467,Dindigul,Medicine,2026-12-22,1.20 PM,Scooter,6.4,High,38.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0468,RS468,Dindigul,Personal Care,2026-12-15,2.29 PM,Bicycle,7.3,Medium,64.0,61.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0469,RS469,Dindigul,Grocery,2026-12-11,8.38 PM,Scooter,3.7,High,40.0,39.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0470,RS470,Madurai,Books & Stationery,2026-12-22,9.51 PM,Bicycle,3.1,Medium,18.0,32.0,Completed,Included,,14.0,14.0,Underestimated - too little time,False
+OR0471,RS471,Madurai,Grocery,2026-12-22,11.22 AM,Bicycle,3.6,Low,43.0,37.0,Completed,Included,,-6.0,6.0,Overestimated - too much time,False
+OR0472,RS472,Dindigul,Grocery,2026-12-19,8.45 AM,Scooter,4.5,High,41.0,38.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0473,RS473,Dindigul,Grocery,2026-12-15,7.52 PM,Scooter,4.9,Medium,33.0,25.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
+OR0474,RS474,Madurai,Books & Stationery,2026-12-16,3.27 PM,Scooter,9.6,Medium,39.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0475,RS475,Dindigul,Food,2026-12-16,6.26 PM,Scooter,3.6,Low,16.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0476,RS476,Dindigul,Food,2026-12-19,9.40 PM,Scooter,4.3,High,41.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0477,RS477,Madurai,Food,2026-12-25,12.49 PM,Scooter,2.2,High,21.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0478,RS478,Dindigul,Personal Care,2026-12-22,9.47 PM,Bicycle,5.6,Medium,33.0,37.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0479,RS479,Madurai,Books & Stationery,2026-12-26,8.37 PM,Bicycle,10.7,Medium,69.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0480,RS480,Madurai,Grocery,2026-12-12,5.23 PM,Scooter,12.0,Medium,48.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0481,RS481,Dindigul,Personal Care,2026-12-22,9.44 AM,Scooter,5.0,High,30.0,32.0,Completed,Included,,2.0,2.0,Underestimated - too little time,False
+OR0482,RS482,Dindigul,Electronics,2026-12-13,12.03 PM,Scooter,8.5,Medium,37.0,37.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0483,RS483,Dindigul,Medicine,2026-12-18,4.08 PM,Scooter,1.0,Medium,8.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0484,RS484,Madurai,Grocery,2026-12-29,12.03 PM,Scooter,3.9,Low,28.0,27.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0485,RS485,Dindigul,Food,2026-12-13,10.15 AM,Scooter,8.1,Medium,26.0,35.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0486,RS486,Madurai,Grocery,2026-12-11,3.12 PM,Scooter,1.0,High,22.0,21.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0487,RS487,Dindigul,Books & Stationery,2026-12-31,8.59 PM,Bicycle,1.7,High,26.0,22.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0488,RS488,Dindigul,Books & Stationery,2026-12-13,9.44 PM,Scooter,1.1,High,21.0,22.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0489,RS489,Madurai,Books & Stationery,2026-12-15,4.49 PM,Scooter,6.5,Medium,26.0,32.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0490,RS490,Madurai,Personal Care,2026-12-29,6.14 PM,Scooter,8.1,High,57.0,45.0,Completed,Included,,-12.0,12.0,Overestimated - too much time,False
+OR0491,RS491,Dindigul,Books & Stationery,2026-12-14,12.24 PM,Bicycle,1.4,Medium,10.0,15.0,Completed,Included,,5.0,5.0,Underestimated - too little time,False
+OR0492,RS492,Dindigul,Food,2026-12-26,8.47 PM,Bicycle,9.4,Low,66.0,61.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0493,RS493,Dindigul,Clothing,2026-12-15,6.18 PM,Scooter,15.0,Low,47.0,47.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0494,RS494,Dindigul,Personal Care,2026-12-28,9.28 PM,Scooter,12.0,Low,37.0,47.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0495,RS495,Madurai,Books & Stationery,2026-12-12,11.43 AM,Bicycle,5.8,Low,40.0,36.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0496,RS496,Dindigul,Food,2026-12-29,5.31 PM,Scooter,11.5,Medium,62.0,52.0,Completed,Included,,-10.0,10.0,Overestimated - too much time,False
+OR0497,RS497,Dindigul,Books & Stationery,2026-12-31,6.45 PM,Scooter,9.1,Medium,34.0,41.0,Completed,Included,,7.0,7.0,Underestimated - too little time,False
+OR0498,RS498,Madurai,Grocery,2026-12-15,6.18 PM,Scooter,8.0,High,53.0,54.0,Completed,Included,,1.0,1.0,Underestimated - too little time,False
+OR0499,RS499,Madurai,Grocery,2026-12-14,2.51 PM,Scooter,8.6,Low,32.0,,Cancelled,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0500,RS500,Dindigul,Grocery,2026-12-13,6.17 PM,Bicycle,6.2,High,57.0,56.0,Completed,Included,,-1.0,1.0,Overestimated - too much time,False
+OR0501,RS502,Madurai,Food,2026-12-21,6.55 PM,Scooter,14.4,Medium,20.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0502,RS507,Dindigul,Electronics,2026-12-04,12.00 AM,Scooter,5.5,Low,36.0,23.0,Completed,Included,,-13.0,13.0,Overestimated - too much time,False
+OR0503,RS510,Madurai,Grocery,2026-12-03,6.55 PM,Scooter,11.8,Medium,68.0,77.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0504,RS514,Madurai,Food,2026-12-19,12.55 PM,Scooter,12.0,Low,29.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0505,RS524,Dindigul,Clothing,2026-12-29,8.35 PM,Bicycle,10.4,High,47.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0506,RS528,Madurai,Electronics,2026-12-15,8.25 PM,Scooter,5.8,High,35.0,63.0,Completed,Included,,28.0,28.0,Underestimated - too little time,False
+OR0507,RS531,Madurai,Grocery,2026-12-01,7.02 PM,Bicycle,13.3,Low,24.0,10.0,Completed,Included,,-14.0,14.0,Overestimated - too much time,False
+OR0508,RS533,Madurai,Grocery,2026-12-11,7.35 AM,Scooter,12.8,Low,69.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0509,RS536,Dindigul,Medicine,2026-12-14,2.09 PM,Scooter,10.9,Medium,39.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0510,RS537,Dindigul,Medicine,2026-12-11,1.25 PM,Bicycle,12.4,Medium,44.0,59.0,Completed,Included,,15.0,15.0,Underestimated - too little time,False
+OR0511,RS542,Madurai,Books & Stationery,2026-12-19,7.02 PM,Scooter,1.5,High,38.0,24.0,Completed,Included,,-14.0,14.0,Overestimated - too much time,False
+OR0512,RS543,Madurai,Medicine,2026-12-15,6.15 PM,Bicycle,10.8,High,29.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0513,RS544,Dindigul,Clothing,2026-12-12,11.03 AM,Bicycle,7.7,High,72.0,91.0,Completed,Included,,19.0,19.0,Underestimated - too little time,True
+OR0514,RS545,Madurai,Electronics,2026-12-01,5.55 PM,Scooter,9.3,High,24.0,27.0,Completed,Included,,3.0,3.0,Underestimated - too little time,False
+OR0515,RS546,Dindigul,Grocery,2026-12-25,11.35 AM,Scooter,11.4,Low,50.0,50.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0516,RS547,Dindigul,Grocery,2026-12-12,6.15 PM,Bicycle,3.5,High,56.0,76.0,Completed,Included,,20.0,20.0,Underestimated - too little time,False
+OR0517,RS548,Madurai,Grocery,2026-12-05,10.02 PM,Scooter,12.9,Medium,15.0,13.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0518,RS549,Dindigul,Electronics,2026-12-12,10.25 PM,Scooter,13.8,Low,42.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0519,RS550,Dindigul,Medicine,2026-12-01,8.25 PM,Scooter,7.5,High,70.0,80.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0520,RS551,Dindigul,Clothing,2026-12-09,10.04 PM,Scooter,4.5,Medium,63.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0521,RS552,Dindigul,Books & Stationery,2026-12-17,9.55 PM,Bicycle,13.4,High,61.0,58.0,Completed,Included,,-3.0,3.0,Overestimated - too much time,False
+OR0522,RS553,Dindigul,Grocery,2026-12-09,11.25 AM,Bicycle,5.6,Medium,81.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0523,RS554,Madurai,Food,2026-12-23,9.15 PM,Bicycle,8.6,High,76.0,87.0,Completed,Included,,11.0,11.0,Underestimated - too little time,False
+OR0524,RS555,Madurai,Electronics,2026-12-30,9.01 AM,Bicycle,2.0,High,35.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0525,RS556,Madurai,Food,2026-12-05,1.05 PM,Bicycle,5.7,Medium,79.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0526,RS557,Dindigul,Electronics,2026-12-12,4.02 PM,Scooter,12.9,Medium,64.0,51.0,Completed,Included,,-13.0,13.0,Overestimated - too much time,False
+OR0527,RS558,Madurai,Books & Stationery,2026-12-25,1.05 PM,Bicycle,4.3,High,85.0,93.0,Completed,Included,,8.0,8.0,Underestimated - too little time,True
+OR0528,RS559,Madurai,Clothing,2026-12-17,10.03 AM,Bicycle,13.9,High,27.0,40.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
+OR0529,RS560,Madurai,Clothing,2026-12-15,10.02 PM,Scooter,13.9,High,20.0,15.0,Completed,Included,,-5.0,5.0,Overestimated - too much time,False
+OR0530,RS561,Dindigul,Books & Stationery,2026-12-02,6.15 PM,Bicycle,7.7,Medium,75.0,99.0,Completed,Included,,24.0,24.0,Underestimated - too little time,True
+OR0531,RS562,Madurai,Books & Stationery,2026-12-26,2.04 PM,Bicycle,2.2,Low,37.0,70.0,Completed,Included,,33.0,33.0,Underestimated - too little time,False
+OR0532,RS563,Madurai,Books & Stationery,2026-12-29,7.15 PM,Scooter,2.2,Medium,28.0,17.0,Completed,Included,,-11.0,11.0,Overestimated - too much time,False
+OR0533,RS564,Madurai,Grocery,2026-12-11,8.25 PM,Bicycle,6.0,High,61.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0534,RS565,Dindigul,Clothing,2026-12-22,7.55 PM,Scooter,9.4,Low,15.0,24.0,Completed,Included,,9.0,9.0,Underestimated - too little time,False
+OR0535,RS566,Madurai,Grocery,2026-12-14,4.15 PM,Bicycle,14.1,High,59.0,76.0,Completed,Included,,17.0,17.0,Underestimated - too little time,False
+OR0536,RS567,Madurai,Grocery,2026-12-28,2.45 PM,Bicycle,6.7,Medium,72.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0537,RS568,Madurai,Books & Stationery,2026-12-13,4.35 PM,Bicycle,3.2,Low,33.0,47.0,Completed,Included,,14.0,14.0,Underestimated - too little time,False
+OR0538,RS569,Dindigul,Electronics,2026-12-05,8.01 AM,Scooter,5.3,High,60.0,49.0,Completed,Included,,-11.0,11.0,Overestimated - too much time,False
+OR0539,RS570,Madurai,Medicine,2026-12-01,8.01 AM,Bicycle,5.8,High,29.0,39.0,Completed,Included,,10.0,10.0,Underestimated - too little time,False
+OR0540,RS571,Dindigul,Clothing,2026-12-02,12.00 AM,Scooter,4.1,High,28.0,26.0,Completed,Included,,-2.0,2.0,Overestimated - too much time,False
+OR0541,RS572,Madurai,Grocery,2026-12-30,1.05 PM,Bicycle,5.2,Medium,31.0,35.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0542,RS573,Madurai,Clothing,2026-12-19,3.02 PM,Scooter,1.9,Low,64.0,57.0,Completed,Included,,-7.0,7.0,Overestimated - too much time,False
+OR0543,RS574,Dindigul,Medicine,2026-12-03,9.05 PM,Bicycle,13.7,High,21.0,33.0,Completed,Included,,12.0,12.0,Underestimated - too little time,False
+OR0544,RS575,Madurai,Medicine,2026-12-05,7.01 AM,Scooter,9.8,Medium,66.0,86.0,Completed,Included,,20.0,20.0,Underestimated - too little time,False
+OR0545,RS576,Dindigul,Grocery,2026-12-23,11.05 AM,Bicycle,10.3,Medium,18.0,22.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0546,RS577,Madurai,Electronics,2026-12-31,12.00 AM,Scooter,12.4,Low,30.0,38.0,Completed,Included,,8.0,8.0,Underestimated - too little time,False
+OR0547,RS578,Dindigul,Books & Stationery,2026-12-05,7.45 AM,Scooter,10.5,Low,29.0,16.0,Completed,Included,,-13.0,13.0,Overestimated - too much time,False
+OR0548,RS579,Dindigul,Grocery,2026-12-29,7.15 AM,Bicycle,12.3,Low,77.0,83.0,Completed,Included,,6.0,6.0,Underestimated - too little time,False
+OR0549,RS580,Dindigul,Food,2026-12-28,11.03 AM,Scooter,4.6,Low,38.0,61.0,Completed,Included,,23.0,23.0,Underestimated - too little time,False
+OR0550,RS581,Madurai,Medicine,2026-12-23,7.01 PM,Bicycle,13.4,High,80.0,76.0,Completed,Included,,-4.0,4.0,Overestimated - too much time,False
+OR0551,RS582,Dindigul,Books & Stationery,2026-12-13,10.03 PM,Scooter,7.7,Low,66.0,66.0,Completed,Included,,0.0,0.0,Accurate estimate,False
+OR0552,RS583,Dindigul,Electronics,2026-12-14,7.03 AM,Scooter,7.4,Medium,20.0,45.0,Completed,Included,,25.0,25.0,Underestimated - too little time,False
+OR0553,RS584,Dindigul,Medicine,2026-12-12,11.05 AM,Scooter,6.9,Low,26.0,40.0,Completed,Included,,14.0,14.0,Underestimated - too little time,False
+OR0554,RS585,Madurai,Clothing,2026-12-05,10.25 PM,Scooter,2.5,High,33.0,46.0,Completed,Included,,13.0,13.0,Underestimated - too little time,False
+OR0555,RS586,Madurai,Food,2026-12-29,3.01 PM,Bicycle,11.2,Medium,66.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0556,RS587,Dindigul,Grocery,2026-12-25,5.35 PM,Bicycle,8.2,Medium,57.0,77.0,Completed,Included,,20.0,20.0,Underestimated - too little time,False
+OR0557,RS588,Dindigul,Clothing,2026-12-07,12.00 AM,Scooter,7.4,High,37.0,59.0,Completed,Included,,22.0,22.0,Underestimated - too little time,False
+OR0558,RS589,Madurai,Medicine,2026-12-11,9.15 AM,Bicycle,8.6,High,43.0,73.0,Completed,Included,,30.0,30.0,Underestimated - too little time,False
+OR0559,RS590,Madurai,Electronics,2026-12-18,8.55 PM,Scooter,11.3,High,40.0,32.0,Completed,Included,,-8.0,8.0,Overestimated - too much time,False
+OR0560,RS591,Dindigul,Grocery,2026-12-14,6.25 PM,Scooter,2.0,Low,20.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0561,RS592,Dindigul,Books & Stationery,2026-12-20,2.25 PM,Scooter,9.6,Low,37.0,41.0,Completed,Included,,4.0,4.0,Underestimated - too little time,False
+OR0562,RS593,Madurai,Clothing,2026-12-27,11.25 AM,Scooter,8.7,High,25.0,57.0,Completed,Included,,32.0,32.0,Underestimated - too little time,False
+OR0563,RS594,Dindigul,Grocery,2026-12-24,12.15 PM,Bicycle,2.9,Low,29.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0564,RS595,Madurai,Books & Stationery,2026-12-05,6.02 PM,Scooter,7.4,Low,82.0,100.0,Completed,Included,,18.0,18.0,Underestimated - too little time,True
+OR0565,RS596,Dindigul,Grocery,2026-12-01,4.04 PM,Scooter,6.1,High,79.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0566,RS597,Madurai,Grocery,2026-12-27,4.04 PM,Scooter,4.6,High,73.0,64.0,Completed,Included,,-9.0,9.0,Overestimated - too much time,False
+OR0567,RS598,Madurai,Electronics,2026-12-20,10.05 PM,Bicycle,5.8,High,62.0,96.0,Completed,Included,,34.0,34.0,Underestimated - too little time,True
+OR0568,RS599,Dindigul,Medicine,2026-12-24,8.02 AM,Scooter,5.5,Low,23.0,45.0,Completed,Included,,22.0,22.0,Underestimated - too little time,False
+OR0569,RS600,Madurai,Food,2026-12-30,1.45 PM,Scooter,14.8,Low,16.0,,Unfinished,Excluded,Not completed - reported separately,,,Not analysed,False
+OR0570,RS601,Madurai,Electronics,2026-12-02,2.25 PM,Bicycle,4.4,Medium,80.0,100.0,Completed,Included,,20.0,20.0,Underestimated - too little time,True

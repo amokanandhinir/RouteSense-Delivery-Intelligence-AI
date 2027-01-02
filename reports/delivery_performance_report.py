@@ -1,16 +1,45 @@
 
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
 
-# Load delivery dataset
-df = pd.read_csv("data/deliverydata.csv")
+# --------------------------------
+# FILE PATHS
+# --------------------------------
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "data"
+REPORT_DIR = ROOT / "reports"
+
+REPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+# --------------------------------
+# LOAD DELIVERY DATASET
+# --------------------------------
+
+df = pd.read_csv(DATA_DIR / "cleaned_delivery_data.csv")
 
 # Keep only completed deliveries
 completed_df = df[
     df["Delivery_Status"] == "Completed"
 ].copy()
 
-# Calculate delivery time difference
+# Remove records with missing time values for accurate performance calculations
+missing_time_count = completed_df[
+    ["Actual_Delivery_Time_Min", "Initial_Estimated_Time_Min"]
+].isna().any(axis=1).sum()
+
+completed_df = completed_df.dropna(
+    subset=[
+        "Actual_Delivery_Time_Min",
+        "Initial_Estimated_Time_Min"
+    ]
+).copy()
+
+# --------------------------------
+# CALCULATE DELIVERY TIME DIFFERENCE
+# --------------------------------
+
 completed_df["Difference"] = (
     completed_df["Actual_Delivery_Time_Min"]
     - completed_df["Initial_Estimated_Time_Min"]
@@ -44,7 +73,8 @@ accurate = (completed_df["Difference"] == 0).sum()
 
 performance_summary = pd.DataFrame({
     "Metric": [
-        "Completed Deliveries",
+        "Completed Deliveries with Valid Times",
+        "Completed Deliveries with Missing Times",
         "Average Estimated Time",
         "Average Actual Time",
         "Average Time Difference",
@@ -57,6 +87,7 @@ performance_summary = pd.DataFrame({
     ],
     "Value": [
         len(completed_df),
+        missing_time_count,
         avg_estimated,
         avg_actual,
         avg_difference,
@@ -89,17 +120,17 @@ city_report = completed_df.groupby("City").agg(
 # --------------------------------
 
 performance_summary.to_csv(
-    "reports/delivery_performance_summary.csv",
+    REPORT_DIR / "delivery_performance_summary.csv",
     index=False
 )
 
 completed_df.to_csv(
-    "reports/individual_delivery_performance.csv",
+    REPORT_DIR / "individual_delivery_performance.csv",
     index=False
 )
 
 city_report.to_csv(
-    "reports/city_wise_performance_report.csv",
+    REPORT_DIR / "city_wise_performance_report.csv",
     index=False
 )
 
@@ -121,7 +152,7 @@ plt.ylabel("Time (Minutes)")
 plt.tight_layout()
 
 plt.savefig(
-    "reports/estimated_vs_actual_chart.png"
+    REPORT_DIR / "estimated_vs_actual_chart.png"
 )
 
 plt.show()
@@ -152,7 +183,7 @@ plt.legend()
 plt.tight_layout()
 
 plt.savefig(
-    "reports/delivery_error_distribution.png"
+    REPORT_DIR / "delivery_error_distribution.png"
 )
 
 plt.show()
@@ -190,7 +221,7 @@ plt.legend()
 plt.tight_layout()
 
 plt.savefig(
-    "reports/city_wise_performance_chart.png"
+    REPORT_DIR / "city_wise_performance_chart.png"
 )
 
 plt.show()
@@ -208,4 +239,4 @@ print(performance_summary)
 print("\nCity-wise Performance:")
 print(city_report)
 
-
+print("\nAll performance reports and charts saved successfully!")

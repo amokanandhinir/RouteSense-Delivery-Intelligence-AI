@@ -5,141 +5,231 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 
-# 1. Read uncleaned dataset
+# 1. Read original uncleaned dataset
 uncleaned = pd.read_csv(
     DATA_DIR / "uncleaned_deliverydata.csv"
 )
+
+df = uncleaned.copy()
+
+# Remove unnecessary unnamed columns
+df = df.loc[
+    :,
+    ~df.columns.str.startswith("Unnamed:")
+]
 
 print("=" * 60)
 print("ROUTESENSE - TASK 04: CLEAN THE RECORDS")
 print("=" * 60)
 
-print("Uncleaned records:", len(uncleaned))
+print("Uncleaned records:", len(df))
 
-# 2. Identify the original 500 delivery IDs
-original_ids = [
-    f"RS{i:03d}" for i in range(1, 501)
+# 2. Standardize text columns
+text_columns = [
+    "City",
+    "Product_Type",
+    "Delivery_Method",
+    "Traffic_Level",
+    "Delivery_Status"
 ]
 
-# 3. Identify original records
-cleaned = uncleaned[
-    uncleaned["Delivery_ID"].isin(original_ids)
-].copy()
+for col in text_columns:
+    if col in df.columns:
+        df[col] = df[col].apply(
+            lambda x: x.strip().title()
+            if isinstance(x, str) else x
+        )
 
-# 4. Check that all original records are present exactly once
-if cleaned["Delivery_ID"].duplicated().any():
-    raise ValueError("Duplicate original Delivery IDs detected")
+# 3. Standardize and validate categorical values
+valid_categories = {
+    "City": ["Madurai", "Dindigul"],
 
-if len(cleaned) != 500:
-    raise ValueError(
-        f"Expected 500 original records, found {len(cleaned)}"
+    "Product_Type": [
+        "Books & Stationery",
+        "Food",
+        "Grocery",
+        "Clothing",
+        "Electronics",
+        "Medicine",
+        "Personal Care"
+    ],
+
+    "Delivery_Method": ["Scooter", "Bicycle"],
+
+    "Traffic_Level": ["Low", "Medium", "High"],
+
+    "Delivery_Status": [
+        "Completed",
+        "Unfinished",
+        "Cancelled"
+    ]
+}
+
+invalid_category = pd.Series(
+    False,
+    index=df.index
+)
+
+for col, valid_values in valid_categories.items():
+    invalid_category |= (
+        df[col].isna() |
+        ~df[col].isin(valid_values)
     )
 
-if set(cleaned["Delivery_ID"]) != set(original_ids):
-    raise ValueError("Some original Delivery IDs are missing")
-
-# 5. Restore original record order
-cleaned["Sort_Order"] = cleaned["Delivery_ID"].map(
-    {delivery_id: i for i, delivery_id in enumerate(original_ids)}
+# 4. Validate date and time values
+df["Pickup_Date"] = pd.to_datetime(
+    df["Pickup_Date"],
+    errors="coerce"
 )
 
-cleaned = (
-    cleaned.sort_values("Sort_Order")
-    .drop(columns=["Sort_Order"])
-    .reset_index(drop=True)
+def validate_time(value):
+    try:
+        if pd.isna(value):
+            return False
+
+        value = str(value).strip().replace(".", ":")
+
+        parsed = pd.to_datetime(
+            value,
+            format="%I:%M %p",
+            errors="coerce"
+        )
+
+        return not pd.isna(parsed)
+
+    except (ValueError, TypeError):
+        return False
+
+invalid_date = df["Pickup_Date"].isna()
+
+invalid_time = ~df["Pickup_Time"].apply(
+    validate_time
 )
 
-# 6. Identify additional records removed
-removed = uncleaned[
-    ~uncleaned["Delivery_ID"].isin(original_ids)
-].copy()
-
-# 7. Generate data quality reports
-missing_report = uncleaned.isnull().sum()
-
-duplicate_report = uncleaned[
-    uncleaned.duplicated(keep=False)
-].copy()
-
+# 5. Convert numeric columns
 numeric_columns = [
     "Distance_KM",
     "Initial_Estimated_Time_Min",
     "Actual_Delivery_Time_Min"
 ]
 
-numeric_data = uncleaned.copy()
-
 for col in numeric_columns:
-    numeric_data[col] = pd.to_numeric(
-        numeric_data[col], errors="coerce"
+    df[col] = pd.to_numeric(
+        df[col],
+        errors="coerce"
     )
 
-invalid_distance = numeric_data["Distance_KM"] <= 0
+# 6. Identify invalid numeric records
+invalid_distance = (
+    df["Distance_KM"].isna() |
+    (df["Distance_KM"] <= 0) |
+    (df["Distance_KM"] > 100)
+)
 
 invalid_estimate = (
-    numeric_data["Initial_Estimated_Time_Min"] <= 0
+    df["Initial_Estimated_Time_Min"].isna() |
+    (df["Initial_Estimated_Time_Min"] <= 0) |
+    (df["Initial_Estimated_Time_Min"] > 300)
 )
 
 invalid_actual = (
-    numeric_data["Actual_Delivery_Time_Min"].notna() &
-    (numeric_data["Actual_Delivery_Time_Min"] <= 0)
+    df["Actual_Delivery_Time_Min"].notna() &
+    (
+        (df["Actual_Delivery_Time_Min"] <= 0) |
+        (df["Actual_Delivery_Time_Min"] > 300)
+    )
 )
 
-# 8. Save cleaning reports
+# 7. Validate delivery status and actual delivery time
+invalid_status_time = (
+    df["Delivery_Status"].eq("Completed") &
+    df["Actual_Delivery_Time_Min"].isna()
+)
+
+# 8. Identify invalid records
+invalid_mask = (
+    invalid_category |
+    invalid_date |
+    invalid_time |
+    invalid_distance |
+    invalid_estimate |
+    invalid_actual |
+    invalid_status_time
+)
+
+invalid_records = df[invalid_mask].copy()
+
+# 9. Remove invalid records
+df = df[~invalid_mask].copy()
+
+# 10. Identify exact duplicate rows
+duplicate_rows = df[
+    df.duplicated(keep="first")
+].copy()
+
+df = df.drop_duplicates().copy()
+
+# 11. Create missing values report
+missing_report = df.isnull().sum().reset_index()
+
+missing_report.columns = [
+    "Column",
+    "Missing_Count"
+]
+
+# 12. Create cleaning summary
+summary = pd.DataFrame({
+    "Cleaning_Metric": [
+        "Original uncleaned records",
+        "Invalid records removed",
+        "Exact duplicate rows removed",
+        "Final cleaned records",
+        "Missing values remaining"
+    ],
+
+    "Count": [
+        len(uncleaned),
+        len(invalid_records),
+        len(duplicate_rows),
+        len(df),
+        int(df.isnull().sum().sum())
+    ]
+})
+
+# 13. Save cleaning reports
+invalid_records.to_csv(
+    DATA_DIR / "task4_invalid_records.csv",
+    index=False
+)
+
+duplicate_rows.to_csv(
+    DATA_DIR / "task4_duplicate_records.csv",
+    index=False
+)
+
 missing_report.to_csv(
-    DATA_DIR / "task4_missing_values_report.csv"
-)
-
-duplicate_report.to_csv(
-    DATA_DIR / "task4_duplicate_review.csv",
+    DATA_DIR / "task4_missing_values_report.csv",
     index=False
 )
-
-removed.to_csv(
-    DATA_DIR / "task4_removed_records.csv",
-    index=False
-)
-
-# 9. Create cleaning summary
-summary = pd.DataFrame([
-    ("Uncleaned records", len(uncleaned)),
-    ("Original records retained", len(cleaned)),
-    ("Additional records removed", len(removed)),
-    ("Final cleaned records", len(cleaned)),
-    ("Duplicate rows detected", len(duplicate_report)),
-    ("Missing values", int(uncleaned.isnull().sum().sum())),
-    ("Invalid distance records", int(invalid_distance.sum())),
-    ("Invalid estimated time records", int(invalid_estimate.sum())),
-    ("Invalid actual time records", int(invalid_actual.sum()))
-], columns=["Cleaning_Metric", "Count"])
 
 summary.to_csv(
     DATA_DIR / "task4_cleaning_report.csv",
     index=False
 )
 
-# 10. Save final cleaned dataset
-cleaned.to_csv(
+# 14. Save final cleaned dataset
+df.to_csv(
     DATA_DIR / "cleaned_delivery_data.csv",
     index=False
 )
 
-# 11. Verify final output
+# 15. Verify final dataset
 final_data = pd.read_csv(
     DATA_DIR / "cleaned_delivery_data.csv"
 )
 
-if len(final_data) != 500:
-    raise ValueError("Final dataset does not contain 500 records")
-
-if final_data["Delivery_ID"].tolist() != original_ids:
-    raise ValueError("Final Delivery ID order is incorrect")
-
-pd.testing.assert_frame_equal(
-    final_data,
-    cleaned,
-    check_dtype=True
-)
+assert not final_data.duplicated().any()
+assert len(final_data) == len(df)
 
 print("\nCLEANING SUMMARY")
 print("-" * 45)
@@ -148,8 +238,16 @@ print(summary.to_string(index=False))
 print("\nFINAL OUTPUT")
 print("-" * 45)
 print("File: cleaned_delivery_data.csv")
-print("Total records:", len(final_data))
-print("Additional records removed:", len(removed))
-print("Original 500 Delivery IDs preserved: YES")
+print("Final records:", len(final_data))
+print("Invalid records removed:", len(invalid_records))
+print("Exact duplicates removed:", len(duplicate_rows))
+
+print("\nFILES GENERATED")
+print("-" * 45)
+print("1. cleaned_delivery_data.csv")
+print("2. task4_cleaning_report.csv")
+print("3. task4_duplicate_records.csv")
+print("4. task4_invalid_records.csv")
+print("5. task4_missing_values_report.csv")
 
 print("\nTASK 04 COMPLETED SUCCESSFULLY")
